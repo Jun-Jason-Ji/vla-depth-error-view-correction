@@ -112,7 +112,7 @@ def main():
         shutil.copy2(paper / n, OUT / "paper" / n)
     shutil.copy2(paper / "figures/fig_mechanism.pdf", OUT / "paper/figures/fig_mechanism.pdf")
     shutil.copy2(AN / "release_verify.py", OUT / "verify.py")
-    for n in ("README.md", "LICENSE", ".gitignore"):
+    for n in ("README.md", "LICENSE", ".gitignore", "CITATION.cff", ".zenodo.json"):
         if (AN / "release_files" / n).exists():
             shutil.copy2(AN / "release_files" / n, OUT / n)
     files = sorted(p for p in OUT.rglob("*") if p.is_file() and ".git" not in p.parts and p.name != "SHA256SUMS.txt")

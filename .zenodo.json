@@ -1,0 +1,55 @@
+{
+  "title": "What depth errors break view correction for frozen vision-language-action policies, and why: code and data",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ji, Jun",
+      "orcid": "0000-0003-3194-2183",
+      "affiliation": "College of Computer Science and Technology, Qingdao University; Qingdao Industrial Embodied Intelligence Proof-of-Concept Platform"
+    },
+    {
+      "name": "Liu, Pengwei",
+      "orcid": "0009-0004-6406-4991",
+      "affiliation": "College of Computer Science and Technology, Qingdao University"
+    },
+    {
+      "name": "Wang, Qiuhao",
+      "orcid": "0009-0009-6478-467X",
+      "affiliation": "Department of Intelligent Science and Technology, College of Computer Science and Technology, Qingdao University"
+    },
+    {
+      "name": "Liu, Jiayi",
+      "orcid": "0009-0001-4236-7594",
+      "affiliation": "Department of Information Security, College of Computer Science and Technology, Qingdao University"
+    },
+    {
+      "name": "Bi, Kewen",
+      "orcid": "0009-0008-3856-9709",
+      "affiliation": "Department of Information Security, College of Computer Science and Technology, Qingdao University"
+    },
+    {
+      "name": "Guo, Shengjie",
+      "orcid": "0009-0004-6852-4836",
+      "affiliation": "College of Computer and Information Engineering, Inner Mongolia Agricultural University"
+    },
+    {
+      "name": "Ji, Xiangyuan",
+      "orcid": "0009-0005-9819-4097",
+      "affiliation": "Faculty of Information Science and Engineering, Ocean University of China"
+    },
+    {
+      "name": "Ji, Xiaofei",
+      "orcid": "0009-0002-9233-1423",
+      "affiliation": "College of Computer Science and Technology, Qingdao University; Qingdao Industrial Embodied Intelligence Proof-of-Concept Platform"
+    }
+  ],
+  "description": "Evaluation code, sealed analysis plans, analysis scripts and reports, and all per-episode records for a simulation study of depth-reprojection view correction for frozen vision-language-action policies (pi0.5 and OpenVLA-OFT on LIBERO). Records, reports and figures: CC BY 4.0.",
+  "keywords": [
+    "vision-language-action",
+    "camera viewpoint",
+    "view correction",
+    "depth error",
+    "LIBERO"
+  ]
+}

@@ -5,7 +5,8 @@ Research code, sealed analysis plans and all per-episode records for the manuscr
 
 > **Status: pre-release.** The OpenVLA-OFT half of the sealed confirmation (round 8) is still running; this
 > repository is completed and given a Zenodo DOI after it is analysed and the manuscript is frozen.
-> Author list and citation metadata: TODO.
+> Authors: Jun Ji, Pengwei Liu, Qiuhao Wang, Jiayi Liu, Kewen Bi, Shengjie Guo, Xiangyuan Ji,
+> Xiaofei Ji (corresponding). Citation metadata: `CITATION.cff`, `.zenodo.json`.
 
 ## Layout
 

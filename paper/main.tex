@@ -23,7 +23,22 @@
 
 \title{What depth errors break view correction for frozen vision-language-action policies, and why}
 
-\author{\todo{authors and affiliations}}
+\author[qdu-cs,poc]{Jun Ji}
+\author[qdu-cs]{Pengwei Liu}
+\author[qdu-ist]{Qiuhao Wang}
+\author[qdu-sec]{Jiayi Liu}
+\author[qdu-sec]{Kewen Bi}
+\author[imau]{Shengjie Guo}
+\author[ouc]{Xiangyuan Ji}
+\author[qdu-cs,poc]{Xiaofei Ji\corref{cor}}
+\ead{jixiaofei@qdu.edu.cn}
+\cortext[cor]{Corresponding author.}
+\affiliation[qdu-cs]{organization={College of Computer Science and Technology, Qingdao University}, addressline={308 Ningxia Road}, city={Qingdao}, postcode={266071}, country={China}}
+\affiliation[poc]{organization={Qingdao Industrial Embodied Intelligence Proof-of-Concept Platform}, city={Qingdao}, country={China}}
+\affiliation[qdu-ist]{organization={Department of Intelligent Science and Technology, College of Computer Science and Technology, Qingdao University}, addressline={308 Ningxia Road}, city={Qingdao}, postcode={266071}, country={China}}
+\affiliation[qdu-sec]{organization={Department of Information Security, College of Computer Science and Technology, Qingdao University}, addressline={308 Ningxia Road}, city={Qingdao}, postcode={266071}, country={China}}
+\affiliation[imau]{organization={College of Computer and Information Engineering, Inner Mongolia Agricultural University}, city={Hohhot}, postcode={010018}, country={China}}
+\affiliation[ouc]{organization={Faculty of Information Science and Engineering, Ocean University of China}, city={Qingdao}, country={China}}
 
 \begin{abstract}
 A vision-language-action (VLA) policy trained with a fixed third-person camera loses success when that camera is moved. A growing family of training-free remedies re-renders the new view into the training view from depth and camera pose and feeds the result to the frozen policy. These methods are usually evaluated with exact depth. We ask how good the depth has to be, and which kind of depth error matters. Using \pio{} on four LIBERO suites, 13 camera displacements and more than 43{,}000 simulation episodes, we find that the tolerance depends on the shape of the error far more than on its size. Global scale errors and smooth low-frequency errors that move image content by more than ten pixels change success by at most about seven points, while independent per-pixel noise of 1\% that moves content by less than one pixel removes 26.5 points at a $45^\circ$ camera rotation. Pixel displacement therefore does not predict task success. We trace the cause to forward warping: even with exact depth, 38--45\% of the corrected image is not transferred and has to be filled, and scattered depth errors enlarge and fragment these regions. A backward-sampling warp with an occlusion check, which filters depth in the target view before colours are fetched, raises success over no correction by 11.1 points pooled over the 13 displacements (task-level 95\% interval 6.7 to 16.1) and recovers 72\% of the loss caused by camera displacement. In a confirmation on unseen initial states, with hypotheses and tests sealed before the episodes ran, the backward warp again beats no correction ($+10.5$ points) and the forward warp ($+4.4$), and it does not harm an unmoved or slightly moved camera ($-0.1$, interval $-1.8$ to $+1.5$). Under a sensor-like depth error model the forward warp falls below no correction at a $45^\circ$ rotation, while the backward warp keeps a gain of 14.1 points over no correction. A second policy, OpenVLA-OFT, loses twice as much success to camera displacement; in an exploratory round the backward warp recovers 12.8 points for it, but it is no better than the forward warp ($-0.2$) and OFT is more sensitive to per-pixel depth noise. Under the sensor-like error model, judged by the sealed plan, the backward warp does beat the forward warp for OFT as well ($+8.4$ points), but its gain over no correction is not significant. \pending{OFT confirmation}. We also report negative results: a contact gate that interrupts failed grasps lowers success, and a planar homography is far worse than no correction.
@@ -296,7 +311,7 @@ All results are in simulation with one benchmark and two policies. The advantage
 For a frozen VLA policy, correcting a displaced camera view by depth reprojection is limited less by how large the depth error is than by what it looks like. Coherent errors are tolerated; scattered errors are not, because forward warping turns them into holes and specks in an image that is already a composite. Sampling colours backward through depth filtered in the target view removes most of that fragility for small noise. The gain held on initial states that were never inspected, under a plan sealed before the episodes ran, and under a sensor-like depth error model that defeats the forward warp. On a second policy the correction still helps; the backward warp's advantage over the forward warp did not appear with exact depth but did under the sensor-like errors, and its gain over no correction under those errors was not significant, so the size of the benefit should be treated as policy-dependent. \pending{OFT confirmation.}
 
 \section*{Data and code availability}
-All per-episode records, analysis scripts, the sealed analysis plans with their hashes, and the evaluation code will be released. \todo{repository link}
+All per-episode records, analysis scripts, the sealed analysis plans with their hashes, and the evaluation code are available at \url{https://github.com/Jun-Jason-Ji/vla-depth-error-view-correction}, archived on Zenodo (concept DOI \todo{Zenodo concept DOI, minted at release}); the repository's \texttt{verify.py} checks every file and recomputes the analyses from the records.
 
 \section*{Declaration of generative AI use}
 \todo{statement required by the journal}
