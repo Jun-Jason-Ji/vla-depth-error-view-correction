@@ -1,0 +1,43 @@
+# What depth errors break view correction for frozen vision-language-action policies, and why — code and data
+
+Research code, sealed analysis plans and all per-episode records for the manuscript of the same title
+(sim-only; LIBERO; frozen π0.5 and OpenVLA-OFT; third-person camera displaced and corrected by depth reprojection).
+
+> **Status: pre-release.** The OpenVLA-OFT half of the sealed confirmation (round 8) is still running; this
+> repository is completed and given a Zenodo DOI after it is analysed and the manuscript is frozen.
+> Author list and citation metadata: TODO.
+
+## Layout
+
+| path | content |
+|---|---|
+| `records/a100_pi05/`, `records/v100_oft/` | one JSON line per episode (π0.5 runs on an A100, OpenVLA-OFT on a V100). `records/SOURCES.txt` names the result archive each folder was extracted from, with its SHA-256. |
+| `records/snapshots.json` | for each analysis round, the byte length of every record file in the archive that round's report was computed from (files only grow by appended lines). |
+| `code/a100/`, `code/v100/` | evaluation harness as run on the two servers: `libero_eval.py` (camera displacement, forward / backward warps, depth-error models, contact gate, episode records), policy servers, worker pool, evaluation plans `eval_plan*.txt`. |
+| `analysis/round3.py` … `round9.py` | the analysis of each round; `roundN_report.md` / `roundN_summary.json` are the shipped outputs (reports are in Chinese, the working language of the project; the summaries are language-neutral). |
+| `analysis/round8_plan.json`, `round9_plan.json`, `*_SEAL.sha256` | the two sealed studies: hypotheses, tests and decision rules, with the hashes of plan, analysis code and evaluation code recorded before any of their episodes ran. `round8_deviations.md` lists the deviations. |
+| `analysis/audit_2026-12-01_*.py`, `paper_tables.py` | task-level recomputation of the paper's tables. |
+| `analysis/image_diag_20261130/` | image-level diagnosis of the forward warp (16 scenes per setting) and the script for the mechanism figure. |
+| `analysis/fzr_diag_20261203/`, `oft_yaw60_*` | diagnoses of the reference-fill warp and of OpenVLA-OFT at yaw +60°. |
+| `paper/` | LaTeX sources and PDF of the manuscript. |
+| `verify.py`, `SHA256SUMS.txt` | checks every file, then recomputes rounds 6–9 from the records and compares with the shipped summaries. |
+
+## Reproduce
+
+```
+pip install numpy scipy
+python verify.py
+```
+
+Rounds 3–5 were computed from intermediate archives of the A100 run that were not retained; their records are all
+contained in `records/a100_pi05/`, but the exact subsets are not, so `verify.py` lists them without re-deriving them.
+The paper's task-level numbers for those studies come from `analysis/audit_2026-12-01_*.py` and `paper_tables.py`,
+which use the full records.
+
+Re-running the episodes needs the LIBERO simulator, the released π0.5 LIBERO checkpoint (openpi) and the
+OpenVLA-OFT LIBERO checkpoint; `code/*/setup*.sh` and `oft_weights.sha256` document the environments and weights
+used. Server-side default paths in the shell scripts refer to the machines the study ran on.
+
+## Licence
+
+Code: MIT (see `LICENSE`). Records, reports and figures: CC BY 4.0.

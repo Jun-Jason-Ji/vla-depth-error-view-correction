@@ -1,0 +1,5 @@
+# 换了服务或模型之后先跑这一份：标准视角，对照已有的 97%
+libero_spatial nominal 5
+libero_object nominal 5
+libero_goal nominal 5
+libero_10 nominal 5

@@ -1,0 +1,56 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python local_sim/v100test/ur5_vla_v100_r7/simenv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+local_sim/v100test/ur5_vla_v100_r7/v100/libero_eval.py:122: DeprecationWarning: connect() must be used as a context manager: with connect(...) as websocket: ...; alternatively, use websocket = connect(..., legacy=True) to connect directly
+  self.metadata = msgpack_numpy.unpackb(self.ws.recv())
+libero_object__yaw+60 task 0 ep 0: ok 171 steps 26.7s
+libero_object__yaw+60 task 0 ep 1: fail 280 steps 42.0s
+libero_object__yaw+60 task 0 ep 2: fail 280 steps 41.7s
+libero_object__yaw+60 task 0 ep 3: fail 280 steps 40.8s
+libero_object__yaw+60 task 0 ep 4: fail 280 steps 40.9s
+libero_object__yaw+60 task 1 ep 0: fail 280 steps 40.2s
+libero_object__yaw+60 task 1 ep 1: fail 280 steps 43.5s
+libero_object__yaw+60 task 1 ep 2: fail 280 steps 41.3s
+libero_object__yaw+60 task 1 ep 3: fail 280 steps 41.8s
+libero_object__yaw+60 task 1 ep 4: fail 280 steps 41.6s
+libero_object__yaw+60 task 2 ep 0: fail 280 steps 43.5s
+libero_object__yaw+60 task 2 ep 1: fail 280 steps 42.1s
+libero_object__yaw+60 task 2 ep 2: fail 280 steps 43.3s
+libero_object__yaw+60 task 2 ep 3: fail 280 steps 42.3s
+libero_object__yaw+60 task 2 ep 4: fail 280 steps 44.0s
+libero_object__yaw+60 task 3 ep 0: fail 280 steps 40.5s
+libero_object__yaw+60 task 3 ep 1: fail 280 steps 40.3s
+libero_object__yaw+60 task 3 ep 2: fail 280 steps 40.1s
+libero_object__yaw+60 task 3 ep 3: fail 280 steps 42.0s
+libero_object__yaw+60 task 3 ep 4: fail 280 steps 40.4s
+libero_object__yaw+60 task 4 ep 0: ok 141 steps 23.4s
+libero_object__yaw+60 task 4 ep 1: fail 280 steps 40.7s
+libero_object__yaw+60 task 4 ep 2: fail 280 steps 39.4s
+libero_object__yaw+60 task 4 ep 3: fail 280 steps 42.7s
+libero_object__yaw+60 task 4 ep 4: fail 280 steps 40.9s
+libero_object__yaw+60 task 5 ep 0: fail 280 steps 43.4s
+libero_object__yaw+60 task 5 ep 1: fail 280 steps 44.6s
+libero_object__yaw+60 task 5 ep 2: fail 280 steps 43.0s
+libero_object__yaw+60 task 5 ep 3: fail 280 steps 43.8s
+libero_object__yaw+60 task 5 ep 4: fail 280 steps 43.1s
+libero_object__yaw+60 task 6 ep 0: ok 145 steps 24.4s
+libero_object__yaw+60 task 6 ep 1: ok 168 steps 27.5s
+libero_object__yaw+60 task 6 ep 2: ok 144 steps 24.5s
+libero_object__yaw+60 task 6 ep 3: ok 154 steps 24.2s
+libero_object__yaw+60 task 6 ep 4: ok 151 steps 24.9s
+libero_object__yaw+60 task 7 ep 0: fail 280 steps 41.3s
+libero_object__yaw+60 task 7 ep 1: fail 280 steps 42.8s
+libero_object__yaw+60 task 7 ep 2: fail 280 steps 40.8s
+libero_object__yaw+60 task 7 ep 3: fail 280 steps 41.1s
+libero_object__yaw+60 task 7 ep 4: fail 280 steps 41.6s
+libero_object__yaw+60 task 8 ep 0: ok 140 steps 23.4s
+libero_object__yaw+60 task 8 ep 1: fail 280 steps 40.8s
+libero_object__yaw+60 task 8 ep 2: fail 280 steps 42.4s
+libero_object__yaw+60 task 8 ep 3: ok 144 steps 21.9s
+libero_object__yaw+60 task 8 ep 4: ok 145 steps 24.6s
+libero_object__yaw+60 task 9 ep 0: fail 280 steps 41.5s
+libero_object__yaw+60 task 9 ep 1: fail 280 steps 40.9s
+libero_object__yaw+60 task 9 ep 2: fail 280 steps 42.4s
+libero_object__yaw+60 task 9 ep 3: fail 280 steps 39.2s
+libero_object__yaw+60 task 9 ep 4: fail 280 steps 38.6s

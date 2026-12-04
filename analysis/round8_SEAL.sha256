@@ -1,0 +1,8 @@
+f2bf724581f174b82d3a55dafae3a3a5e3837c6a021dcd7e784824e61f3c9105 *round8_plan.json
+895a3803f23b66d5db10be7835c32f9b67fd8bf48540875df10d3c1db3688a2a *round8.py
+5f2df70ffb4c6e5d3cc383b1270defd986647b67e2109338c089f0a2c7d9c2c4 *round3.py
+aabfa11878e847bcdd3503115d1d43064faa840024f17f40aa3a0191cc3e79a7 *../UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100/eval_plan8.txt
+3108f48fb5f5baeb41d264221b634133196668e2256e4fcbef2932d71898a6e2 *../UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100/libero_eval.py
+99f16e42cfe54cf7c00da639b537288c0fdbc95b40fd566c0a52838e0fb4b3ad *../UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100/pool.py
+bdb0b23831070ce4a86b2dcbc990a95eb4d32c7437e21c944a71a31c6287e89b *../UR5真机实验包/code/a100_openpi/ur5_vla_bundle_20261127/a100/pool.py
+# 封存于 2026-12-01 07:25:46（本机时间），第八轮任何回合开始之前。a100 的 libero_eval.py、eval_plan8.txt 与 v100 的逐字节相同。

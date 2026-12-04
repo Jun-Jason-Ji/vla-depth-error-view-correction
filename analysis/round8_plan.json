@@ -1,0 +1,29 @@
+{
+ "title": "第八轮：视角校正（新搬法 rwo）在没用过的初始状态上的确认实验",
+ "sealed_at": "2026-12-01，第八轮任何回合开始之前",
+ "why": "新搬法是看了第四、五轮在第 0 到 9 号回合上的失败后设计的。这一轮在从未跑过的第 10 到 14 号初始状态上确认，方法、参数（RW_FILL=12，RW_OCC=0.03）和评测代码冻结。",
+ "models": ["pi05_libero", "openvla_oft"],
+ "models_note": "两个模型各自单独判定，互不合并。",
+ "suites": ["libero_spatial", "libero_object", "libero_goal", "libero_10"],
+ "cameras_13": ["yaw-60", "yaw-45", "yaw-30", "yaw-20", "yaw+20", "yaw+30", "yaw+45", "yaw+60", "pitch-10", "pitch+10", "pitch+20", "right+10", "dolly+30"],
+ "cameras_large_yaw": ["yaw+45", "yaw+60"],
+ "cameras_small": ["yaw-10", "yaw+10", "right+5", "dolly+15"],
+ "nominal_mode": "depth+erot2+etr2+rwo",
+ "confirm_episodes": [10, 14],
+ "eval_plan": "eval_plan8.txt（196 行，9800 个回合；已有记录的自动跳过）",
+ "unit": "配对单位是同一模型、同一任务、同一相机、同一回合编号。重抽样和置换的单位是任务（4 个任务集 × 10 个任务 = 40 个）。",
+ "resamples": 10000,
+ "alpha": 0.05,
+ "hypotheses": {
+  "H1": "13 个偏移相机合计，新搬法（depth+rwo）的成功率高于不校正。",
+  "H2": "13 个偏移相机合计，新搬法的成功率高于旧搬法（depth）。",
+  "H3": "yaw+45 和 yaw+60 两个相机合计，新搬法的成功率高于旧搬法。"
+ },
+ "test": "按任务翻转符号的置换检验（双侧），H1 到 H3 之间做 Holm 校正。Holm 后 p < 0.05 且净差为正，记为支持；否则记为不支持。同时报告按任务重抽样的 95% 区间。",
+ "control_C1": "相机没动（校正用带 2° 朝向、2 cm 位置误差的标定）加 4 个小偏移相机，第 0 到 4 号回合，新搬法对不校正合计。按任务重抽样的 95% 区间下限高于 −3 个百分点，记为“不变差”。",
+ "noninferiority_margin_pt": 3.0,
+ "descriptive_only": "各相机、各任务集、失败类型只作描述，不做显著性判定。",
+ "exclusions": "只排除带 error 的记录（会自动重跑）。某个模型的确认回合不满计划数量的 95% 时，这个模型不出判定。",
+ "stopping": "不看中间结果决定是否继续；计划里的回合全部跑完才分析。",
+ "deviations": "任何偏离都写进 round8_deviations.md，并在报告里说明。"
+}

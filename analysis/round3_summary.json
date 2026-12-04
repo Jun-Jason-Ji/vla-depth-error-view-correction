@@ -1,0 +1,2993 @@
+{
+ "episodes": 9597,
+ "errors": {
+  "pi05_libero+r2": 400,
+  "pi05_libero+depth": 149,
+  "pi05_libero": 22,
+  "pi05_libero+depth+gatelift": 2,
+  "pi05_libero+plane": 7
+ },
+ "repeat": {
+  "by_camera": {
+   "nominal": {
+    "n": 200,
+    "base": 193,
+    "new": 192,
+    "won": 4,
+    "lost": 5,
+    "diff_pt": -0.5,
+    "ci_pt": [
+     -3.4391832198758894,
+     2.4391832198758894
+    ],
+    "p": 1.0
+   },
+   "yaw+30": {
+    "n": 200,
+    "base": 172,
+    "new": 170,
+    "won": 12,
+    "lost": 14,
+    "diff_pt": -1.0,
+    "ci_pt": [
+     -5.995116815450866,
+     3.995116815450866
+    ],
+    "p": 0.8450189828872681
+   },
+   "yaw+45": {
+    "n": 200,
+    "base": 152,
+    "new": 148,
+    "won": 10,
+    "lost": 14,
+    "diff_pt": -2.0,
+    "ci_pt": [
+     -6.792991550169894,
+     2.7929915501698934
+    ],
+    "p": 0.5412561893463135
+   },
+   "yaw-45": {
+    "n": 200,
+    "base": 155,
+    "new": 153,
+    "won": 16,
+    "lost": 18,
+    "diff_pt": -1.0,
+    "ci_pt": [
+     -6.71265192358155,
+     4.71265192358155
+    ],
+    "p": 0.8641662404406816
+   },
+   "yaw+60": {
+    "n": 200,
+    "base": 128,
+    "new": 130,
+    "won": 14,
+    "lost": 12,
+    "diff_pt": 1.0,
+    "ci_pt": [
+     -3.995116815450866,
+     5.995116815450866
+    ],
+    "p": 0.8450189828872681
+   },
+   "yaw-60": {
+    "n": 200,
+    "base": 147,
+    "new": 144,
+    "won": 14,
+    "lost": 17,
+    "diff_pt": -1.5,
+    "ci_pt": [
+     -6.9524473404151275,
+     3.9524473404151275
+    ],
+    "p": 0.720100131817162
+   },
+   "pitch+20": {
+    "n": 200,
+    "base": 146,
+    "new": 135,
+    "won": 14,
+    "lost": 25,
+    "diff_pt": -5.5,
+    "ci_pt": [
+     -11.572442506932445,
+     0.5724425069324455
+    ],
+    "p": 0.10812902140605729
+   }
+  },
+  "flips": 189,
+  "n": 1400
+ },
+ "paired": {
+  "depth|yaw+20": {
+   "n": 200,
+   "base": 180,
+   "new": 188,
+   "won": 16,
+   "lost": 8,
+   "diff_pt": 4.0,
+   "ci_pt": [
+    -0.7688858237538031,
+    8.768885823753802
+   ],
+   "p": 0.15158963203430176
+  },
+  "depth|yaw-20": {
+   "n": 200,
+   "base": 184,
+   "new": 189,
+   "won": 11,
+   "lost": 6,
+   "diff_pt": 2.5,
+   "ci_pt": [
+    -1.5257607976629708,
+    6.525760797662972
+   ],
+   "p": 0.332305908203125
+  },
+  "depth|yaw+30": {
+   "n": 200,
+   "base": 172,
+   "new": 182,
+   "won": 25,
+   "lost": 15,
+   "diff_pt": 5.0,
+   "ci_pt": [
+    -1.1592044940885018,
+    11.159204494088502
+   ],
+   "p": 0.1538599441628321
+  },
+  "depth|yaw-30": {
+   "n": 200,
+   "base": 178,
+   "new": 187,
+   "won": 11,
+   "lost": 2,
+   "diff_pt": 4.5,
+   "ci_pt": [
+    1.0220353653321892,
+    7.977964634667812
+   ],
+   "p": 0.0224609375
+  },
+  "depth|yaw+45": {
+   "n": 200,
+   "base": 152,
+   "new": 160,
+   "won": 34,
+   "lost": 26,
+   "diff_pt": 4.0,
+   "ci_pt": [
+    -3.570777503004562,
+    11.570777503004562
+   ],
+   "p": 0.36629400670329104
+  },
+  "depth|yaw-45": {
+   "n": 200,
+   "base": 155,
+   "new": 176,
+   "won": 35,
+   "lost": 14,
+   "diff_pt": 10.5,
+   "ci_pt": [
+    3.796126642007622,
+    17.20387335799238
+   ],
+   "p": 0.003801654409748778
+  },
+  "depth|yaw+60": {
+   "n": 200,
+   "base": 128,
+   "new": 146,
+   "won": 48,
+   "lost": 30,
+   "diff_pt": 9.0,
+   "ci_pt": [
+    0.43522609755517194,
+    17.564773902444827
+   ],
+   "p": 0.053544392168502264
+  },
+  "depth|yaw-60": {
+   "n": 200,
+   "base": 147,
+   "new": 154,
+   "won": 39,
+   "lost": 32,
+   "diff_pt": 3.5000000000000004,
+   "ci_pt": [
+    -4.7433671518378935,
+    11.743367151837894
+   ],
+   "p": 0.4766877934342755
+  },
+  "depth|pitch+10": {
+   "n": 200,
+   "base": 177,
+   "new": 188,
+   "won": 16,
+   "lost": 5,
+   "diff_pt": 5.5,
+   "ci_pt": [
+    1.074239274429762,
+    9.925760725570237
+   ],
+   "p": 0.02660369873046875
+  },
+  "depth|pitch-10": {
+   "n": 200,
+   "base": 181,
+   "new": 191,
+   "won": 16,
+   "lost": 6,
+   "diff_pt": 5.0,
+   "ci_pt": [
+    0.4559269372071052,
+    9.544073062792895
+   ],
+   "p": 0.052478790283203125
+  },
+  "depth|pitch+20": {
+   "n": 200,
+   "base": 146,
+   "new": 179,
+   "won": 38,
+   "lost": 5,
+   "diff_pt": 16.5,
+   "ci_pt": [
+    10.49435082609715,
+    22.505649173902853
+   ],
+   "p": 2.4995097192004323e-07
+  },
+  "depth|dolly+30": {
+   "n": 200,
+   "base": 183,
+   "new": 195,
+   "won": 16,
+   "lost": 4,
+   "diff_pt": 6.0,
+   "ci_pt": [
+    1.6969183135803707,
+    10.30308168641963
+   ],
+   "p": 0.01181793212890625
+  },
+  "depth|right+10": {
+   "n": 200,
+   "base": 175,
+   "new": 192,
+   "won": 19,
+   "lost": 2,
+   "diff_pt": 8.5,
+   "ci_pt": [
+    4.166338499605674,
+    12.833661500394328
+   ],
+   "p": 0.00022125244140625
+  },
+  "depth+gatelift|yaw+30": {
+   "n": 195,
+   "base": 171,
+   "new": 161,
+   "won": 20,
+   "lost": 30,
+   "diff_pt": -5.128205128205128,
+   "ci_pt": [
+    -12.198993043311933,
+    1.9425827869016783
+   ],
+   "p": 0.20263875106454066
+  },
+  "gate|nominal": {
+   "n": 200,
+   "base": 193,
+   "new": 185,
+   "won": 3,
+   "lost": 11,
+   "diff_pt": -4.0,
+   "ci_pt": [
+    -7.624675433745759,
+    -0.37532456625424193
+   ],
+   "p": 0.057373046875
+  },
+  "gate|yaw+30": {
+   "n": 200,
+   "base": 172,
+   "new": 156,
+   "won": 9,
+   "lost": 25,
+   "diff_pt": -8.0,
+   "ci_pt": [
+    -13.605737061261436,
+    -2.3942629387385637
+   ],
+   "p": 0.00904118549078703
+  },
+  "gatelift|nominal": {
+   "n": 200,
+   "base": 193,
+   "new": 180,
+   "won": 3,
+   "lost": 16,
+   "diff_pt": -6.5,
+   "ci_pt": [
+    -10.67565108695638,
+    -2.3243489130436195
+   ],
+   "p": 0.004425048828125
+  },
+  "gatelift|yaw+30": {
+   "n": 200,
+   "base": 172,
+   "new": 161,
+   "won": 9,
+   "lost": 20,
+   "diff_pt": -5.5,
+   "ci_pt": [
+    -10.722121982489494,
+    -0.2778780175105064
+   ],
+   "p": 0.06142834573984146
+  },
+  "gateobs|nominal": {
+   "n": 200,
+   "base": 193,
+   "new": 190,
+   "won": 5,
+   "lost": 8,
+   "diff_pt": -1.5,
+   "ci_pt": [
+    -5.027319378791775,
+    2.027319378791775
+   ],
+   "p": 0.5810546875
+  },
+  "gateobs|yaw+45": {
+   "n": 200,
+   "base": 152,
+   "new": 150,
+   "won": 10,
+   "lost": 12,
+   "diff_pt": -1.0,
+   "ci_pt": [
+    -5.594517602534569,
+    3.5945176025345678
+   ],
+   "p": 0.8318119049072266
+  },
+  "gateobs|pitch+20": {
+   "n": 200,
+   "base": 146,
+   "new": 143,
+   "won": 15,
+   "lost": 18,
+   "diff_pt": -1.5,
+   "ci_pt": [
+    -7.125831671850838,
+    4.125831671850839
+   ],
+   "p": 0.7283324808813632
+  },
+  "plane|yaw+30": {
+   "n": 200,
+   "base": 172,
+   "new": 68,
+   "won": 4,
+   "lost": 108,
+   "diff_pt": -52.0,
+   "ci_pt": [
+    -59.458308655452655,
+    -44.541691344547345
+   ],
+   "p": 2.4825502761483796e-27
+  },
+  "plane|yaw-30": {
+   "n": 2,
+   "base": 2,
+   "new": 2,
+   "won": 0,
+   "lost": 0,
+   "diff_pt": 0.0,
+   "ci_pt": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  }
+ },
+ "depth_failure_kinds": {
+  "pi05_libero|yaw+20": {
+   "lifted_not_done": 6,
+   "drop": 8,
+   "pinched_not_lifted": 6
+  },
+  "pi05_libero+depth|yaw+20": {
+   "pinched_not_lifted": 2,
+   "drop": 4,
+   "lifted_not_done": 5,
+   "no_contact": 1
+  },
+  "pi05_libero|yaw-20": {
+   "pinched_not_lifted": 5,
+   "lifted_not_done": 6,
+   "drop": 4,
+   "touched_only": 1
+  },
+  "pi05_libero+depth|yaw-20": {
+   "lifted_not_done": 9,
+   "drop": 2
+  },
+  "pi05_libero|yaw+30": {
+   "lifted_not_done": 20,
+   "drop": 4,
+   "pinched_not_lifted": 4
+  },
+  "pi05_libero+depth|yaw+30": {
+   "pinched_not_lifted": 5,
+   "lifted_not_done": 5,
+   "drop": 6,
+   "touched_only": 1,
+   "no_contact": 1
+  },
+  "pi05_libero|yaw-30": {
+   "lifted_not_done": 10,
+   "drop": 5,
+   "pinched_not_lifted": 6,
+   "touched_only": 1
+  },
+  "pi05_libero+depth|yaw-30": {
+   "lifted_not_done": 10,
+   "drop": 2,
+   "no_contact": 1
+  },
+  "pi05_libero|yaw+45": {
+   "drop": 17,
+   "lifted_not_done": 16,
+   "pinched_not_lifted": 9,
+   "no_contact": 6
+  },
+  "pi05_libero+depth|yaw+45": {
+   "lifted_not_done": 18,
+   "drop": 21,
+   "pinched_not_lifted": 1
+  },
+  "pi05_libero|yaw-45": {
+   "touched_only": 2,
+   "pinched_not_lifted": 8,
+   "drop": 16,
+   "lifted_not_done": 18,
+   "no_contact": 1
+  },
+  "pi05_libero+depth|yaw-45": {
+   "drop": 10,
+   "lifted_not_done": 12,
+   "pinched_not_lifted": 2
+  },
+  "pi05_libero|yaw+60": {
+   "lifted_not_done": 35,
+   "drop": 19,
+   "no_contact": 11,
+   "pinched_not_lifted": 6,
+   "touched_only": 1
+  },
+  "pi05_libero+depth|yaw+60": {
+   "lifted_not_done": 29,
+   "drop": 24,
+   "pinched_not_lifted": 1
+  },
+  "pi05_libero|yaw-60": {
+   "lifted_not_done": 18,
+   "no_contact": 5,
+   "touched_only": 6,
+   "pinched_not_lifted": 9,
+   "drop": 15
+  },
+  "pi05_libero+depth|yaw-60": {
+   "drop": 15,
+   "lifted_not_done": 24,
+   "pinched_not_lifted": 3,
+   "touched_only": 4
+  },
+  "pi05_libero|pitch+10": {
+   "touched_only": 6,
+   "lifted_not_done": 8,
+   "drop": 7,
+   "pinched_not_lifted": 2
+  },
+  "pi05_libero+depth|pitch+10": {
+   "touched_only": 2,
+   "drop": 7,
+   "pinched_not_lifted": 1,
+   "lifted_not_done": 2
+  },
+  "pi05_libero|pitch-10": {
+   "lifted_not_done": 8,
+   "pinched_not_lifted": 2,
+   "touched_only": 3,
+   "drop": 6
+  },
+  "pi05_libero+depth|pitch-10": {
+   "lifted_not_done": 4,
+   "touched_only": 1,
+   "drop": 3,
+   "no_contact": 1
+  },
+  "pi05_libero|pitch+20": {
+   "lifted_not_done": 20,
+   "pinched_not_lifted": 15,
+   "touched_only": 9,
+   "drop": 7,
+   "no_contact": 3
+  },
+  "pi05_libero+depth|pitch+20": {
+   "pinched_not_lifted": 3,
+   "touched_only": 6,
+   "drop": 7,
+   "lifted_not_done": 5
+  },
+  "pi05_libero|dolly+30": {
+   "drop": 5,
+   "lifted_not_done": 9,
+   "pinched_not_lifted": 3
+  },
+  "pi05_libero+depth|dolly+30": {
+   "drop": 2,
+   "lifted_not_done": 2,
+   "pinched_not_lifted": 1
+  },
+  "pi05_libero|right+10": {
+   "pinched_not_lifted": 5,
+   "lifted_not_done": 13,
+   "drop": 7
+  },
+  "pi05_libero+depth|right+10": {
+   "lifted_not_done": 5,
+   "drop": 3
+  }
+ },
+ "gateobs": {
+  "episodes": 600,
+  "success": 483,
+  "closes": 1531,
+  "productive": 593,
+  "features": {
+   "5": {
+    "n_good": 593,
+    "n_bad": 511,
+    "auc_minF": 0.49561914442138055,
+    "auc_maxF": 0.5623137517614174,
+    "auc_open": 0.7316424825838302,
+    "open_q_good": [
+     0.0502,
+     0.0504,
+     0.0533,
+     0.0603,
+     0.065
+    ],
+    "open_q_bad": [
+     0.0033,
+     0.0389,
+     0.0503,
+     0.0543,
+     0.0639
+    ],
+    "minF_q_good": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     15.7
+    ],
+    "minF_q_bad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     19.9
+    ]
+   },
+   "10": {
+    "n_good": 593,
+    "n_bad": 388,
+    "auc_minF": 0.7813037847047165,
+    "auc_maxF": 0.7749104674814415,
+    "auc_open": 0.8037499348064185,
+    "open_q_good": [
+     0.009,
+     0.0151,
+     0.0281,
+     0.0438,
+     0.0627
+    ],
+    "open_q_bad": [
+     0.002,
+     0.0082,
+     0.0085,
+     0.0185,
+     0.0582
+    ],
+    "minF_q_good": [
+     0.0,
+     1.2,
+     7.8,
+     17.9,
+     19.8
+    ],
+    "minF_q_bad": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     19.7
+    ]
+   },
+   "15": {
+    "n_good": 593,
+    "n_bad": 310,
+    "auc_minF": 0.8558396344448675,
+    "auc_maxF": 0.8038785834738618,
+    "auc_open": 0.8337159331991514,
+    "open_q_good": [
+     0.0044,
+     0.0085,
+     0.0217,
+     0.0431,
+     0.0626
+    ],
+    "open_q_bad": [
+     0.0022,
+     0.0023,
+     0.0024,
+     0.0107,
+     0.0582
+    ],
+    "minF_q_good": [
+     0.9,
+     2.5,
+     8.7,
+     18.2,
+     19.9
+    ],
+    "minF_q_bad": [
+     0.0,
+     0.0,
+     0.0,
+     0.4,
+     19.4
+    ]
+   }
+  },
+  "rules": [
+   {
+    "rule": "第5步 开度≤0.0083（夹住时的1%分位）",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.1643835616438356,
+    "ep_false_alarm": 0.010351966873706004,
+    "ep_detect": 0.24786324786324787,
+    "succ_alarm": 5,
+    "fail_alarm": 29,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0090（夹住时的5%分位）",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.16634050880626222,
+    "ep_false_alarm": 0.012422360248447204,
+    "ep_detect": 0.24786324786324787,
+    "succ_alarm": 6,
+    "fail_alarm": 29,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      4
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0101（夹住时的10%分位）",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.16829745596868884,
+    "ep_false_alarm": 0.012422360248447204,
+    "ep_detect": 0.24786324786324787,
+    "succ_alarm": 6,
+    "fail_alarm": 29,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      4
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0083 且最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.15655577299412915,
+    "ep_false_alarm": 0.006211180124223602,
+    "ep_detect": 0.23931623931623933,
+    "succ_alarm": 3,
+    "fail_alarm": 28,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      2
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0090 且最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.15655577299412915,
+    "ep_false_alarm": 0.006211180124223602,
+    "ep_detect": 0.23931623931623933,
+    "succ_alarm": 3,
+    "fail_alarm": 28,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      2
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0101 且最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.15655577299412915,
+    "ep_false_alarm": 0.006211180124223602,
+    "ep_detect": 0.23931623931623933,
+    "succ_alarm": 3,
+    "fail_alarm": 28,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      2
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤0.1N",
+    "settle": 5,
+    "close_false_alarm": 0.8246205733558178,
+    "close_detect": 0.8258317025440313,
+    "ep_false_alarm": 0.8343685300207039,
+    "ep_detect": 0.8717948717948718,
+    "succ_alarm": 403,
+    "fail_alarm": 102,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      15
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.8246205733558178,
+    "close_detect": 0.8277886497064579,
+    "ep_false_alarm": 0.8343685300207039,
+    "ep_detect": 0.8717948717948718,
+    "succ_alarm": 403,
+    "fail_alarm": 102,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      15
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤1N",
+    "settle": 5,
+    "close_false_alarm": 0.8296795952782462,
+    "close_detect": 0.8297455968688845,
+    "ep_false_alarm": 0.8343685300207039,
+    "ep_detect": 0.8717948717948718,
+    "succ_alarm": 403,
+    "fail_alarm": 102,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      15
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤2N",
+    "settle": 5,
+    "close_false_alarm": 0.8296795952782462,
+    "close_detect": 0.8356164383561644,
+    "ep_false_alarm": 0.8343685300207039,
+    "ep_detect": 0.8717948717948718,
+    "succ_alarm": 403,
+    "fail_alarm": 102,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      15
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤5N",
+    "settle": 5,
+    "close_false_alarm": 0.8431703204047217,
+    "close_detect": 0.8571428571428571,
+    "ep_false_alarm": 0.8488612836438924,
+    "ep_detect": 0.8717948717948718,
+    "succ_alarm": 410,
+    "fail_alarm": 102,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      15
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤5N",
+    "settle": 10,
+    "close_false_alarm": 0.3996627318718381,
+    "close_detect": 0.8092783505154639,
+    "ep_false_alarm": 0.4658385093167702,
+    "ep_detect": 0.6752136752136753,
+    "succ_alarm": 225,
+    "fail_alarm": 79,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      14
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤5N",
+    "settle": 5,
+    "close_false_alarm": 0.4688026981450253,
+    "close_detect": 0.6164383561643836,
+    "ep_false_alarm": 0.5175983436853002,
+    "ep_detect": 0.6752136752136753,
+    "succ_alarm": 250,
+    "fail_alarm": 79,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      12
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤2N",
+    "settle": 5,
+    "close_false_alarm": 0.433389544688027,
+    "close_detect": 0.5968688845401174,
+    "ep_false_alarm": 0.47619047619047616,
+    "ep_detect": 0.6666666666666666,
+    "succ_alarm": 230,
+    "fail_alarm": 78,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "put both the cream cheese box and the butter in the basket",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.42327150084317033,
+    "close_detect": 0.5792563600782779,
+    "ep_false_alarm": 0.4658385093167702,
+    "ep_detect": 0.6581196581196581,
+    "succ_alarm": 225,
+    "fail_alarm": 77,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤1N",
+    "settle": 5,
+    "close_false_alarm": 0.42495784148397975,
+    "close_detect": 0.5831702544031311,
+    "ep_false_alarm": 0.46790890269151136,
+    "ep_detect": 0.6581196581196581,
+    "succ_alarm": 226,
+    "fail_alarm": 77,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "put both the cream cheese box and the butter in the basket",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤0.1N",
+    "settle": 5,
+    "close_false_alarm": 0.4148397976391231,
+    "close_detect": 0.5714285714285714,
+    "ep_false_alarm": 0.4616977225672878,
+    "ep_detect": 0.6410256410256411,
+    "succ_alarm": 223,
+    "fail_alarm": 75,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      11
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤2N",
+    "settle": 10,
+    "close_false_alarm": 0.2917369308600337,
+    "close_detect": 0.788659793814433,
+    "ep_false_alarm": 0.36024844720496896,
+    "ep_detect": 0.6239316239316239,
+    "succ_alarm": 174,
+    "fail_alarm": 73,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      12
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      11
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤1N",
+    "settle": 10,
+    "close_false_alarm": 0.24620573355817876,
+    "close_detect": 0.770618556701031,
+    "ep_false_alarm": 0.3064182194616977,
+    "ep_detect": 0.6153846153846154,
+    "succ_alarm": 148,
+    "fail_alarm": 72,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      12
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      10
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      9
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤5N",
+    "settle": 15,
+    "close_false_alarm": 0.3777403035413153,
+    "close_detect": 0.8161290322580645,
+    "ep_false_alarm": 0.4575569358178054,
+    "ep_detect": 0.6153846153846154,
+    "succ_alarm": 221,
+    "fail_alarm": 72,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      14
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.20741989881956155,
+    "close_detect": 0.7654639175257731,
+    "ep_false_alarm": 0.2670807453416149,
+    "ep_detect": 0.5982905982905983,
+    "succ_alarm": 129,
+    "fail_alarm": 70,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      10
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      9
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      8
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤0.1N",
+    "settle": 10,
+    "close_false_alarm": 0.18549747048903878,
+    "close_detect": 0.7628865979381443,
+    "ep_false_alarm": 0.2422360248447205,
+    "ep_detect": 0.5897435897435898,
+    "succ_alarm": 117,
+    "fail_alarm": 69,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      10
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      8
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      8
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤2N",
+    "settle": 15,
+    "close_false_alarm": 0.18718381112984822,
+    "close_detect": 0.7903225806451613,
+    "ep_false_alarm": 0.2712215320910973,
+    "ep_detect": 0.5811965811965812,
+    "succ_alarm": 131,
+    "fail_alarm": 68,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      10
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      10
+     ],
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      9
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤5N",
+    "settle": 15,
+    "close_false_alarm": 0.2984822934232715,
+    "close_detect": 0.7580645161290323,
+    "ep_false_alarm": 0.3747412008281574,
+    "ep_detect": 0.5641025641025641,
+    "succ_alarm": 181,
+    "fail_alarm": 66,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤5N",
+    "settle": 10,
+    "close_false_alarm": 0.2596964586846543,
+    "close_detect": 0.7036082474226805,
+    "ep_false_alarm": 0.32091097308488614,
+    "ep_detect": 0.5555555555555556,
+    "succ_alarm": 155,
+    "fail_alarm": 65,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0101（夹住时的10%分位）",
+    "settle": 15,
+    "close_false_alarm": 0.2866779089376054,
+    "close_detect": 0.7483870967741936,
+    "ep_false_alarm": 0.36231884057971014,
+    "ep_detect": 0.5555555555555556,
+    "succ_alarm": 175,
+    "fail_alarm": 65,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      14
+     ],
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0090（夹住时的5%分位）",
+    "settle": 15,
+    "close_false_alarm": 0.2596964586846543,
+    "close_detect": 0.7354838709677419,
+    "ep_false_alarm": 0.3333333333333333,
+    "ep_detect": 0.5470085470085471,
+    "succ_alarm": 161,
+    "fail_alarm": 64,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0083（夹住时的1%分位）",
+    "settle": 15,
+    "close_false_alarm": 0.24451939291736932,
+    "close_detect": 0.7322580645161291,
+    "ep_false_alarm": 0.3188405797101449,
+    "ep_detect": 0.5384615384615384,
+    "succ_alarm": 154,
+    "fail_alarm": 63,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤2N",
+    "settle": 15,
+    "close_false_alarm": 0.13490725126475547,
+    "close_detect": 0.7354838709677419,
+    "ep_false_alarm": 0.20082815734989648,
+    "ep_detect": 0.5299145299145299,
+    "succ_alarm": 97,
+    "fail_alarm": 62,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      9
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      8
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      8
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤1N",
+    "settle": 15,
+    "close_false_alarm": 0.06408094435075885,
+    "close_detect": 0.7645161290322581,
+    "ep_false_alarm": 0.14078674948240166,
+    "ep_detect": 0.49572649572649574,
+    "succ_alarm": 68,
+    "fail_alarm": 58,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      6
+     ],
+     [
+      "pick up the bbq sauce and place it in the basket",
+      5
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      5
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤2N",
+    "settle": 10,
+    "close_false_alarm": 0.14165261382799327,
+    "close_detect": 0.6752577319587629,
+    "ep_false_alarm": 0.19047619047619047,
+    "ep_detect": 0.49572649572649574,
+    "succ_alarm": 92,
+    "fail_alarm": 58,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      10
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      8
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      7
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.03372681281618887,
+    "close_detect": 0.7516129032258064,
+    "ep_false_alarm": 0.10973084886128365,
+    "ep_detect": 0.4700854700854701,
+    "succ_alarm": 53,
+    "fail_alarm": 55,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      6
+     ],
+     [
+      "pick up the bbq sauce and place it in the basket",
+      5
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      4
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤1N",
+    "settle": 10,
+    "close_false_alarm": 0.10792580101180438,
+    "close_detect": 0.6623711340206185,
+    "ep_false_alarm": 0.15113871635610765,
+    "ep_detect": 0.4700854700854701,
+    "succ_alarm": 73,
+    "fail_alarm": 55,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      8
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      7
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      5
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤0.1N",
+    "settle": 15,
+    "close_false_alarm": 0.026981450252951095,
+    "close_detect": 0.7451612903225806,
+    "ep_false_alarm": 0.10351966873706005,
+    "ep_detect": 0.46153846153846156,
+    "succ_alarm": 50,
+    "fail_alarm": 54,
+    "fa_tasks": [
+     [
+      "turn on the stove",
+      6
+     ],
+     [
+      "pick up the bbq sauce and place it in the basket",
+      5
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.02023608768971332,
+    "close_detect": 0.7161290322580646,
+    "ep_false_alarm": 0.08281573498964803,
+    "ep_detect": 0.452991452991453,
+    "succ_alarm": 40,
+    "fail_alarm": 53,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤1N",
+    "settle": 15,
+    "close_false_alarm": 0.03204047217537943,
+    "close_detect": 0.7225806451612903,
+    "ep_false_alarm": 0.09316770186335403,
+    "ep_detect": 0.452991452991453,
+    "succ_alarm": 45,
+    "fail_alarm": 53,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤0.1N",
+    "settle": 15,
+    "close_false_alarm": 0.01517706576728499,
+    "close_detect": 0.7064516129032258,
+    "ep_false_alarm": 0.07867494824016563,
+    "ep_detect": 0.4444444444444444,
+    "succ_alarm": 38,
+    "fail_alarm": 52,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.08263069139966273,
+    "close_detect": 0.6572164948453608,
+    "ep_false_alarm": 0.13043478260869565,
+    "ep_detect": 0.4444444444444444,
+    "succ_alarm": 63,
+    "fail_alarm": 52,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      7
+     ],
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      7
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      4
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0101（夹住时的10%分位）",
+    "settle": 10,
+    "close_false_alarm": 0.10118043844856661,
+    "close_detect": 0.6030927835051546,
+    "ep_false_alarm": 0.14699792960662525,
+    "ep_detect": 0.4444444444444444,
+    "succ_alarm": 71,
+    "fail_alarm": 52,
+    "fa_tasks": [
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      8
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      6
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      6
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0090 且最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.02023608768971332,
+    "close_detect": 0.7032258064516129,
+    "ep_false_alarm": 0.08074534161490683,
+    "ep_detect": 0.4358974358974359,
+    "succ_alarm": 39,
+    "fail_alarm": 51,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      3
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0101 且最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.021922428330522766,
+    "close_detect": 0.7064516129032258,
+    "ep_false_alarm": 0.08281573498964803,
+    "ep_detect": 0.4358974358974359,
+    "succ_alarm": 40,
+    "fail_alarm": 51,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0083 且最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.02023608768971332,
+    "close_detect": 0.7,
+    "ep_false_alarm": 0.08074534161490683,
+    "ep_detect": 0.42735042735042733,
+    "succ_alarm": 39,
+    "fail_alarm": 50,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      3
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0090（夹住时的5%分位）",
+    "settle": 10,
+    "close_false_alarm": 0.05396290050590219,
+    "close_detect": 0.5567010309278351,
+    "ep_false_alarm": 0.08695652173913043,
+    "ep_detect": 0.42735042735042733,
+    "succ_alarm": 42,
+    "fail_alarm": 50,
+    "fa_tasks": [
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      5
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      4
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      4
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤0.1N",
+    "settle": 10,
+    "close_false_alarm": 0.06070826306913996,
+    "close_detect": 0.6365979381443299,
+    "ep_false_alarm": 0.10351966873706005,
+    "ep_detect": 0.42735042735042733,
+    "succ_alarm": 50,
+    "fail_alarm": 50,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      6
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0090 且最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.03372681281618887,
+    "close_detect": 0.5463917525773195,
+    "ep_false_alarm": 0.06418219461697723,
+    "ep_detect": 0.41025641025641024,
+    "succ_alarm": 31,
+    "fail_alarm": 48,
+    "fa_tasks": [
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      3
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0101 且最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.05396290050590219,
+    "close_detect": 0.5824742268041238,
+    "ep_false_alarm": 0.09523809523809523,
+    "ep_detect": 0.41025641025641024,
+    "succ_alarm": 46,
+    "fail_alarm": 48,
+    "fa_tasks": [
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      4
+     ],
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      3
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0083（夹住时的1%分位）",
+    "settle": 10,
+    "close_false_alarm": 0.013490725126475547,
+    "close_detect": 0.4690721649484536,
+    "ep_false_alarm": 0.033126293995859216,
+    "ep_detect": 0.38461538461538464,
+    "succ_alarm": 16,
+    "fail_alarm": 45,
+    "fa_tasks": [
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ],
+     [
+      "pick up the orange juice and place it in the basket",
+      2
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0083 且最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.011804384485666104,
+    "close_detect": 0.46649484536082475,
+    "ep_false_alarm": 0.033126293995859216,
+    "ep_detect": 0.37606837606837606,
+    "succ_alarm": 16,
+    "fail_alarm": 44,
+    "fa_tasks": [
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ],
+     [
+      "pick up the orange juice and place it in the basket",
+      2
+     ]
+    ]
+   }
+  ],
+  "nongrasp_tasks": [
+   "turn on the stove",
+   "turn on the stove and put the moka pot on it"
+  ],
+  "rules_grasp_only": [
+   {
+    "rule": "第5步 开度≤0.0083（夹住时的1%分位）",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.16702819956616052,
+    "ep_false_alarm": 0.01079913606911447,
+    "ep_detect": 0.2336448598130841,
+    "succ_alarm": 5,
+    "fail_alarm": 25,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0090（夹住时的5%分位）",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.16919739696312364,
+    "ep_false_alarm": 0.012958963282937365,
+    "ep_detect": 0.2336448598130841,
+    "succ_alarm": 6,
+    "fail_alarm": 25,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      4
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0101（夹住时的10%分位）",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.17136659436008678,
+    "ep_false_alarm": 0.012958963282937365,
+    "ep_detect": 0.2336448598130841,
+    "succ_alarm": 6,
+    "fail_alarm": 25,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      4
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0083 且最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.15835140997830802,
+    "ep_false_alarm": 0.0064794816414686825,
+    "ep_detect": 0.22429906542056074,
+    "succ_alarm": 3,
+    "fail_alarm": 24,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      2
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0090 且最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.15835140997830802,
+    "ep_false_alarm": 0.0064794816414686825,
+    "ep_detect": 0.22429906542056074,
+    "succ_alarm": 3,
+    "fail_alarm": 24,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      2
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 开度≤0.0101 且最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.0,
+    "close_detect": 0.15835140997830802,
+    "ep_false_alarm": 0.0064794816414686825,
+    "ep_detect": 0.22429906542056074,
+    "succ_alarm": 3,
+    "fail_alarm": 24,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      2
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      1
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤0.1N",
+    "settle": 5,
+    "close_false_alarm": 0.8239316239316239,
+    "close_detect": 0.8177874186550976,
+    "ep_false_alarm": 0.8272138228941684,
+    "ep_detect": 0.8691588785046729,
+    "succ_alarm": 383,
+    "fail_alarm": 93,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.8239316239316239,
+    "close_detect": 0.8199566160520607,
+    "ep_false_alarm": 0.8272138228941684,
+    "ep_detect": 0.8691588785046729,
+    "succ_alarm": 383,
+    "fail_alarm": 93,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤1N",
+    "settle": 5,
+    "close_false_alarm": 0.8290598290598291,
+    "close_detect": 0.8221258134490239,
+    "ep_false_alarm": 0.8272138228941684,
+    "ep_detect": 0.8691588785046729,
+    "succ_alarm": 383,
+    "fail_alarm": 93,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤2N",
+    "settle": 5,
+    "close_false_alarm": 0.8290598290598291,
+    "close_detect": 0.8286334056399133,
+    "ep_false_alarm": 0.8272138228941684,
+    "ep_detect": 0.8691588785046729,
+    "succ_alarm": 383,
+    "fail_alarm": 93,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最小力≤5N",
+    "settle": 5,
+    "close_false_alarm": 0.8427350427350427,
+    "close_detect": 0.8524945770065075,
+    "ep_false_alarm": 0.8423326133909287,
+    "ep_detect": 0.8691588785046729,
+    "succ_alarm": 390,
+    "fail_alarm": 93,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      15
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤5N",
+    "settle": 5,
+    "close_false_alarm": 0.4683760683760684,
+    "close_detect": 0.6355748373101953,
+    "ep_false_alarm": 0.5226781857451404,
+    "ep_detect": 0.6728971962616822,
+    "succ_alarm": 242,
+    "fail_alarm": 72,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      12
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤2N",
+    "settle": 5,
+    "close_false_alarm": 0.4324786324786325,
+    "close_detect": 0.6160520607375272,
+    "ep_false_alarm": 0.4794816414686825,
+    "ep_detect": 0.6635514018691588,
+    "succ_alarm": 222,
+    "fail_alarm": 71,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "put both the cream cheese box and the butter in the basket",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤5N",
+    "settle": 10,
+    "close_false_alarm": 0.40512820512820513,
+    "close_detect": 0.8328445747800587,
+    "ep_false_alarm": 0.46436285097192226,
+    "ep_detect": 0.6542056074766355,
+    "succ_alarm": 215,
+    "fail_alarm": 70,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      14
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤0.5N",
+    "settle": 5,
+    "close_false_alarm": 0.4222222222222222,
+    "close_detect": 0.596529284164859,
+    "ep_false_alarm": 0.468682505399568,
+    "ep_detect": 0.6542056074766355,
+    "succ_alarm": 217,
+    "fail_alarm": 70,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤1N",
+    "settle": 5,
+    "close_false_alarm": 0.4239316239316239,
+    "close_detect": 0.6008676789587852,
+    "ep_false_alarm": 0.4708423326133909,
+    "ep_detect": 0.6542056074766355,
+    "succ_alarm": 218,
+    "fail_alarm": 70,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      12
+     ],
+     [
+      "put both the cream cheese box and the butter in the basket",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第5步 两指最大力≤0.1N",
+    "settle": 5,
+    "close_false_alarm": 0.41367521367521365,
+    "close_detect": 0.5878524945770065,
+    "ep_false_alarm": 0.46436285097192226,
+    "ep_detect": 0.6355140186915887,
+    "succ_alarm": 215,
+    "fail_alarm": 68,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ],
+     [
+      "pick up the ketchup and place it in the basket",
+      11
+     ],
+     [
+      "pick up the black bowl from table center and place it on the plate",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤5N",
+    "settle": 15,
+    "close_false_alarm": 0.38290598290598293,
+    "close_detect": 0.8679245283018868,
+    "ep_false_alarm": 0.46220302375809935,
+    "ep_detect": 0.616822429906542,
+    "succ_alarm": 214,
+    "fail_alarm": 66,
+    "fa_tasks": [
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      15
+     ],
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      14
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤2N",
+    "settle": 10,
+    "close_false_alarm": 0.29572649572649573,
+    "close_detect": 0.8093841642228738,
+    "ep_false_alarm": 0.3542116630669546,
+    "ep_detect": 0.5981308411214953,
+    "succ_alarm": 164,
+    "fail_alarm": 64,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      12
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      11
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      11
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤1N",
+    "settle": 10,
+    "close_false_alarm": 0.24957264957264957,
+    "close_detect": 0.7888563049853372,
+    "ep_false_alarm": 0.2980561555075594,
+    "ep_detect": 0.5887850467289719,
+    "succ_alarm": 138,
+    "fail_alarm": 63,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      12
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      10
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      9
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤2N",
+    "settle": 15,
+    "close_false_alarm": 0.18974358974358974,
+    "close_detect": 0.8415094339622642,
+    "ep_false_alarm": 0.2678185745140389,
+    "ep_detect": 0.5794392523364486,
+    "succ_alarm": 124,
+    "fail_alarm": 62,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the cookie box and place it on the plate",
+      10
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      10
+     ],
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      9
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.21025641025641026,
+    "close_detect": 0.782991202346041,
+    "ep_false_alarm": 0.2570194384449244,
+    "ep_detect": 0.5700934579439252,
+    "succ_alarm": 119,
+    "fail_alarm": 61,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      10
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      9
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      8
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最小力≤0.1N",
+    "settle": 10,
+    "close_false_alarm": 0.18803418803418803,
+    "close_detect": 0.7800586510263929,
+    "ep_false_alarm": 0.23110151187904968,
+    "ep_detect": 0.5607476635514018,
+    "succ_alarm": 107,
+    "fail_alarm": 60,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      10
+     ],
+     [
+      "pick up the black bowl on the ramekin and place it on the plate",
+      8
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      8
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤5N",
+    "settle": 15,
+    "close_false_alarm": 0.30256410256410254,
+    "close_detect": 0.8339622641509434,
+    "ep_false_alarm": 0.38876889848812096,
+    "ep_detect": 0.5607476635514018,
+    "succ_alarm": 180,
+    "fail_alarm": 60,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤5N",
+    "settle": 10,
+    "close_false_alarm": 0.26324786324786326,
+    "close_detect": 0.7653958944281525,
+    "ep_false_alarm": 0.3347732181425486,
+    "ep_detect": 0.5514018691588785,
+    "succ_alarm": 155,
+    "fail_alarm": 59,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      12
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0101（夹住时的10%分位）",
+    "settle": 15,
+    "close_false_alarm": 0.2905982905982906,
+    "close_detect": 0.8264150943396227,
+    "ep_false_alarm": 0.3779697624190065,
+    "ep_detect": 0.5514018691588785,
+    "succ_alarm": 175,
+    "fail_alarm": 59,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      14
+     ],
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0090（夹住时的5%分位）",
+    "settle": 15,
+    "close_false_alarm": 0.26324786324786326,
+    "close_detect": 0.8113207547169812,
+    "ep_false_alarm": 0.34773218142548595,
+    "ep_detect": 0.5420560747663551,
+    "succ_alarm": 161,
+    "fail_alarm": 58,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0083（夹住时的1%分位）",
+    "settle": 15,
+    "close_false_alarm": 0.24786324786324787,
+    "close_detect": 0.8075471698113208,
+    "ep_false_alarm": 0.3326133909287257,
+    "ep_detect": 0.5327102803738317,
+    "succ_alarm": 154,
+    "fail_alarm": 57,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      14
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      13
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      13
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤2N",
+    "settle": 15,
+    "close_false_alarm": 0.13675213675213677,
+    "close_detect": 0.8075471698113208,
+    "ep_false_alarm": 0.20734341252699784,
+    "ep_detect": 0.5233644859813084,
+    "succ_alarm": 96,
+    "fail_alarm": 56,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      9
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      8
+     ],
+     [
+      "pick up the black bowl next to the cookie box and place it on the plate",
+      8
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤1N",
+    "settle": 15,
+    "close_false_alarm": 0.06495726495726496,
+    "close_detect": 0.8113207547169812,
+    "ep_false_alarm": 0.13174946004319654,
+    "ep_detect": 0.48598130841121495,
+    "succ_alarm": 61,
+    "fail_alarm": 52,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      5
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      5
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      4
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤2N",
+    "settle": 10,
+    "close_false_alarm": 0.14358974358974358,
+    "close_detect": 0.7331378299120235,
+    "ep_false_alarm": 0.19870410367170627,
+    "ep_detect": 0.48598130841121495,
+    "succ_alarm": 92,
+    "fail_alarm": 52,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      10
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      8
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      7
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.03418803418803419,
+    "close_detect": 0.7962264150943397,
+    "ep_false_alarm": 0.09935205183585313,
+    "ep_detect": 0.45794392523364486,
+    "succ_alarm": 46,
+    "fail_alarm": 49,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      5
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤1N",
+    "settle": 10,
+    "close_false_alarm": 0.1094017094017094,
+    "close_detect": 0.7214076246334311,
+    "ep_false_alarm": 0.15766738660907129,
+    "ep_detect": 0.45794392523364486,
+    "succ_alarm": 73,
+    "fail_alarm": 49,
+    "fa_tasks": [
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      8
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      7
+     ],
+     [
+      "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      5
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最小力≤0.1N",
+    "settle": 15,
+    "close_false_alarm": 0.02735042735042735,
+    "close_detect": 0.7886792452830189,
+    "ep_false_alarm": 0.09287257019438445,
+    "ep_detect": 0.4485981308411215,
+    "succ_alarm": 43,
+    "fail_alarm": 48,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      5
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.020512820512820513,
+    "close_detect": 0.7849056603773585,
+    "ep_false_alarm": 0.08423326133909287,
+    "ep_detect": 0.4392523364485981,
+    "succ_alarm": 39,
+    "fail_alarm": 47,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤1N",
+    "settle": 15,
+    "close_false_alarm": 0.03247863247863248,
+    "close_detect": 0.7924528301886793,
+    "ep_false_alarm": 0.09503239740820735,
+    "ep_detect": 0.4392523364485981,
+    "succ_alarm": 44,
+    "fail_alarm": 47,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0101（夹住时的10%分位）",
+    "settle": 10,
+    "close_false_alarm": 0.10256410256410256,
+    "close_detect": 0.6598240469208211,
+    "ep_false_alarm": 0.15334773218142547,
+    "ep_detect": 0.4392523364485981,
+    "succ_alarm": 71,
+    "fail_alarm": 47,
+    "fa_tasks": [
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      8
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      6
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      6
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 两指最大力≤0.1N",
+    "settle": 15,
+    "close_false_alarm": 0.015384615384615385,
+    "close_detect": 0.7735849056603774,
+    "ep_false_alarm": 0.07991360691144708,
+    "ep_detect": 0.42990654205607476,
+    "succ_alarm": 37,
+    "fail_alarm": 46,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.08376068376068375,
+    "close_detect": 0.7155425219941349,
+    "ep_false_alarm": 0.13606911447084233,
+    "ep_detect": 0.42990654205607476,
+    "succ_alarm": 63,
+    "fail_alarm": 46,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      7
+     ],
+     [
+      "pick up the black bowl on the wooden cabinet and place it on the plate",
+      7
+     ],
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      4
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0090 且最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.020512820512820513,
+    "close_detect": 0.7735849056603774,
+    "ep_false_alarm": 0.08423326133909287,
+    "ep_detect": 0.4205607476635514,
+    "succ_alarm": 39,
+    "fail_alarm": 45,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      3
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0101 且最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.022222222222222223,
+    "close_detect": 0.7773584905660378,
+    "ep_false_alarm": 0.08639308855291576,
+    "ep_detect": 0.4205607476635514,
+    "succ_alarm": 40,
+    "fail_alarm": 45,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      4
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0090（夹住时的5%分位）",
+    "settle": 10,
+    "close_false_alarm": 0.0547008547008547,
+    "close_detect": 0.6070381231671554,
+    "ep_false_alarm": 0.09071274298056156,
+    "ep_detect": 0.4205607476635514,
+    "succ_alarm": 42,
+    "fail_alarm": 45,
+    "fa_tasks": [
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      5
+     ],
+     [
+      "pick up the black bowl next to the ramekin and place it on the plate",
+      4
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      4
+     ]
+    ]
+   },
+   {
+    "rule": "第15步 开度≤0.0083 且最小力≤0.5N",
+    "settle": 15,
+    "close_false_alarm": 0.020512820512820513,
+    "close_detect": 0.769811320754717,
+    "ep_false_alarm": 0.08423326133909287,
+    "ep_detect": 0.411214953271028,
+    "succ_alarm": 39,
+    "fail_alarm": 44,
+    "fa_tasks": [
+     [
+      "pick up the bbq sauce and place it in the basket",
+      3
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl next to the plate and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 两指最大力≤0.1N",
+    "settle": 10,
+    "close_false_alarm": 0.06153846153846154,
+    "close_detect": 0.6920821114369502,
+    "ep_false_alarm": 0.1079913606911447,
+    "ep_detect": 0.411214953271028,
+    "succ_alarm": 50,
+    "fail_alarm": 44,
+    "fa_tasks": [
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      6
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0090 且最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.03418803418803419,
+    "close_detect": 0.5953079178885631,
+    "ep_false_alarm": 0.06695464362850972,
+    "ep_detect": 0.40186915887850466,
+    "succ_alarm": 31,
+    "fail_alarm": 43,
+    "fa_tasks": [
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      3
+     ],
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0101 且最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.0547008547008547,
+    "close_detect": 0.6363636363636364,
+    "ep_false_alarm": 0.09935205183585313,
+    "ep_detect": 0.40186915887850466,
+    "succ_alarm": 46,
+    "fail_alarm": 43,
+    "fa_tasks": [
+     [
+      "put the black bowl in the bottom drawer of the cabinet and close it",
+      4
+     ],
+     [
+      "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      3
+     ],
+     [
+      "pick up the salad dressing and place it in the basket",
+      3
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0083（夹住时的1%分位）",
+    "settle": 10,
+    "close_false_alarm": 0.013675213675213675,
+    "close_detect": 0.5073313782991202,
+    "ep_false_alarm": 0.03455723542116631,
+    "ep_detect": 0.37383177570093457,
+    "succ_alarm": 16,
+    "fail_alarm": 40,
+    "fa_tasks": [
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ],
+     [
+      "pick up the orange juice and place it in the basket",
+      2
+     ]
+    ]
+   },
+   {
+    "rule": "第10步 开度≤0.0083 且最小力≤0.5N",
+    "settle": 10,
+    "close_false_alarm": 0.011965811965811967,
+    "close_detect": 0.5043988269794721,
+    "ep_false_alarm": 0.03455723542116631,
+    "ep_detect": 0.3644859813084112,
+    "succ_alarm": 16,
+    "fail_alarm": 39,
+    "fa_tasks": [
+     [
+      "put both the alphabet soup and the tomato sauce in the basket",
+      3
+     ],
+     [
+      "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      3
+     ],
+     [
+      "pick up the orange juice and place it in the basket",
+      2
+     ]
+    ]
+   }
+  ],
+  "unproductive_tasks": [
+   [
+    "put both moka pots on the stove",
+    97
+   ],
+   [
+    "put the yellow and white mug in the microwave and close it",
+    87
+   ],
+   [
+    "pick up the book and place it in the back compartment of the caddy",
+    84
+   ],
+   [
+    "turn on the stove and put the moka pot on it",
+    62
+   ],
+   [
+    "put both the alphabet soup and the tomato sauce in the basket",
+    49
+   ],
+   [
+    "pick up the chocolate pudding and place it in the basket",
+    47
+   ]
+  ],
+  "builtin": {
+   "events": {
+    "empty": 418,
+    "drop": 74
+   },
+   "succ_eps_with_event": 158,
+   "fail_eps_with_event": 82
+  }
+ }
+}

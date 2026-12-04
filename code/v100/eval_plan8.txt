@@ -1,0 +1,199 @@
+# 第八轮：确认实验（方法和参数冻结，分析计划先封存：vla_analysis/round8_plan.json）
+# A. 没用过的初始状态（第 10 到 14 号回合）：13 个偏移相机 × 不校正 / 旧搬法 / 新搬法
+libero_spatial yaw-60 10-14
+libero_object yaw-60 10-14
+libero_goal yaw-60 10-14
+libero_10 yaw-60 10-14
+libero_spatial yaw-45 10-14
+libero_object yaw-45 10-14
+libero_goal yaw-45 10-14
+libero_10 yaw-45 10-14
+libero_spatial yaw-30 10-14
+libero_object yaw-30 10-14
+libero_goal yaw-30 10-14
+libero_10 yaw-30 10-14
+libero_spatial yaw-20 10-14
+libero_object yaw-20 10-14
+libero_goal yaw-20 10-14
+libero_10 yaw-20 10-14
+libero_spatial yaw+20 10-14
+libero_object yaw+20 10-14
+libero_goal yaw+20 10-14
+libero_10 yaw+20 10-14
+libero_spatial yaw+30 10-14
+libero_object yaw+30 10-14
+libero_goal yaw+30 10-14
+libero_10 yaw+30 10-14
+libero_spatial yaw+45 10-14
+libero_object yaw+45 10-14
+libero_goal yaw+45 10-14
+libero_10 yaw+45 10-14
+libero_spatial yaw+60 10-14
+libero_object yaw+60 10-14
+libero_goal yaw+60 10-14
+libero_10 yaw+60 10-14
+libero_spatial pitch-10 10-14
+libero_object pitch-10 10-14
+libero_goal pitch-10 10-14
+libero_10 pitch-10 10-14
+libero_spatial pitch+10 10-14
+libero_object pitch+10 10-14
+libero_goal pitch+10 10-14
+libero_10 pitch+10 10-14
+libero_spatial pitch+20 10-14
+libero_object pitch+20 10-14
+libero_goal pitch+20 10-14
+libero_10 pitch+20 10-14
+libero_spatial right+10 10-14
+libero_object right+10 10-14
+libero_goal right+10 10-14
+libero_10 right+10 10-14
+libero_spatial dolly+30 10-14
+libero_object dolly+30 10-14
+libero_goal dolly+30 10-14
+libero_10 dolly+30 10-14
+libero_spatial yaw-60 10-14 depth
+libero_object yaw-60 10-14 depth
+libero_goal yaw-60 10-14 depth
+libero_10 yaw-60 10-14 depth
+libero_spatial yaw-45 10-14 depth
+libero_object yaw-45 10-14 depth
+libero_goal yaw-45 10-14 depth
+libero_10 yaw-45 10-14 depth
+libero_spatial yaw-30 10-14 depth
+libero_object yaw-30 10-14 depth
+libero_goal yaw-30 10-14 depth
+libero_10 yaw-30 10-14 depth
+libero_spatial yaw-20 10-14 depth
+libero_object yaw-20 10-14 depth
+libero_goal yaw-20 10-14 depth
+libero_10 yaw-20 10-14 depth
+libero_spatial yaw+20 10-14 depth
+libero_object yaw+20 10-14 depth
+libero_goal yaw+20 10-14 depth
+libero_10 yaw+20 10-14 depth
+libero_spatial yaw+30 10-14 depth
+libero_object yaw+30 10-14 depth
+libero_goal yaw+30 10-14 depth
+libero_10 yaw+30 10-14 depth
+libero_spatial yaw+45 10-14 depth
+libero_object yaw+45 10-14 depth
+libero_goal yaw+45 10-14 depth
+libero_10 yaw+45 10-14 depth
+libero_spatial yaw+60 10-14 depth
+libero_object yaw+60 10-14 depth
+libero_goal yaw+60 10-14 depth
+libero_10 yaw+60 10-14 depth
+libero_spatial pitch-10 10-14 depth
+libero_object pitch-10 10-14 depth
+libero_goal pitch-10 10-14 depth
+libero_10 pitch-10 10-14 depth
+libero_spatial pitch+10 10-14 depth
+libero_object pitch+10 10-14 depth
+libero_goal pitch+10 10-14 depth
+libero_10 pitch+10 10-14 depth
+libero_spatial pitch+20 10-14 depth
+libero_object pitch+20 10-14 depth
+libero_goal pitch+20 10-14 depth
+libero_10 pitch+20 10-14 depth
+libero_spatial right+10 10-14 depth
+libero_object right+10 10-14 depth
+libero_goal right+10 10-14 depth
+libero_10 right+10 10-14 depth
+libero_spatial dolly+30 10-14 depth
+libero_object dolly+30 10-14 depth
+libero_goal dolly+30 10-14 depth
+libero_10 dolly+30 10-14 depth
+libero_spatial yaw-60 10-14 depth+rwo
+libero_object yaw-60 10-14 depth+rwo
+libero_goal yaw-60 10-14 depth+rwo
+libero_10 yaw-60 10-14 depth+rwo
+libero_spatial yaw-45 10-14 depth+rwo
+libero_object yaw-45 10-14 depth+rwo
+libero_goal yaw-45 10-14 depth+rwo
+libero_10 yaw-45 10-14 depth+rwo
+libero_spatial yaw-30 10-14 depth+rwo
+libero_object yaw-30 10-14 depth+rwo
+libero_goal yaw-30 10-14 depth+rwo
+libero_10 yaw-30 10-14 depth+rwo
+libero_spatial yaw-20 10-14 depth+rwo
+libero_object yaw-20 10-14 depth+rwo
+libero_goal yaw-20 10-14 depth+rwo
+libero_10 yaw-20 10-14 depth+rwo
+libero_spatial yaw+20 10-14 depth+rwo
+libero_object yaw+20 10-14 depth+rwo
+libero_goal yaw+20 10-14 depth+rwo
+libero_10 yaw+20 10-14 depth+rwo
+libero_spatial yaw+30 10-14 depth+rwo
+libero_object yaw+30 10-14 depth+rwo
+libero_goal yaw+30 10-14 depth+rwo
+libero_10 yaw+30 10-14 depth+rwo
+libero_spatial yaw+45 10-14 depth+rwo
+libero_object yaw+45 10-14 depth+rwo
+libero_goal yaw+45 10-14 depth+rwo
+libero_10 yaw+45 10-14 depth+rwo
+libero_spatial yaw+60 10-14 depth+rwo
+libero_object yaw+60 10-14 depth+rwo
+libero_goal yaw+60 10-14 depth+rwo
+libero_10 yaw+60 10-14 depth+rwo
+libero_spatial pitch-10 10-14 depth+rwo
+libero_object pitch-10 10-14 depth+rwo
+libero_goal pitch-10 10-14 depth+rwo
+libero_10 pitch-10 10-14 depth+rwo
+libero_spatial pitch+10 10-14 depth+rwo
+libero_object pitch+10 10-14 depth+rwo
+libero_goal pitch+10 10-14 depth+rwo
+libero_10 pitch+10 10-14 depth+rwo
+libero_spatial pitch+20 10-14 depth+rwo
+libero_object pitch+20 10-14 depth+rwo
+libero_goal pitch+20 10-14 depth+rwo
+libero_10 pitch+20 10-14 depth+rwo
+libero_spatial right+10 10-14 depth+rwo
+libero_object right+10 10-14 depth+rwo
+libero_goal right+10 10-14 depth+rwo
+libero_10 right+10 10-14 depth+rwo
+libero_spatial dolly+30 10-14 depth+rwo
+libero_object dolly+30 10-14 depth+rwo
+libero_goal dolly+30 10-14 depth+rwo
+libero_10 dolly+30 10-14 depth+rwo
+# B. 相机没动或只动一点时，新搬法会不会帮倒忙（第 0 到 4 号回合，和已有的不校正记录配对；已有记录的行自动跳过）
+libero_spatial nominal 5
+libero_object nominal 5
+libero_goal nominal 5
+libero_10 nominal 5
+libero_spatial yaw-10 5
+libero_object yaw-10 5
+libero_goal yaw-10 5
+libero_10 yaw-10 5
+libero_spatial yaw+10 5
+libero_object yaw+10 5
+libero_goal yaw+10 5
+libero_10 yaw+10 5
+libero_spatial right+5 5
+libero_object right+5 5
+libero_goal right+5 5
+libero_10 right+5 5
+libero_spatial dolly+15 5
+libero_object dolly+15 5
+libero_goal dolly+15 5
+libero_10 dolly+15 5
+libero_spatial nominal 5 depth+erot2+etr2+rwo
+libero_object nominal 5 depth+erot2+etr2+rwo
+libero_goal nominal 5 depth+erot2+etr2+rwo
+libero_10 nominal 5 depth+erot2+etr2+rwo
+libero_spatial yaw-10 5 depth+rwo
+libero_object yaw-10 5 depth+rwo
+libero_goal yaw-10 5 depth+rwo
+libero_10 yaw-10 5 depth+rwo
+libero_spatial yaw+10 5 depth+rwo
+libero_object yaw+10 5 depth+rwo
+libero_goal yaw+10 5 depth+rwo
+libero_10 yaw+10 5 depth+rwo
+libero_spatial right+5 5 depth+rwo
+libero_object right+5 5 depth+rwo
+libero_goal right+5 5 depth+rwo
+libero_10 right+5 5 depth+rwo
+libero_spatial dolly+15 5 depth+rwo
+libero_object dolly+15 5 depth+rwo
+libero_goal dolly+15 5 depth+rwo
+libero_10 dolly+15 5 depth+rwo

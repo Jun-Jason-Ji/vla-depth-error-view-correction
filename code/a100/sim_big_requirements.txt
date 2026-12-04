@@ -1,0 +1,11 @@
+fonttools==4.53.1
+h5py==3.16.0
+llvmlite==0.43.0
+matplotlib==3.8.4
+mujoco==2.3.7
+numba==0.60.0
+numpy==1.24.4
+opencv_python_headless==4.9.0.80
+pillow==13.0.0
+robosuite==1.4.0
+scipy==1.12.0

@@ -1,0 +1,7 @@
+02c4eef7f118cbe5925e75e9bfd9981325f8f7b3fb8d6656fd30bdcea6bc34d3 *round9_plan.json
+b61d77aacb9a3b075a2944790512ccd1d6ef156e5cad8c1de58f9fd5fccb0b37 *round9.py
+895a3803f23b66d5db10be7835c32f9b67fd8bf48540875df10d3c1db3688a2a *round8.py
+5f2df70ffb4c6e5d3cc383b1270defd986647b67e2109338c089f0a2c7d9c2c4 *round3.py
+7cc6b6700c10d2e907c14ea427c56f5fd8039f9cbabb3cd9542bd31baef2921b *../UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100/eval_plan9.txt
+eae2e59528a7149b990dc983d2fdf60b79f5c31fb012d2bc66208754d7853e06 *../UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100/libero_eval.py
+# 封存于 2026-12-01 20:45:35（本机时间），第九轮任何回合开始之前。a100 的 libero_eval.py、eval_plan9.txt 与 v100 的逐字节相同。
