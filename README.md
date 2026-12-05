@@ -3,8 +3,8 @@
 Research code, sealed analysis plans and all per-episode records for the manuscript of the same title
 (sim-only; LIBERO; frozen π0.5 and OpenVLA-OFT; third-person camera displaced and corrected by depth reprojection).
 
-> **Status: pre-release.** The OpenVLA-OFT half of the sealed confirmation (round 8) is still running; this
-> repository is completed and given a Zenodo DOI after it is analysed and the manuscript is frozen.
+> **Status: pre-release.** All simulation rounds (3–10) are analysed and included. The repository is given a
+> Zenodo DOI when the manuscript is frozen.
 > Authors: Jun Ji, Pengwei Liu, Qiuhao Wang, Jiayi Liu, Kewen Bi, Shengjie Guo, Xiangyuan Ji,
 > Xiaofei Ji (corresponding). Citation metadata: `CITATION.cff`, `.zenodo.json`.
 
@@ -15,13 +15,14 @@ Research code, sealed analysis plans and all per-episode records for the manuscr
 | `records/a100_pi05/`, `records/v100_oft/` | one JSON line per episode (π0.5 runs on an A100, OpenVLA-OFT on a V100). `records/SOURCES.txt` names the result archive each folder was extracted from, with its SHA-256. |
 | `records/snapshots.json` | for each analysis round, the byte length of every record file in the archive that round's report was computed from (files only grow by appended lines). |
 | `code/a100/`, `code/v100/` | evaluation harness as run on the two servers: `libero_eval.py` (camera displacement, forward / backward warps, depth-error models, contact gate, episode records), policy servers, worker pool, evaluation plans `eval_plan*.txt`. |
-| `analysis/round3.py` … `round9.py` | the analysis of each round; `roundN_report.md` / `roundN_summary.json` are the shipped outputs (reports are in Chinese, the working language of the project; the summaries are language-neutral). |
+| `analysis/round3.py` … `round10.py` | the analysis of each round; `roundN_report.md` / `roundN_summary.json` are the shipped outputs (reports are in Chinese, the working language of the project; the summaries are language-neutral). |
 | `analysis/round8_plan.json`, `round9_plan.json`, `*_SEAL.sha256` | the two sealed studies: hypotheses, tests and decision rules, with the hashes of plan, analysis code and evaluation code recorded before any of their episodes ran. `round8_deviations.md` lists the deviations. |
+| `analysis/round10_levels.py`, `make_round10.py`, `libero_plus_camera_variants.json` | round 10 (exploratory): parameter sweep, robot layer and 1,599 re-implemented LIBERO-Plus camera variants; the per-level addendum, the plan generator and the variant list. The round 10 harness is `code/a100/libero_eval_x.py`, a wrapper that leaves the sealed `libero_eval.py` untouched. |
 | `analysis/audit_2026-12-01_*.py`, `paper_tables.py` | task-level recomputation of the paper's tables. |
 | `analysis/image_diag_20261130/` | image-level diagnosis of the forward warp (16 scenes per setting) and the script for the mechanism figure. |
 | `analysis/fzr_diag_20261203/`, `oft_yaw60_*` | diagnoses of the reference-fill warp and of OpenVLA-OFT at yaw +60°. |
 | `paper/` | LaTeX sources and PDF of the manuscript. |
-| `verify.py`, `SHA256SUMS.txt` | checks every file, then recomputes rounds 6–9 from the records and compares with the shipped summaries. |
+| `verify.py`, `SHA256SUMS.txt` | checks every file, then recomputes rounds 6–10 from the records and compares with the shipped summaries. |
 
 ## Reproduce
 

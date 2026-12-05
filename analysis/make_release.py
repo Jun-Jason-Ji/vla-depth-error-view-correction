@@ -18,27 +18,30 @@ ROOT = Path(__file__).resolve().parents[1]                       # world_model_p
 AN = ROOT / "vla_analysis"
 OUT = Path(sys.argv[1]).resolve()
 RECORD_ARCHIVES = {                                               # newest cumulative archive per server
-    "a100_pi05": AN / "raw_results/ur5_vla_results_20261202_182640.tar.gz",
-    "v100_oft": AN / "raw_results/ur5_vla_results_v100_20261204_050544.tar.gz",
+    "a100_pi05": AN / "raw_results/ur5_vla_results_20261204_155050.tar.gz",
+    "v100_oft": AN / "raw_results/ur5_vla_results_v100_20261205_093231.tar.gz",
 }
 A100_R6, A100_R9 = "ur5_vla_results_20261130_190811.tar.gz", "ur5_vla_results_20261202_182640.tar.gz"
 V100_R7, V100_R9 = "ur5_vla_results_v100_20261203_100304.tar.gz", "ur5_vla_results_v100_20261204_050544.tar.gz"
+A100_R10, V100_R8 = "ur5_vla_results_20261204_155050.tar.gz", "ur5_vla_results_v100_20261205_093231.tar.gz"
 SNAPSHOTS = {                                                     # the archive(s) each shipped report was computed from
     "round6": {"a100_pi05": A100_R6},
     "round7": {"a100_pi05": A100_R9, "v100_oft": V100_R7},
-    "round8": {"a100_pi05": A100_R9, "v100_oft": V100_R9},
+    "round8": {"a100_pi05": A100_R9, "v100_oft": V100_R8},
     "round9": {"a100_pi05": A100_R9, "v100_oft": V100_R9},
+    "round10": {"a100_pi05": A100_R10},
 }
 CODE = {
     "code/a100": ROOT / "UR5真机实验包/code/a100_openpi/ur5_vla_bundle_20261127/a100",
     "code/v100": ROOT / "UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100",
 }
-ANALYSIS = ["round3.py", "round4.py", "round5.py", "round6.py", "round7.py", "round8.py", "round9.py",
+ANALYSIS = ["round3.py", "round4.py", "round5.py", "round6.py", "round7.py", "round8.py", "round9.py", "round10.py", "round10_levels.py", "round10_levels.md",
+            "make_round10.py", "libero_plus_camera_variants.json",
             "round8_plan.json", "round9_plan.json", "round8_SEAL.sha256", "round9_SEAL.sha256", "round8_deviations.md",
             "paper_tables.py", "audit_2026-12-01_load.py", "audit_2026-12-01_stats.py",
             "oft_yaw60_diag_20261203.py", "oft_yaw60_diag_summary.py", "fzr_diag_20261203.py", "make_release.py",
             "release_verify.py"]
-ANALYSIS += [f"round{i}_report.md" for i in range(3, 10)] + [f"round{i}_summary.json" for i in range(3, 10)]
+ANALYSIS += [f"round{i}_report.md" for i in range(3, 11)] + [f"round{i}_summary.json" for i in range(3, 11)]
 DIRS = ["image_diag_20261130", "oft_yaw60_diag_20261203", "oft_yaw60_diag_late", "oft_yaw60_closedloop",
         "fzr_diag_20261203"]
 PRIVATE = re.compile(r"(?:/mnt/c/|C:[\\/])Users[\\/][^\\/]+[\\/]Documents[\\/]xwechat_files[\\/][^\\/]+[\\/]msg[\\/]file[\\/]\d{4}-\d\d[\\/]"
