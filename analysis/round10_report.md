@@ -1,6 +1,6 @@
 # Round 10: parameter sensitivity, robot layer, LIBERO-Plus cameras (exploratory)
 
-Sources: ur5_vla_results_20261204_155050.tar.gz
+Sources: ur5_vla_results_20261204_155050.tar.gz, ur5_vla_results_v100_20261205_211419.tar.gz
 
 Requested by the audit of 2026-12-04. Not sealed; all statements are exploratory. Task-level intervals and tests.
 
@@ -133,6 +133,47 @@ The variants are re-implemented from the published camera transform of LIBERO-Pl
 
 Uncorrected success over 1599 variants: 75.5%. Published uncorrected figures for this policy on these variants: 72.0–76.5%. Ours is within 6 points, so the re-implementation is consistent with the benchmark.
 Camera displacement: median 44 cm, maximum 112 cm.
+
+# openvla_oft
+
+## P3. Robot layer (initial states 0–4)
+
+“+robot”: the moving robot links are drawn into the corrected image as the training camera sees them, rendered by the simulator from the current joint state (an upper bound on a kinematic render).
+
+| camera | depth error | none | forward | forward+robot | fwd+rej+ref | fwd+rej+ref+robot | backward | backward+robot |
+|---|---|---|---|---|---|---|---|---|
+| yaw+45 | none | 59.0 (200) | 72.5 (200) | 83.5 (200) | 82.5 (200) | 94.0 (200) | 70.0 (200) | 92.0 (200) |
+| yaw+45 | sn2 | 59.0 (200) | 51.5 (200) | 83.0 (200) | 57.5 (200) | 93.0 (200) | 58.0 (200) | 86.5 (200) |
+| yaw+45 | sn4 | 59.0 (200) | 41.0 (200) | 80.0 (200) | 40.0 (200) | 90.5 (200) | 47.5 (200) | 86.5 (200) |
+| pitch+20 | none | 71.0 (200) | 84.5 (200) | 89.0 (200) | 92.5 (200) | 97.0 (200) | 93.0 (200) | 92.5 (200) |
+| pitch+20 | sn2 | 71.0 (200) | 84.5 (200) | 87.5 (200) | 85.0 (200) | 94.5 (200) | 93.0 (200) | 96.0 (200) |
+| pitch+20 | sn4 | 71.0 (200) | 81.5 (200) | 84.5 (200) | 76.0 (200) | 92.5 (200) | 93.5 (200) | 92.5 (200) |
+
+**Comparisons with sensor-like errors (k = 2 and 4 pooled, both cameras)**
+
+| first vs second | pairs | second | first | difference (task-level 95%) | p | Holm |
+|---|---|---|---|---|---|---|
+| forward+robot vs forward | 800 | 64.6 | 83.8 | +19.1 [+14.1, +24.5] | 0.0001 | 0.0008 |
+| fwd+rej+ref+robot vs fwd+rej+ref | 800 | 64.6 | 92.6 | +28.0 [+21.0, +35.2] | 0.0001 | 0.0008 |
+| backward+robot vs backward | 800 | 73.0 | 90.4 | +17.4 [+11.5, +23.5] | 0.0001 | 0.0008 |
+| backward+robot vs fwd+rej+ref+robot | 800 | 92.6 | 90.4 | -2.2 [-6.6, +2.5] | 0.384 | 0.384 |
+| backward (no robot) vs fwd+rej+ref+robot | 800 | 92.6 | 73.0 | -19.6 [-26.6, -12.4] | 0.0001 | 0.0008 |
+| backward+robot vs forward+robot | 800 | 83.8 | 90.4 | +6.6 [+1.5, +12.0] | 0.0162 | 0.0324 |
+| backward+robot vs none | 800 | 65.0 | 90.4 | +25.4 [+17.4, +33.6] | 0.0001 | 0.0008 |
+| fwd+rej+ref+robot vs none | 800 | 65.0 | 92.6 | +27.6 [+19.1, +36.6] | 0.0001 | 0.0008 |
+
+**Comparisons with exact depth (both cameras)**
+
+| first vs second | pairs | second | first | difference (task-level 95%) | p | Holm |
+|---|---|---|---|---|---|---|
+| forward+robot vs forward | 400 | 78.5 | 86.2 | +7.8 [+3.0, +12.5] | 0.0047 | 0.0141 |
+| fwd+rej+ref+robot vs fwd+rej+ref | 400 | 87.5 | 95.5 | +8.0 [+4.0, +12.2] | 0.0002 | 0.001 |
+| backward+robot vs backward | 400 | 81.5 | 92.2 | +10.8 [+6.0, +16.0] | 0.0002 | 0.001 |
+| backward+robot vs fwd+rej+ref+robot | 400 | 95.5 | 92.2 | -3.2 [-7.2, +0.8] | 0.162 | 0.162 |
+| backward (no robot) vs fwd+rej+ref+robot | 400 | 95.5 | 81.5 | -14.0 [-20.0, -8.2] | 0.0001 | 0.0008 |
+| backward+robot vs forward+robot | 400 | 86.2 | 92.2 | +6.0 [+2.0, +10.2] | 0.0102 | 0.0204 |
+| backward+robot vs none | 400 | 65.0 | 92.2 | +27.2 [+19.5, +35.5] | 0.0001 | 0.0008 |
+| fwd+rej+ref+robot vs none | 400 | 65.0 | 95.5 | +30.5 [+22.0, +39.2] | 0.0001 | 0.0008 |
 
 ## Episodes lost to errors (round-10 modes; LIBERO-Plus coverage is given by the episode counts above)
 
