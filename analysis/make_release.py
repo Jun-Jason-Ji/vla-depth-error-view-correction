@@ -37,7 +37,7 @@ CODE = {
     "code/v100": ROOT / "UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100",
 }
 ANALYSIS = ["round3.py", "round4.py", "round5.py", "round6.py", "round7.py", "round8.py", "round9.py", "round10.py", "round10_levels.py", "round10_levels.md",
-            "make_round10.py", "libero_plus_camera_variants.json", "p4_capture.py",
+            "make_round10.py", "libero_plus_camera_variants.json", "p4_capture.py", "p4_scene.py", "warp_timing.py", "warp_timing.json",
             "round8_plan.json", "round9_plan.json", "round8_SEAL.sha256", "round9_SEAL.sha256", "round8_deviations.md",
             "paper_tables.py", "audit_2026-12-01_load.py", "audit_2026-12-01_stats.py",
             "oft_yaw60_diag_20261203.py", "oft_yaw60_diag_summary.py", "fzr_diag_20261203.py", "make_release.py",

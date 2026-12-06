@@ -1,0 +1,10 @@
+{
+ "forward": 10.879649984417483,
+ "backward_full_call": 23.668100009672344,
+ "backward": 11.834050004836172,
+ "resolution": 256,
+ "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+ "threads_note": "numpy / OpenCV defaults",
+ "repeats": 100,
+ "statistic": "median ms per frame"
+}
