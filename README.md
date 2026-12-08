@@ -3,8 +3,8 @@
 Research code, sealed analysis plans and all per-episode records for the manuscript of the same title
 (sim-only; LIBERO; frozen π0.5 and OpenVLA-OFT; third-person camera displaced and corrected by depth reprojection).
 
-> **Status: pre-release.** All simulation rounds (3–10) and the image-level check on real LiDAR recordings are analysed and included. The repository is given a
-> Zenodo DOI when the manuscript is frozen.
+> **Archived on Zenodo:** [doi:10.5281/zenodo.24961824](https://doi.org/10.5281/zenodo.24961824) (concept DOI, always the latest version).
+> All simulation rounds (3–11) and the image-level check on real LiDAR recordings are analysed and included; the manuscript is frozen.
 > Authors: Jun Ji, Pengwei Liu, Qiuhao Wang, Jiayi Liu, Kewen Bi, Shengjie Guo, Xiangyuan Ji,
 > Xiaofei Ji (corresponding). Citation metadata: `CITATION.cff`, `.zenodo.json`.
 
