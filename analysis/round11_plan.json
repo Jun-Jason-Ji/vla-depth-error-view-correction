@@ -1,0 +1,106 @@
+{
+ "round": 11,
+ "written": "2026-12-05, before any round-11 episode ran",
+ "status": "pre-specified, exploratory in scope (one policy, two cameras)",
+ "question": "Does the region that the forward warp leaves untransferred cause the loss of success, and is it its size, its fragmentation or its content?",
+ "design": {
+  "policy": "pi05_libero",
+  "cameras": [
+   "yaw+45",
+   "pitch+20"
+  ],
+  "initial_states": "0-4",
+  "tasks": 40,
+  "episodes_per_cell": 200,
+  "reference_cells_already_recorded": [
+   "base",
+   "depth",
+   "depth+dn1",
+   "depth+dn3"
+  ],
+  "A_same_mask_different_fill": {
+   "xog": "all pixels the forward warp leaves to the planar fill get the true training-view colour",
+   "xogr": "only those showing the moving robot",
+   "xogb": "only those not showing it"
+  },
+  "B_controlled_mask_on_true_view": {
+   "xgt": "true training view (sanity)",
+   "xmsK": "K% scattered pixels (new draw each frame) replaced by the planar fill",
+   "xmcK": "K% as one vertical band (position fixed per episode) replaced by the planar fill",
+   "K": [
+    10,
+    25,
+    40
+   ]
+  }
+ },
+ "statistics": "paired episodes, task-level bootstrap interval and sign-flip permutation test (round8.stat), Holm within each family; primary camera yaw+45 (at pitch+20 1% noise costs only 2.5 points, so family A there is descriptive)",
+ "comparisons": {
+  "A1": {
+   "new": "depth+dn1+xog",
+   "ref": "depth+dn1",
+   "camera": "yaw+45",
+   "prediction": "positive and large: if the untransferred region carries the loss, filling it correctly removes most of the 26.5-point loss from 1% noise"
+  },
+  "A2": {
+   "new": "depth+dn1+xog",
+   "ref": "depth+xog",
+   "camera": "yaw+45",
+   "prediction": "small: what noise still costs once the holes are filled correctly (misplaced pixels only)"
+  },
+  "A3": {
+   "new": "depth+xog",
+   "ref": "depth",
+   "camera": "yaw+45",
+   "prediction": "positive: the hole content matters also with exact depth"
+  },
+  "A4": {
+   "new": [
+    "depth+dn1+xogr",
+    "depth+dn1+xogb"
+   ],
+   "ref": "depth+dn1",
+   "camera": "yaw+45",
+   "prediction": "none stated: splits the gain of A1 into robot and background pixels"
+  },
+  "A5": {
+   "new": "depth+dn3+xog",
+   "ref": "depth+dn3",
+   "camera": "yaw+45",
+   "prediction": "positive"
+  },
+  "B1": {
+   "cells": [
+    "depth+xgt",
+    "depth+xms10",
+    "depth+xms25",
+    "depth+xms40",
+    "depth+xmc10",
+    "depth+xmc25",
+    "depth+xmc40"
+   ],
+   "prediction": "success falls as the replaced area grows, for both patterns; depth+xgt close to the unmoved camera"
+  },
+  "B2": {
+   "new": "depth+xmsK",
+   "ref": "depth+xmcK",
+   "pooled_over_K": true,
+   "prediction": "two-sided, none stated: tests whether fragmentation at equal area matters"
+  }
+ },
+ "reading_rules": [
+  "If A1 is not positive, the paper's mechanism claim is withdrawn to an association.",
+  "If A2 is large, misplaced pixels (not holes) carry a substantial part of the noise loss and the paper says so.",
+  "B is read with m_mask_wrong_frac (share of replaced pixels whose fill is visibly wrong), since equal replaced area is not equal wrong area."
+ ],
+ "analysis_script": "round11.py, to be written and tested on synthetic records before the result archive is opened",
+ "code_sha256": {
+  "libero_eval_m.py": "edf1ffd9c035d71c6c19a9fe79e4898f522333f0c0e8d799e841f7ac152bd107",
+  "libero_eval_x.py": "0bba5fe02145b973186cb72f5ef7c727b929b6f4df493d706e0dbbd0374467e5",
+  "libero_eval.py": "eae2e59528a7149b990dc983d2fdf60b79f5c31fb012d2bc66208754d7853e06",
+  "eval_plan11.txt": "cbca003078deff65838cc91441fdc30c688e149f099cea22cf8d5345e94085e1",
+  "pool_m.py": "fc4c0843c905a383958c7dc110ba5eb1ddf589a57b3664e3a399d264ba32f13b",
+  "run_pool_m.sh": "f629559a31fef14192e2ef0012114af4b2fb45a0582e9e0e590bdf757975e530"
+ },
+ "package_sha256": "25e40c9fcbade16f8dd4f52936c469f32e54598e0bc2cbdbbd26b9c19362e9dc"
+}

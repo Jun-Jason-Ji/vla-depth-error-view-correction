@@ -51,7 +51,7 @@ def main():
             ok = False
     print("checksums", "ok" if ok else "FAILED")
     snaps = json.loads((HERE / "records" / "snapshots.json").read_text(encoding="utf-8"))
-    for n in range(3, 11):
+    for n in range(3, 12):
         rnd = f"round{n}"
         if rnd not in snaps:
             print(f"{rnd}: not re-derived (its source archive was not retained)")

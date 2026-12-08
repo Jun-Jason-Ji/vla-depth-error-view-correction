@@ -1,0 +1,1818 @@
+{
+ "pi05_libero": {
+  "A_cells": {
+   "yaw+45|exact": {
+    "none": [
+     76.0,
+     200
+    ],
+    "forward": [
+     80.0,
+     200
+    ],
+    "oracle": [
+     95.5,
+     200
+    ],
+    "robot": [
+     85.5,
+     200
+    ],
+    "background": [
+     93.0,
+     200
+    ],
+    "backward": [
+     91.0,
+     200
+    ],
+    "hole_frac": 0.420976,
+    "hole_robot_frac": 0.022925499999999998
+   },
+   "yaw+45|dn1": {
+    "none": [
+     76.0,
+     200
+    ],
+    "forward": [
+     53.5,
+     200
+    ],
+    "oracle": [
+     95.0,
+     200
+    ],
+    "robot": [
+     75.0,
+     200
+    ],
+    "background": [
+     87.0,
+     200
+    ],
+    "backward": [
+     86.5,
+     200
+    ],
+    "hole_frac": 0.495834,
+    "hole_robot_frac": 0.028254500000000002
+   },
+   "yaw+45|dn3": {
+    "none": [
+     76.0,
+     200
+    ],
+    "forward": [
+     46.0,
+     200
+    ],
+    "oracle": [
+     80.5,
+     200
+    ],
+    "robot": [
+     null,
+     0
+    ],
+    "background": [
+     null,
+     0
+    ],
+    "backward": [
+     78.0,
+     200
+    ],
+    "hole_frac": 0.49351400000000006,
+    "hole_robot_frac": 0.028111
+   },
+   "pitch+20|exact": {
+    "none": [
+     73.0,
+     200
+    ],
+    "forward": [
+     89.5,
+     200
+    ],
+    "oracle": [
+     93.5,
+     200
+    ],
+    "robot": [
+     91.0,
+     200
+    ],
+    "background": [
+     96.0,
+     200
+    ],
+    "backward": [
+     94.5,
+     200
+    ],
+    "hole_frac": 0.302835,
+    "hole_robot_frac": 0.025067
+   },
+   "pitch+20|dn1": {
+    "none": [
+     73.0,
+     200
+    ],
+    "forward": [
+     87.0,
+     200
+    ],
+    "oracle": [
+     96.0,
+     200
+    ],
+    "robot": [
+     86.5,
+     200
+    ],
+    "background": [
+     96.0,
+     200
+    ],
+    "backward": [
+     94.0,
+     200
+    ],
+    "hole_frac": 0.37754999999999994,
+    "hole_robot_frac": 0.034837499999999993
+   },
+   "pitch+20|dn3": {
+    "none": [
+     73.0,
+     200
+    ],
+    "forward": [
+     86.5,
+     200
+    ],
+    "oracle": [
+     96.0,
+     200
+    ],
+    "robot": [
+     null,
+     0
+    ],
+    "background": [
+     null,
+     0
+    ],
+    "backward": [
+     94.0,
+     200
+    ],
+    "hole_frac": 0.3912175,
+    "hole_robot_frac": 0.037007000000000005
+   }
+  },
+  "A|yaw+45": {
+   "A1 oracle fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.0,
+    "ref": 53.5,
+    "won": 86,
+    "lost": 3,
+    "diff": 41.5,
+    "lo": 31.5,
+    "hi": 52.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.7988915866351353e-22,
+    "holm": 0.0010998900109989002
+   },
+   "A2 1% noise vs exact, both with oracle fill": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.0,
+    "ref": 95.5,
+    "won": 7,
+    "lost": 8,
+    "diff": -0.5,
+    "lo": -5.0,
+    "hi": 3.0,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "A3 oracle fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 80.0,
+    "won": 34,
+    "lost": 3,
+    "diff": 15.5,
+    "lo": 8.0,
+    "hi": 23.5,
+    "p_task": 0.0004999500049995,
+    "p_mcnemar": 1.233129296451807e-07,
+    "holm": 0.0034996500349965005
+   },
+   "A4r robot-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 75.0,
+    "ref": 53.5,
+    "won": 55,
+    "lost": 12,
+    "diff": 21.5,
+    "lo": 12.5,
+    "hi": 30.5,
+    "p_task": 0.00029997000299970003,
+    "p_mcnemar": 1.0273195443541005e-07,
+    "holm": 0.0023997600239976003
+   },
+   "A4b background-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 87.0,
+    "ref": 53.5,
+    "won": 74,
+    "lost": 7,
+    "diff": 33.5,
+    "lo": 24.5,
+    "hi": 42.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.1673827557265812e-15,
+    "holm": 0.0010998900109989002
+   },
+   "A5 oracle fill vs forward, 3% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 80.5,
+    "ref": 46.0,
+    "won": 82,
+    "lost": 13,
+    "diff": 34.5,
+    "lo": 21.5,
+    "hi": 47.0,
+    "p_task": 0.00019998000199980003,
+    "p_mcnemar": 2.0830055605008275e-13,
+    "holm": 0.0017998200179982003
+   },
+   "robot-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 85.5,
+    "ref": 80.0,
+    "won": 22,
+    "lost": 11,
+    "diff": 5.5,
+    "lo": -1.0,
+    "hi": 12.5,
+    "p_task": 0.17328267173282672,
+    "p_mcnemar": 0.08014331245794892,
+    "holm": 0.34656534346565343
+   },
+   "background-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.0,
+    "ref": 80.0,
+    "won": 31,
+    "lost": 5,
+    "diff": 13.0,
+    "lo": 7.000000000000001,
+    "hi": 20.0,
+    "p_task": 0.0005999400059994001,
+    "p_mcnemar": 1.2913485988974571e-05,
+    "holm": 0.0035996400359964006
+   },
+   "oracle fill (1% noise) vs forward with exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.0,
+    "ref": 80.0,
+    "won": 35,
+    "lost": 5,
+    "diff": 15.0,
+    "lo": 7.5,
+    "hi": 23.5,
+    "p_task": 0.0008999100089991,
+    "p_mcnemar": 1.382612026645802e-06,
+    "holm": 0.0044995500449955
+   },
+   "oracle fill (exact) vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 76.0,
+    "won": 46,
+    "lost": 7,
+    "diff": 19.5,
+    "lo": 8.5,
+    "hi": 31.5,
+    "p_task": 0.0022997700229977,
+    "p_mcnemar": 4.003196174551249e-08,
+    "holm": 0.0091990800919908
+   },
+   "oracle fill (1% noise) vs backward (1% noise)": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.0,
+    "ref": 86.5,
+    "won": 21,
+    "lost": 4,
+    "diff": 8.5,
+    "lo": 2.5,
+    "hi": 15.5,
+    "p_task": 0.014598540145985401,
+    "p_mcnemar": 0.0009105205535888672,
+    "holm": 0.043795620437956206
+   }
+  },
+  "A|pitch+20": {
+   "A1 oracle fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 87.0,
+    "won": 24,
+    "lost": 6,
+    "diff": 9.0,
+    "lo": 2.5,
+    "hi": 16.5,
+    "p_task": 0.022097790220977902,
+    "p_mcnemar": 0.001430906355381012,
+    "holm": 0.19888011198880112
+   },
+   "A2 1% noise vs exact, both with oracle fill": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 93.5,
+    "won": 10,
+    "lost": 5,
+    "diff": 2.5,
+    "lo": -1.5,
+    "hi": 6.5,
+    "p_task": 0.34636536346365365,
+    "p_mcnemar": 0.3017578125,
+    "holm": 1.0
+   },
+   "A3 oracle fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.5,
+    "ref": 89.5,
+    "won": 14,
+    "lost": 6,
+    "diff": 4.0,
+    "lo": -0.5,
+    "hi": 9.0,
+    "p_task": 0.16978302169783022,
+    "p_mcnemar": 0.11531829833984375,
+    "holm": 0.8489151084891511
+   },
+   "A4r robot-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 86.5,
+    "ref": 87.0,
+    "won": 11,
+    "lost": 12,
+    "diff": -0.5,
+    "lo": -4.5,
+    "hi": 4.0,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "A4b background-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 87.0,
+    "won": 23,
+    "lost": 5,
+    "diff": 9.0,
+    "lo": 3.0,
+    "hi": 16.0,
+    "p_task": 0.0163983601639836,
+    "p_mcnemar": 0.0009122341871261597,
+    "holm": 0.16398360163983602
+   },
+   "A5 oracle fill vs forward, 3% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 86.5,
+    "won": 26,
+    "lost": 7,
+    "diff": 9.5,
+    "lo": 2.0,
+    "hi": 18.0,
+    "p_task": 0.030796920307969204,
+    "p_mcnemar": 0.0013187271542847157,
+    "holm": 0.24637536246375363
+   },
+   "robot-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 91.0,
+    "ref": 89.5,
+    "won": 12,
+    "lost": 9,
+    "diff": 1.5,
+    "lo": -3.5000000000000004,
+    "hi": 6.5,
+    "p_task": 0.7021297870212979,
+    "p_mcnemar": 0.6636238098144531,
+    "holm": 1.0
+   },
+   "background-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 89.5,
+    "won": 20,
+    "lost": 7,
+    "diff": 6.5,
+    "lo": 0.0,
+    "hi": 14.000000000000002,
+    "p_task": 0.10768923107689231,
+    "p_mcnemar": 0.0191572904586792,
+    "holm": 0.6461353864613538
+   },
+   "oracle fill (1% noise) vs forward with exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 89.5,
+    "won": 18,
+    "lost": 5,
+    "diff": 6.5,
+    "lo": 1.0,
+    "hi": 13.0,
+    "p_task": 0.066993300669933,
+    "p_mcnemar": 0.010622024536132812,
+    "holm": 0.468953104689531
+   },
+   "oracle fill (exact) vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.5,
+    "ref": 73.0,
+    "won": 47,
+    "lost": 6,
+    "diff": 20.5,
+    "lo": 12.0,
+    "hi": 30.0,
+    "p_task": 0.00029997000299970003,
+    "p_mcnemar": 5.805322444984995e-09,
+    "holm": 0.0032996700329967
+   },
+   "oracle fill (1% noise) vs backward (1% noise)": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 94.0,
+    "won": 10,
+    "lost": 6,
+    "diff": 2.0,
+    "lo": -2.0,
+    "hi": 6.0,
+    "p_task": 0.48485151484851513,
+    "p_mcnemar": 0.454498291015625,
+    "holm": 1.0
+   }
+  },
+  "B_cells": {
+   "yaw+45|xgt": [
+    96.5,
+    200
+   ],
+   "yaw+45|xms10": {
+    "rate": [
+     96.0,
+     200
+    ],
+    "wrong_frac": 0.053255,
+    "robot_frac": 0.010233
+   },
+   "yaw+45|xms25": {
+    "rate": [
+     97.0,
+     200
+    ],
+    "wrong_frac": 0.133032,
+    "robot_frac": 0.025370500000000004
+   },
+   "yaw+45|xms40": {
+    "rate": [
+     72.5,
+     200
+    ],
+    "wrong_frac": 0.21162599999999998,
+    "robot_frac": 0.039393000000000004
+   },
+   "yaw+45|xmc10": {
+    "rate": [
+     96.5,
+     200
+    ],
+    "wrong_frac": 0.054296,
+    "robot_frac": 0.0101785
+   },
+   "yaw+45|xmc25": {
+    "rate": [
+     91.0,
+     200
+    ],
+    "wrong_frac": 0.13110549999999999,
+    "robot_frac": 0.0289525
+   },
+   "yaw+45|xmc40": {
+    "rate": [
+     79.0,
+     200
+    ],
+    "wrong_frac": 0.2071575,
+    "robot_frac": 0.05324249999999999
+   },
+   "pitch+20|xgt": [
+    96.0,
+    200
+   ],
+   "pitch+20|xms10": {
+    "rate": [
+     97.0,
+     200
+    ],
+    "wrong_frac": 0.0556145,
+    "robot_frac": 0.010197000000000001
+   },
+   "pitch+20|xms25": {
+    "rate": [
+     96.0,
+     200
+    ],
+    "wrong_frac": 0.1389855,
+    "robot_frac": 0.025402499999999995
+   },
+   "pitch+20|xms40": {
+    "rate": [
+     93.0,
+     200
+    ],
+    "wrong_frac": 0.2221735,
+    "robot_frac": 0.0405555
+   },
+   "pitch+20|xmc10": {
+    "rate": [
+     95.5,
+     200
+    ],
+    "wrong_frac": 0.0560975,
+    "robot_frac": 0.010434999999999998
+   },
+   "pitch+20|xmc25": {
+    "rate": [
+     88.0,
+     200
+    ],
+    "wrong_frac": 0.1401315,
+    "robot_frac": 0.0296785
+   },
+   "pitch+20|xmc40": {
+    "rate": [
+     78.5,
+     200
+    ],
+    "wrong_frac": 0.22563449999999996,
+    "robot_frac": 0.053772
+   }
+  },
+  "B|yaw+45": {
+   "scattered 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 96.5,
+    "won": 5,
+    "lost": 6,
+    "diff": -0.5,
+    "lo": -3.0,
+    "hi": 2.0,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "scattered 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 96.5,
+    "won": 5,
+    "lost": 4,
+    "diff": 0.5,
+    "lo": -2.0,
+    "hi": 3.0,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "scattered 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 72.5,
+    "ref": 96.5,
+    "won": 4,
+    "lost": 52,
+    "diff": -24.0,
+    "lo": -34.0,
+    "hi": -15.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 1.1008055578187737e-11,
+    "holm": 0.0010998900109989002
+   },
+   "band 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 96.5,
+    "won": 5,
+    "lost": 5,
+    "diff": 0.0,
+    "lo": -3.5000000000000004,
+    "hi": 3.5000000000000004,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "band 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 91.0,
+    "ref": 96.5,
+    "won": 4,
+    "lost": 15,
+    "diff": -5.5,
+    "lo": -10.0,
+    "hi": -1.5,
+    "p_task": 0.028397160283971604,
+    "p_mcnemar": 0.0192108154296875,
+    "holm": 0.19878012198780123
+   },
+   "band 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 79.0,
+    "ref": 96.5,
+    "won": 2,
+    "lost": 37,
+    "diff": -17.5,
+    "lo": -24.0,
+    "hi": -12.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 2.841261448338628e-09,
+    "holm": 0.0010998900109989002
+   },
+   "B2 scattered vs band, 10%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 96.5,
+    "won": 7,
+    "lost": 8,
+    "diff": -0.5,
+    "lo": -5.0,
+    "hi": 3.5000000000000004,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "B2 scattered vs band, 25%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 91.0,
+    "won": 15,
+    "lost": 3,
+    "diff": 6.0,
+    "lo": 2.0,
+    "hi": 11.0,
+    "p_task": 0.016198380161983803,
+    "p_mcnemar": 0.007537841796875,
+    "holm": 0.12958704129587043
+   },
+   "B2 scattered vs band, 40%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 72.5,
+    "ref": 79.0,
+    "won": 27,
+    "lost": 40,
+    "diff": -6.5,
+    "lo": -17.0,
+    "hi": 3.0,
+    "p_task": 0.27247275272472754,
+    "p_mcnemar": 0.14207137942637568,
+    "holm": 1.0
+   },
+   "B2 scattered vs band, pooled over K": {
+    "n": 600,
+    "tasks": 40,
+    "new": 88.5,
+    "ref": 88.83333333333333,
+    "won": 49,
+    "lost": 51,
+    "diff": -0.3333333333333333,
+    "lo": -4.666666666666667,
+    "hi": 4.166666666666666,
+    "p_task": 0.9421057894210579,
+    "p_mcnemar": 0.9204107626128213,
+    "holm": 1.0
+   },
+   "true view at the displaced camera vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 76.0,
+    "won": 42,
+    "lost": 1,
+    "diff": 20.5,
+    "lo": 11.0,
+    "hi": 31.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 1.000444171950221e-11,
+    "holm": 0.0010998900109989002
+   }
+  },
+  "B|pitch+20": {
+   "scattered 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 96.0,
+    "won": 7,
+    "lost": 5,
+    "diff": 1.0,
+    "lo": -2.0,
+    "hi": 4.0,
+    "p_task": 0.7666233376662334,
+    "p_mcnemar": 0.7744140625,
+    "holm": 1.0
+   },
+   "scattered 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 96.0,
+    "won": 5,
+    "lost": 5,
+    "diff": 0.0,
+    "lo": -3.5000000000000004,
+    "hi": 3.5000000000000004,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "scattered 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.0,
+    "ref": 96.0,
+    "won": 6,
+    "lost": 12,
+    "diff": -3.0,
+    "lo": -8.0,
+    "hi": 1.5,
+    "p_task": 0.31426857314268575,
+    "p_mcnemar": 0.237884521484375,
+    "holm": 1.0
+   },
+   "band 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 96.0,
+    "won": 6,
+    "lost": 7,
+    "diff": -0.5,
+    "lo": -4.0,
+    "hi": 2.5,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "band 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 88.0,
+    "ref": 96.0,
+    "won": 4,
+    "lost": 20,
+    "diff": -8.0,
+    "lo": -13.0,
+    "hi": -3.5000000000000004,
+    "p_task": 0.0045995400459954,
+    "p_mcnemar": 0.001543879508972168,
+    "holm": 0.0275972402759724
+   },
+   "band 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 78.5,
+    "ref": 96.0,
+    "won": 4,
+    "lost": 39,
+    "diff": -17.5,
+    "lo": -24.5,
+    "hi": -10.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.1081526685738936e-08,
+    "holm": 0.0010998900109989002
+   },
+   "B2 scattered vs band, 10%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 95.5,
+    "won": 7,
+    "lost": 4,
+    "diff": 1.5,
+    "lo": -2.5,
+    "hi": 5.5,
+    "p_task": 0.6160383961603839,
+    "p_mcnemar": 0.548828125,
+    "holm": 1.0
+   },
+   "B2 scattered vs band, 25%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 88.0,
+    "won": 18,
+    "lost": 2,
+    "diff": 8.0,
+    "lo": 4.0,
+    "hi": 12.5,
+    "p_task": 0.0025997400259974,
+    "p_mcnemar": 0.0004024505615234375,
+    "holm": 0.0181981801819818
+   },
+   "B2 scattered vs band, 40%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.0,
+    "ref": 78.5,
+    "won": 36,
+    "lost": 7,
+    "diff": 14.5,
+    "lo": 8.0,
+    "hi": 21.0,
+    "p_task": 0.00029997000299970003,
+    "p_mcnemar": 8.963039363152348e-06,
+    "holm": 0.0023997600239976003
+   },
+   "B2 scattered vs band, pooled over K": {
+    "n": 600,
+    "tasks": 40,
+    "new": 95.33333333333333,
+    "ref": 87.33333333333333,
+    "won": 61,
+    "lost": 13,
+    "diff": 8.0,
+    "lo": 4.5,
+    "hi": 11.666666666666666,
+    "p_task": 0.00019998000199980003,
+    "p_mcnemar": 1.3936467518320874e-08,
+    "holm": 0.0017998200179982003
+   },
+   "true view at the displaced camera vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 73.0,
+    "won": 50,
+    "lost": 4,
+    "diff": 23.0,
+    "lo": 14.000000000000002,
+    "hi": 32.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.8029690507812575e-11,
+    "holm": 0.0010998900109989002
+   }
+  },
+  "nominal": [
+   96.5,
+   200
+  ],
+  "errors_round11_modes": {
+   "pi05_libero+depth+dn1+xog": 98
+  }
+ },
+ "openvla_oft": {
+  "A_cells": {
+   "yaw+45|exact": {
+    "none": [
+     59.0,
+     200
+    ],
+    "forward": [
+     72.5,
+     200
+    ],
+    "oracle": [
+     96.5,
+     200
+    ],
+    "robot": [
+     77.5,
+     200
+    ],
+    "background": [
+     95.5,
+     200
+    ],
+    "backward": [
+     70.0,
+     200
+    ],
+    "hole_frac": 0.4203745,
+    "hole_robot_frac": 0.0218315
+   },
+   "yaw+45|dn1": {
+    "none": [
+     59.0,
+     200
+    ],
+    "forward": [
+     51.0,
+     200
+    ],
+    "oracle": [
+     94.5,
+     200
+    ],
+    "robot": [
+     65.0,
+     200
+    ],
+    "background": [
+     87.5,
+     200
+    ],
+    "backward": [
+     48.5,
+     200
+    ],
+    "hole_frac": 0.4954475,
+    "hole_robot_frac": 0.028572
+   },
+   "yaw+45|dn3": {
+    "none": [
+     59.0,
+     200
+    ],
+    "forward": [
+     37.5,
+     200
+    ],
+    "oracle": [
+     75.0,
+     200
+    ],
+    "robot": [
+     null,
+     0
+    ],
+    "background": [
+     null,
+     0
+    ],
+    "backward": [
+     37.5,
+     200
+    ],
+    "hole_frac": 0.4940915,
+    "hole_robot_frac": 0.028574000000000002
+   },
+   "pitch+20|exact": {
+    "none": [
+     71.0,
+     200
+    ],
+    "forward": [
+     84.5,
+     200
+    ],
+    "oracle": [
+     97.0,
+     200
+    ],
+    "robot": [
+     88.5,
+     200
+    ],
+    "background": [
+     97.0,
+     200
+    ],
+    "backward": [
+     93.0,
+     200
+    ],
+    "hole_frac": 0.3023825,
+    "hole_robot_frac": 0.024391
+   },
+   "pitch+20|dn1": {
+    "none": [
+     71.0,
+     200
+    ],
+    "forward": [
+     84.0,
+     200
+    ],
+    "oracle": [
+     95.5,
+     200
+    ],
+    "robot": [
+     87.0,
+     200
+    ],
+    "background": [
+     97.0,
+     200
+    ],
+    "backward": [
+     93.5,
+     200
+    ],
+    "hole_frac": 0.37756,
+    "hole_robot_frac": 0.0344905
+   },
+   "pitch+20|dn3": {
+    "none": [
+     71.0,
+     200
+    ],
+    "forward": [
+     83.0,
+     200
+    ],
+    "oracle": [
+     93.0,
+     200
+    ],
+    "robot": [
+     null,
+     0
+    ],
+    "background": [
+     null,
+     0
+    ],
+    "backward": [
+     94.5,
+     200
+    ],
+    "hole_frac": 0.39123399999999997,
+    "hole_robot_frac": 0.0366075
+   }
+  },
+  "A|yaw+45": {
+   "A1 oracle fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 94.5,
+    "ref": 51.0,
+    "won": 89,
+    "lost": 2,
+    "diff": 43.5,
+    "lo": 32.5,
+    "hi": 54.50000000000001,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.3822316648042255e-24,
+    "holm": 0.0010998900109989002
+   },
+   "A2 1% noise vs exact, both with oracle fill": {
+    "n": 200,
+    "tasks": 40,
+    "new": 94.5,
+    "ref": 96.5,
+    "won": 4,
+    "lost": 8,
+    "diff": -2.0,
+    "lo": -6.5,
+    "hi": 1.5,
+    "p_task": 0.51994800519948,
+    "p_mcnemar": 0.3876953125,
+    "holm": 0.51994800519948
+   },
+   "A3 oracle fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 72.5,
+    "won": 50,
+    "lost": 2,
+    "diff": 24.0,
+    "lo": 14.499999999999998,
+    "hi": 34.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 6.123990203832363e-13,
+    "holm": 0.0010998900109989002
+   },
+   "A4r robot-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 65.0,
+    "ref": 51.0,
+    "won": 41,
+    "lost": 13,
+    "diff": 14.0,
+    "lo": 8.0,
+    "hi": 20.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 0.00017512673440589488,
+    "holm": 0.0010998900109989002
+   },
+   "A4b background-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 87.5,
+    "ref": 51.0,
+    "won": 79,
+    "lost": 6,
+    "diff": 36.5,
+    "lo": 25.5,
+    "hi": 47.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 2.441642201786159e-17,
+    "holm": 0.0010998900109989002
+   },
+   "A5 oracle fill vs forward, 3% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 75.0,
+    "ref": 37.5,
+    "won": 81,
+    "lost": 6,
+    "diff": 37.5,
+    "lo": 26.0,
+    "hi": 48.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 7.034485519207362e-18,
+    "holm": 0.0010998900109989002
+   },
+   "robot-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 77.5,
+    "ref": 72.5,
+    "won": 23,
+    "lost": 13,
+    "diff": 5.0,
+    "lo": -2.0,
+    "hi": 12.5,
+    "p_task": 0.24937506249375063,
+    "p_mcnemar": 0.13249816396273673,
+    "holm": 0.49875012498750126
+   },
+   "background-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 72.5,
+    "won": 50,
+    "lost": 4,
+    "diff": 23.0,
+    "lo": 13.5,
+    "hi": 33.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.8029690507812575e-11,
+    "holm": 0.0010998900109989002
+   },
+   "oracle fill (1% noise) vs forward with exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 94.5,
+    "ref": 72.5,
+    "won": 47,
+    "lost": 3,
+    "diff": 22.0,
+    "lo": 13.0,
+    "hi": 31.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.708322537931963e-11,
+    "holm": 0.0010998900109989002
+   },
+   "oracle fill (exact) vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 59.0,
+    "won": 78,
+    "lost": 3,
+    "diff": 37.5,
+    "lo": 25.0,
+    "hi": 50.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 7.332294385792548e-20,
+    "holm": 0.0010998900109989002
+   },
+   "oracle fill (1% noise) vs backward (1% noise)": {
+    "n": 200,
+    "tasks": 40,
+    "new": 94.5,
+    "ref": 48.5,
+    "won": 93,
+    "lost": 1,
+    "diff": 46.0,
+    "lo": 35.0,
+    "hi": 56.99999999999999,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 9.592548607487504e-27,
+    "holm": 0.0010998900109989002
+   }
+  },
+  "A|pitch+20": {
+   "A1 oracle fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 84.0,
+    "won": 27,
+    "lost": 4,
+    "diff": 11.5,
+    "lo": 4.0,
+    "hi": 20.0,
+    "p_task": 0.007099290070992901,
+    "p_mcnemar": 3.39532271027565e-05,
+    "holm": 0.04259574042595741
+   },
+   "A2 1% noise vs exact, both with oracle fill": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 97.0,
+    "won": 3,
+    "lost": 6,
+    "diff": -1.5,
+    "lo": -4.5,
+    "hi": 1.0,
+    "p_task": 0.5292470752924707,
+    "p_mcnemar": 0.5078125,
+    "holm": 1.0
+   },
+   "A3 oracle fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 84.5,
+    "won": 26,
+    "lost": 1,
+    "diff": 12.5,
+    "lo": 7.000000000000001,
+    "hi": 18.5,
+    "p_task": 0.00019998000199980003,
+    "p_mcnemar": 4.172325134277344e-07,
+    "holm": 0.0017998200179982003
+   },
+   "A4r robot-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 87.0,
+    "ref": 84.0,
+    "won": 12,
+    "lost": 6,
+    "diff": 3.0,
+    "lo": -2.5,
+    "hi": 8.5,
+    "p_task": 0.39836016398360163,
+    "p_mcnemar": 0.237884521484375,
+    "holm": 1.0
+   },
+   "A4b background-only fill vs forward, 1% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 84.0,
+    "won": 27,
+    "lost": 1,
+    "diff": 13.0,
+    "lo": 5.5,
+    "hi": 21.5,
+    "p_task": 0.0018998100189981002,
+    "p_mcnemar": 2.1606683731079102e-07,
+    "holm": 0.013298670132986702
+   },
+   "A5 oracle fill vs forward, 3% noise": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.0,
+    "ref": 83.0,
+    "won": 25,
+    "lost": 5,
+    "diff": 10.0,
+    "lo": 2.5,
+    "hi": 18.5,
+    "p_task": 0.0230976902309769,
+    "p_mcnemar": 0.00032491423189640045,
+    "holm": 0.11548845115488451
+   },
+   "robot-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 88.5,
+    "ref": 84.5,
+    "won": 15,
+    "lost": 7,
+    "diff": 4.0,
+    "lo": -1.0,
+    "hi": 9.5,
+    "p_task": 0.21007899210078992,
+    "p_mcnemar": 0.13380050659179688,
+    "holm": 0.8403159684031597
+   },
+   "background-only fill vs forward, exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 84.5,
+    "won": 27,
+    "lost": 2,
+    "diff": 12.5,
+    "lo": 6.5,
+    "hi": 19.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 1.6242265701293945e-06,
+    "holm": 0.0010998900109989002
+   },
+   "oracle fill (1% noise) vs forward with exact depth": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 84.5,
+    "won": 26,
+    "lost": 4,
+    "diff": 11.0,
+    "lo": 5.5,
+    "hi": 17.5,
+    "p_task": 0.00019998000199980003,
+    "p_mcnemar": 5.947612226009369e-05,
+    "holm": 0.0017998200179982003
+   },
+   "oracle fill (exact) vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 97.0,
+    "ref": 71.0,
+    "won": 53,
+    "lost": 1,
+    "diff": 26.0,
+    "lo": 17.5,
+    "hi": 34.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 6.106226635438361e-15,
+    "holm": 0.0010998900109989002
+   },
+   "oracle fill (1% noise) vs backward (1% noise)": {
+    "n": 200,
+    "tasks": 40,
+    "new": 95.5,
+    "ref": 93.5,
+    "won": 9,
+    "lost": 5,
+    "diff": 2.0,
+    "lo": -2.5,
+    "hi": 6.5,
+    "p_task": 0.541945805419458,
+    "p_mcnemar": 0.4239501953125,
+    "holm": 1.0
+   }
+  },
+  "B_cells": {
+   "yaw+45|xgt": [
+    98.5,
+    200
+   ],
+   "yaw+45|xms10": {
+    "rate": [
+     99.5,
+     200
+    ],
+    "wrong_frac": 0.053222500000000006,
+    "robot_frac": 0.010175
+   },
+   "yaw+45|xms25": {
+    "rate": [
+     96.0,
+     200
+    ],
+    "wrong_frac": 0.13319050000000002,
+    "robot_frac": 0.0257795
+   },
+   "yaw+45|xms40": {
+    "rate": [
+     61.0,
+     200
+    ],
+    "wrong_frac": 0.2135755,
+    "robot_frac": 0.042078500000000005
+   },
+   "yaw+45|xmc10": {
+    "rate": [
+     93.0,
+     200
+    ],
+    "wrong_frac": 0.054687,
+    "robot_frac": 0.010794000000000002
+   },
+   "yaw+45|xmc25": {
+    "rate": [
+     82.5,
+     200
+    ],
+    "wrong_frac": 0.1324895,
+    "robot_frac": 0.030737
+   },
+   "yaw+45|xmc40": {
+    "rate": [
+     60.5,
+     200
+    ],
+    "wrong_frac": 0.208545,
+    "robot_frac": 0.054585499999999995
+   },
+   "pitch+20|xgt": [
+    98.5,
+    200
+   ],
+   "pitch+20|xms10": {
+    "rate": [
+     99.0,
+     200
+    ],
+    "wrong_frac": 0.05561349999999999,
+    "robot_frac": 0.010169000000000001
+   },
+   "pitch+20|xms25": {
+    "rate": [
+     96.5,
+     200
+    ],
+    "wrong_frac": 0.139089,
+    "robot_frac": 0.025553499999999996
+   },
+   "pitch+20|xms40": {
+    "rate": [
+     88.0,
+     200
+    ],
+    "wrong_frac": 0.222274,
+    "robot_frac": 0.04077
+   },
+   "pitch+20|xmc10": {
+    "rate": [
+     96.5,
+     200
+    ],
+    "wrong_frac": 0.056146499999999995,
+    "robot_frac": 0.010461
+   },
+   "pitch+20|xmc25": {
+    "rate": [
+     92.0,
+     200
+    ],
+    "wrong_frac": 0.140121,
+    "robot_frac": 0.029487499999999996
+   },
+   "pitch+20|xmc40": {
+    "rate": [
+     83.5,
+     200
+    ],
+    "wrong_frac": 0.22545,
+    "robot_frac": 0.05373950000000001
+   }
+  },
+  "B|yaw+45": {
+   "scattered 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 99.5,
+    "ref": 98.5,
+    "won": 3,
+    "lost": 1,
+    "diff": 1.0,
+    "lo": -1.0,
+    "hi": 3.0,
+    "p_task": 0.6233376662333766,
+    "p_mcnemar": 0.625,
+    "holm": 1.0
+   },
+   "scattered 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 98.5,
+    "won": 3,
+    "lost": 8,
+    "diff": -2.5,
+    "lo": -7.000000000000001,
+    "hi": 1.0,
+    "p_task": 0.36766323367663234,
+    "p_mcnemar": 0.2265625,
+    "holm": 1.0
+   },
+   "scattered 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 61.0,
+    "ref": 98.5,
+    "won": 1,
+    "lost": 76,
+    "diff": -37.5,
+    "lo": -48.0,
+    "hi": -27.500000000000004,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 1.0323214044661785e-21,
+    "holm": 0.0010998900109989002
+   },
+   "band 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 93.0,
+    "ref": 98.5,
+    "won": 3,
+    "lost": 14,
+    "diff": -5.5,
+    "lo": -10.5,
+    "hi": -1.0,
+    "p_task": 0.0476952304769523,
+    "p_mcnemar": 0.012725830078125,
+    "holm": 0.1907809219078092
+   },
+   "band 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 82.5,
+    "ref": 98.5,
+    "won": 2,
+    "lost": 34,
+    "diff": -16.0,
+    "lo": -23.0,
+    "hi": -9.5,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 1.941225491464138e-08,
+    "holm": 0.0010998900109989002
+   },
+   "band 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 60.5,
+    "ref": 98.5,
+    "won": 1,
+    "lost": 77,
+    "diff": -38.0,
+    "lo": -47.0,
+    "hi": -28.999999999999996,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 5.227781471335135e-22,
+    "holm": 0.0010998900109989002
+   },
+   "B2 scattered vs band, 10%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 99.5,
+    "ref": 93.0,
+    "won": 14,
+    "lost": 1,
+    "diff": 6.5,
+    "lo": 2.0,
+    "hi": 11.5,
+    "p_task": 0.011898810118988102,
+    "p_mcnemar": 0.0009765625,
+    "holm": 0.07139286071392861
+   },
+   "B2 scattered vs band, 25%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.0,
+    "ref": 82.5,
+    "won": 31,
+    "lost": 4,
+    "diff": 13.5,
+    "lo": 7.5,
+    "hi": 20.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 3.4654513001441956e-06,
+    "holm": 0.0010998900109989002
+   },
+   "B2 scattered vs band, 40%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 61.0,
+    "ref": 60.5,
+    "won": 38,
+    "lost": 37,
+    "diff": 0.5,
+    "lo": -10.5,
+    "hi": 11.5,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "B2 scattered vs band, pooled over K": {
+    "n": 600,
+    "tasks": 40,
+    "new": 85.5,
+    "ref": 78.66666666666667,
+    "won": 83,
+    "lost": 42,
+    "diff": 6.833333333333333,
+    "lo": 2.0,
+    "hi": 11.833333333333334,
+    "p_task": 0.013998600139986002,
+    "p_mcnemar": 0.0003098218683780197,
+    "holm": 0.07139286071392861
+   },
+   "true view at the displaced camera vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 98.5,
+    "ref": 59.0,
+    "won": 80,
+    "lost": 1,
+    "diff": 39.5,
+    "lo": 27.500000000000004,
+    "hi": 52.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 6.782881022934827e-23,
+    "holm": 0.0010998900109989002
+   }
+  },
+  "B|pitch+20": {
+   "scattered 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 99.0,
+    "ref": 98.5,
+    "won": 3,
+    "lost": 2,
+    "diff": 0.5,
+    "lo": -1.0,
+    "hi": 2.0,
+    "p_task": 1.0,
+    "p_mcnemar": 1.0,
+    "holm": 1.0
+   },
+   "scattered 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 98.5,
+    "won": 2,
+    "lost": 6,
+    "diff": -2.0,
+    "lo": -4.5,
+    "hi": 0.5,
+    "p_task": 0.28977102289771023,
+    "p_mcnemar": 0.2890625,
+    "holm": 0.7274272572742726
+   },
+   "scattered 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 88.0,
+    "ref": 98.5,
+    "won": 2,
+    "lost": 23,
+    "diff": -10.5,
+    "lo": -18.0,
+    "hi": -4.5,
+    "p_task": 0.0030996900309969004,
+    "p_mcnemar": 1.9431114196777344e-05,
+    "holm": 0.024797520247975203
+   },
+   "band 10% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 98.5,
+    "won": 1,
+    "lost": 5,
+    "diff": -2.0,
+    "lo": -4.0,
+    "hi": -0.5,
+    "p_task": 0.1331866813318668,
+    "p_mcnemar": 0.21875,
+    "holm": 0.5327467253274673
+   },
+   "band 25% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 92.0,
+    "ref": 98.5,
+    "won": 2,
+    "lost": 15,
+    "diff": -6.5,
+    "lo": -10.0,
+    "hi": -3.0,
+    "p_task": 0.0016998300169983002,
+    "p_mcnemar": 0.002349853515625,
+    "holm": 0.015298470152984701
+   },
+   "band 40% vs true view": {
+    "n": 200,
+    "tasks": 40,
+    "new": 83.5,
+    "ref": 98.5,
+    "won": 2,
+    "lost": 32,
+    "diff": -15.0,
+    "lo": -23.0,
+    "hi": -8.0,
+    "p_task": 0.00019998000199980003,
+    "p_mcnemar": 6.938353180885315e-08,
+    "holm": 0.001999800019998
+   },
+   "B2 scattered vs band, 10%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 99.0,
+    "ref": 96.5,
+    "won": 7,
+    "lost": 2,
+    "diff": 2.5,
+    "lo": 0.5,
+    "hi": 4.5,
+    "p_task": 0.0660933906609339,
+    "p_mcnemar": 0.1796875,
+    "holm": 0.39656034396560347
+   },
+   "B2 scattered vs band, 25%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 96.5,
+    "ref": 92.0,
+    "won": 15,
+    "lost": 6,
+    "diff": 4.5,
+    "lo": 0.0,
+    "hi": 9.0,
+    "p_task": 0.07779222077792221,
+    "p_mcnemar": 0.0783538818359375,
+    "holm": 0.39656034396560347
+   },
+   "B2 scattered vs band, 40%": {
+    "n": 200,
+    "tasks": 40,
+    "new": 88.0,
+    "ref": 83.5,
+    "won": 20,
+    "lost": 11,
+    "diff": 4.5,
+    "lo": -1.5,
+    "hi": 11.0,
+    "p_task": 0.24247575242475752,
+    "p_mcnemar": 0.14961278438568115,
+    "holm": 0.7274272572742726
+   },
+   "B2 scattered vs band, pooled over K": {
+    "n": 600,
+    "tasks": 40,
+    "new": 94.5,
+    "ref": 90.66666666666667,
+    "won": 42,
+    "lost": 19,
+    "diff": 3.8333333333333335,
+    "lo": 0.8333333333333334,
+    "hi": 7.000000000000001,
+    "p_task": 0.023397660233976603,
+    "p_mcnemar": 0.004444019471066868,
+    "holm": 0.16378362163783622
+   },
+   "true view at the displaced camera vs none": {
+    "n": 200,
+    "tasks": 40,
+    "new": 98.5,
+    "ref": 71.0,
+    "won": 56,
+    "lost": 1,
+    "diff": 27.5,
+    "lo": 18.5,
+    "hi": 37.0,
+    "p_task": 9.999000099990002e-05,
+    "p_mcnemar": 8.049116928532385e-16,
+    "holm": 0.0010998900109989002
+   }
+  },
+  "nominal": [
+   98.0,
+   200
+  ],
+  "errors_round11_modes": {}
+ }
+}
