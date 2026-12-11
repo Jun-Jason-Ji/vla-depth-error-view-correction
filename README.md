@@ -5,7 +5,7 @@ Research code, pre-specified analysis plans and all per-episode records for the 
 
 > **Archived on Zenodo:** [doi:10.5281/zenodo.24961824](https://doi.org/10.5281/zenodo.24961824) (concept DOI, always the latest version).
 > All simulation rounds (3–13), the action-deviation test and the image-level check on real LiDAR recordings are analysed and included.
-> Version 1.1.0 adds rounds 12 and 13, the action-deviation test, the re-analysis for equivalence, and the revised manuscript; see "Changes in 1.1.0" below.
+> Version 1.1.1 redraws the real-LiDAR figure from the run at the measured board size and adds a DOI to one reference. Version 1.1.0 adds rounds 12 and 13, the action-deviation test, the re-analysis for equivalence, and the revised manuscript; see "Changes in 1.1.0" below.
 > Authors: Jun Ji, Pengwei Liu, Qiuhao Wang, Jiayi Liu, Kewen Bi, Shengjie Guo, Xiangyuan Ji,
 > Xiaofei Ji (corresponding). Citation metadata: `CITATION.cff`, `.zenodo.json`.
 
@@ -56,7 +56,7 @@ used. Server-side default paths in the shell scripts refer to the machines the s
 
 - Added rounds 12 and 13, the action-deviation test, the two failed image-based predictors and the equivalence re-analysis, with their records, plans, hashes and harness code; `verify.py` re-derives rounds 12, 13 and the action-deviation test.
 - `records/v100_oft/` now comes from the later cumulative archive (it contains every earlier line unchanged; `snapshots.json` still gives the prefix each earlier report saw).
-- Real-LiDAR check: the board squares were measured with a ruler (54.8 mm for a nominal 55 mm). `analysis/p4_capture_out/` is now the run at the measured size (`--scale 0.9964`); 1.0.x shipped a run at an estimated scale of 0.975. The differences are small (unfilled share 29.9 % against 14.1 %, before 29.5 % against 14.1 %). `paper/figures/fig_real_lidar.pdf` was drawn from the earlier run and was not redrawn.
+- Real-LiDAR check: the board squares were measured with a ruler (54.8 mm for a nominal 55 mm). `analysis/p4_capture_out/` is now the run at the measured size (`--scale 0.9964`); 1.0.x shipped a run at an estimated scale of 0.975. The differences are small (unfilled share 29.9 % against 14.1 %, before 29.5 % against 14.1 %). From 1.1.1 `paper/figures/fig_real_lidar.pdf` is drawn from this run (`make_fig_real_lidar.py`); in 1.1.0 it was still the figure of the earlier run.
 - Manuscript revised: the loss is attributed to crudely filled pixels, about half of it on the robot's own pixels; the backward warp's pre-specified advantage is stated as an advantage over the planar fill; the remedy depends on the policy.
 
 ## Licence

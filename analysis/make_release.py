@@ -146,7 +146,7 @@ def main():
     (OUT / "paper" / "figures").mkdir(parents=True)
     for n in ("main.tex", "references.bib", "elsarticle.cls", "elsarticle-harv.bst", "main.pdf"):
         shutil.copy2(paper / n, OUT / "paper" / n)
-    for n in ("fig_mechanism.pdf", "fig_real_lidar.pdf", "fig_warps.pdf", "make_fig_warps.py"):
+    for n in ("fig_mechanism.pdf", "fig_real_lidar.pdf", "fig_warps.pdf", "make_fig_warps.py", "make_fig_real_lidar.py"):
         shutil.copy2(paper / "figures" / n, OUT / "paper/figures" / n)
     shutil.copy2(AN / "release_verify.py", OUT / "verify.py")
     for n in ("README.md", "LICENSE", ".gitignore", "CITATION.cff", ".zenodo.json"):
