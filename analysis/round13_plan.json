@@ -1,0 +1,44 @@
+{
+ "round": 13,
+ "written": "2026-12-10, before any round-13 episode ran; exploratory (two policies, one camera, initial states 0-4 used before)",
+ "camera": "yaw+45",
+ "episodes_per_cell": "200 = 4 suites x 10 tasks x initial states 0-4; paired by (suite, task, state) with the reference cells",
+ "statistics": "as rounds 8-12: task-level permutation p and task-level bootstrap 95% interval (round8.stat), Holm within each family, each policy judged separately",
+ "pi05": {
+  "machine": "V100 (software rendering, no native bf16), like round 12 for pi0.5",
+  "reference_modes": ["base", "depth", "depth+dn1", "depth+rwo", "depth+dn1+rwo", "depth+xgt"],
+  "zone_bases": ["depth+dn1"]
+ },
+ "oft": {
+  "machine": "V100",
+  "zone_bases": ["depth+dn1", "depth+dn1+xinp", "depth+dn1+rwo"],
+  "consensus_bases": ["depth+dn1+xinp", "depth+dn1+rwo", "depth+sn2+xinp", "depth+sn2+rwo"],
+  "consensus_tokens": ["xk3a", "xk3d"]
+ },
+ "family_H_hardware": {
+  "question": "Do the pi0.5 reference cells measured on the A100 hold on the V100?",
+  "comparisons": "each of the 6 reference modes: V100 (this round) vs A100 (archive ur5_vla_results_20261207_163707), paired; Holm over 6",
+  "reading": "if every difference lies within +-5 points (task-level 90% interval inside the margin) the round-12 pi0.5 comparisons stand as reported; otherwise round 12 F, C and S for pi0.5 are recomputed against the V100 reference cells and both versions are reported",
+  "note": "from here on the V100 reference cells are the reference for all pi0.5 comparisons of this round"
+ },
+ "family_Z_zones": {
+  "question": "Of the success lost by a correction under 1% per-pixel depth noise, how much is recovered by making one zone of the image correct?",
+  "zones": "partition of the true training view: r moving robot, o the task's objects of interest, b everything else",
+  "value": "v(S) = success rate when the zones in S take the true colour; v(empty) = the base cell; v(r,o,b) = depth+xgt (the true view)",
+  "cells": "per base: S in {r, o, b, ro, rb, ob}",
+  "shapley": "phi_i = sum over orderings of the marginal gain of zone i, averaged over the 6 orderings; phi_r + phi_o + phi_b = v(all) - v(empty) by construction; intervals by task-level bootstrap of all 8 cells jointly",
+  "tests": "Z1 v(r) - v(empty); Z2 v(o) - v(empty); Z3 v(b) - v(empty); Z4 interaction: [v(ro) - v(o)] - [v(r) - v(empty)] and the two analogous ones; Holm over Z1-Z3 per base and policy",
+  "readings": "a zone 'carries' the loss if its Shapley share of v(all) - v(empty) has a 95% interval above one third; 'no zone carries it' if all three intervals include one third; per-pixel efficiency = phi_i / mean zone area is reported, not tested",
+  "no_preset_winner": true
+ },
+ "family_K_consensus": {
+  "question": "For OpenVLA-OFT, whose loss under depth error no correction removes: does a consensus over 3 depth captures help, and is it the action consensus or just the extra depth data?",
+  "arms": "single capture (existing cells: depth+dn1+xinp, depth+dn1+rwo, depth+sn2+xinp, depth+sn2+rwo); xk3d = the 3 captures fused per pixel (median) before one correction and one query; xk3a = 3 corrections, 3 queries, per-dimension median of the 3 action chunks",
+  "tests": "K1 xk3a vs single (4 bases, pooled and each); K2 xk3a vs xk3d (pooled and each); K3 xk3d vs single; Holm over the three pooled tests",
+  "readings": "the action consensus is worth its 3x inference cost only if K2 pooled is positive with Holm p < 0.05; if K3 is positive and K2 is not, the gain is from the extra depth data and the plain depth fusion is the recommendation; if neither K1 nor K3 is positive, more captures do not help OFT",
+  "descriptive": "k_dis (member disagreement) by episode outcome: AUROC for failure, with the caveat from the literature that action disagreement was a weak failure signal for OpenVLA (arXiv 2606.29699, search summary only)",
+  "why_oft_only": "pi0.5 samples its actions: a median over 3 queries would also average the policy's own sampling noise and confound the comparison"
+ },
+ "prior_work_checked_2026-12-10": "search summaries only, papers not read: test-time augmentation with action voting for frozen VLAs exists (arXiv 2604.18107, CVPR 2026); disagreement-based failure detection exists (2606.20754, 2606.21386, 2608.04246) and was weak in one study (2606.29699); no hit for consensus over depth captures or corrected views in a view-correction pipeline",
+ "analysis_script": "round13.py, to be written before the results archive is opened; this plan fixes the comparisons"
+}

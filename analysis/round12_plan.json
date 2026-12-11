@@ -1,0 +1,240 @@
+{
+ "round": 12,
+ "written": "2026-12-08, before any round-12 episode ran",
+ "status": "pre-specified (comparisons, tests and readings fixed here); exploratory in scope: two cameras, initial states 0-4 that earlier studies also used",
+ "question": "Is the forward warp's sensitivity to scattered depth error a property of the direction of sampling or of the planar fill of its holes? Plus three controls that the mechanism section says were not run.",
+ "design": {
+  "policies": [
+   "pi05_libero",
+   "openvla_oft"
+  ],
+  "cameras": [
+   "yaw+45",
+   "pitch+20"
+  ],
+  "initial_states": "0-4",
+  "tasks": 40,
+  "episodes_per_cell": 200,
+  "cells": [
+   {
+    "family": "F",
+    "mode": "depth+dn1+xinp",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "F",
+    "mode": "depth+dn1+xinp",
+    "camera": "pitch+20"
+   },
+   {
+    "family": "F",
+    "mode": "depth+sn2+xinp",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "F",
+    "mode": "depth+sn2+xinp",
+    "camera": "pitch+20"
+   },
+   {
+    "family": "F",
+    "mode": "depth+xinp",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "F",
+    "mode": "depth+xinp",
+    "camera": "pitch+20"
+   },
+   {
+    "family": "F",
+    "mode": "depth+dn1+xbf",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "F",
+    "mode": "depth+sn2+xbf",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "F",
+    "mode": "depth+xbf",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "C",
+    "mode": "depth+dn1+xoga",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "K",
+    "mode": "depth+xms50",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "K",
+    "mode": "depth+xms50",
+    "camera": "pitch+20"
+   },
+   {
+    "family": "K",
+    "mode": "depth+xmc50",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "K",
+    "mode": "depth+xmc50",
+    "camera": "pitch+20"
+   },
+   {
+    "family": "S",
+    "mode": "depth+sn1",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "S",
+    "mode": "depth+sn1",
+    "camera": "pitch+20"
+   },
+   {
+    "family": "S",
+    "mode": "depth+sn1+rwo",
+    "camera": "yaw+45"
+   },
+   {
+    "family": "S",
+    "mode": "depth+sn1+rwo",
+    "camera": "pitch+20"
+   }
+  ],
+  "reference_cells_already_recorded": [
+   "base",
+   "depth",
+   "depth+dn1",
+   "depth+rwo",
+   "depth+dn1+rwo",
+   "depth+sn2",
+   "depth+sn2+rwo",
+   "depth+dn1+xog",
+   "depth+xgt",
+   "depth+xms40",
+   "depth+xmc40"
+  ],
+  "tokens": {
+   "xinp": "forward warp; the pixels it leaves to the planar fill are inpainted (Telea, radius 3)",
+   "xbf": "forward warp; those pixels take the backward warp's colour for the same depth and noise draw",
+   "xoga": "forward warp; the true colour goes to as many randomly chosen transferred pixels as there are holes, holes keep the planar fill",
+   "xms50 / xmc50": "round-11 part B at K = 50",
+   "sn1": "sensor-like error model at its fitted strength (rounds 9 and 10 used 2 and 4)"
+  }
+ },
+ "statistics": "paired episodes, task-level bootstrap interval and sign-flip permutation test (round8.stat, 10,000 resamples), two-sided, Holm within each family and policy; each policy judged separately; primary camera yaw+45, pitch+20 descriptive. Where a comparison is read as no difference: two one-sided tests with a 5-point margin (task-level 90% interval inside +-5).",
+ "comparisons": {
+  "F1": {
+   "new": "depth+dn1+xinp",
+   "ref": "depth+dn1",
+   "camera": "yaw+45",
+   "question": "does a standard hole fill remove the loss from 1% noise?"
+  },
+  "F2": {
+   "new": "depth+dn1+rwo",
+   "ref": "depth+dn1+xinp",
+   "camera": "yaw+45",
+   "question": "is the backward warp still better once the forward warp's holes are inpainted?"
+  },
+  "F3": {
+   "new": "depth+dn1+rwo",
+   "ref": "depth+dn1+xbf",
+   "camera": "yaw+45",
+   "question": "same fill, different transfer: does the direction of sampling matter by itself?"
+  },
+  "F4": {
+   "new": "depth+dn1+xinp",
+   "ref": "depth+xinp",
+   "camera": "yaw+45",
+   "question": "what 1% noise still costs the inpainted forward warp"
+  },
+  "F5": {
+   "new": "depth+sn2+xinp",
+   "ref": "depth+sn2",
+   "camera": "yaw+45",
+   "question": "F1 under the sensor-like error"
+  },
+  "F6": {
+   "new": "depth+sn2+rwo",
+   "ref": "depth+sn2+xinp",
+   "camera": "yaw+45",
+   "question": "F2 under the sensor-like error"
+  },
+  "F7": {
+   "new": "depth+sn2+rwo",
+   "ref": "depth+sn2+xbf",
+   "camera": "yaw+45",
+   "question": "F3 under the sensor-like error"
+  },
+  "C1": {
+   "new": "depth+dn1+xoga",
+   "ref": "depth+dn1",
+   "camera": "yaw+45",
+   "question": "does the true colour on an equal number of transferred pixels help?"
+  },
+  "C2": {
+   "new": "depth+dn1+xog",
+   "ref": "depth+dn1+xoga",
+   "camera": "yaw+45",
+   "question": "oracle colour in the holes against oracle colour on an equal area elsewhere"
+  },
+  "K1": {
+   "new": [
+    "depth+xms50",
+    "depth+xmc50"
+   ],
+   "ref": "depth+xgt",
+   "cameras": [
+    "yaw+45",
+    "pitch+20"
+   ],
+   "question": "loss at 50% missing area"
+  },
+  "K2": {
+   "new": "depth+xms50",
+   "ref": "depth+xms40",
+   "cameras": [
+    "yaw+45",
+    "pitch+20"
+   ],
+   "question": "does the loss keep growing from 40% to 50%?"
+  },
+  "S1": {
+   "new": "depth+sn1+rwo",
+   "ref": "depth+sn1",
+   "cameras": "pooled over both, as in round 9",
+   "question": "backward against forward at the fitted error strength"
+  },
+  "S2": {
+   "new": "depth+sn1+rwo",
+   "ref": "base",
+   "cameras": "pooled over both",
+   "question": "backward against no correction at the fitted strength"
+  },
+  "S3": {
+   "new": "depth+sn1",
+   "ref": "depth",
+   "cameras": [
+    "yaw+45",
+    "pitch+20"
+   ],
+   "question": "what the fitted strength costs the forward warp"
+  }
+ },
+ "readings_fixed_in_advance": [
+  "F2/F6 show the backward warp ahead of the inpainted forward warp (interval excludes zero): the paper keeps its recommendation and reports by how much a standard fill narrows the gap (F1/F5).",
+  "F2/F6 equivalent within 5 points: the paper states that the tolerance comes from how the holes are filled, not from backward sampling, and recommends either; title and abstract keep 'error shape', the remedy section is rewritten.",
+  "F2/F6 neither (no difference detected, equivalence not shown): reported as such, without a recommendation between the two.",
+  "F3/F7 interval excludes zero: the direction of sampling matters beyond the fill; otherwise the paper says the two warps differ through their fill only.",
+  "C2 positive and C1 near zero: the loss is specific to the hole pixels, as the mechanism claims. C1 as large as the oracle fill's gain: the mechanism section is corrected to say that true colour on any equal area recovers the loss.",
+  "K2: reported as measured; it replaces the sentence that K = 50 was not run.",
+  "S1-S3: reported as measured; they replace the limitation that the fitted strength was not run."
+ ],
+ "not_decided_by_this_round": "closed-loop validation on a real robot; forward splats with a larger footprint"
+}

@@ -1,0 +1,1873 @@
+{
+ "pi05_libero": {
+  "H": {
+   "comparisons": {
+    "base: V100 vs A100": {
+     "n": 200,
+     "tasks": 40,
+     "new": 74.0,
+     "ref": 76.0,
+     "won": 9,
+     "lost": 13,
+     "diff": -2.0,
+     "lo": -7.5,
+     "hi": 3.0,
+     "p_task": 0.5954404559544045,
+     "p_mcnemar": 0.5234670639038086,
+     "holm": 1.0,
+     "tost": {
+      "lo90": -6.5,
+      "hi90": 2.5,
+      "equivalent": false,
+      "n": 200
+     }
+    },
+    "depth: V100 vs A100": {
+     "n": 200,
+     "tasks": 40,
+     "new": 78.0,
+     "ref": 80.0,
+     "won": 16,
+     "lost": 20,
+     "diff": -2.0,
+     "lo": -7.5,
+     "hi": 3.5000000000000004,
+     "p_task": 0.6034396560343965,
+     "p_mcnemar": 0.617719317029696,
+     "holm": 1.0,
+     "tost": {
+      "lo90": -6.5,
+      "hi90": 2.5,
+      "equivalent": false,
+      "n": 200
+     }
+    },
+    "depth+dn1: V100 vs A100": {
+     "n": 200,
+     "tasks": 40,
+     "new": 58.5,
+     "ref": 53.5,
+     "won": 34,
+     "lost": 24,
+     "diff": 5.0,
+     "lo": -2.0,
+     "hi": 11.5,
+     "p_task": 0.19718028197180282,
+     "p_mcnemar": 0.2370471147627195,
+     "holm": 1.0,
+     "tost": {
+      "lo90": -0.5,
+      "hi90": 10.5,
+      "equivalent": false,
+      "n": 200
+     }
+    },
+    "depth+rwo: V100 vs A100": {
+     "n": 200,
+     "tasks": 40,
+     "new": 90.0,
+     "ref": 91.0,
+     "won": 9,
+     "lost": 11,
+     "diff": -1.0,
+     "lo": -5.5,
+     "hi": 4.0,
+     "p_task": 0.8496150384961504,
+     "p_mcnemar": 0.8238029479980469,
+     "holm": 1.0,
+     "tost": {
+      "lo90": -5.0,
+      "hi90": 3.0,
+      "equivalent": false,
+      "n": 200
+     }
+    },
+    "depth+dn1+rwo: V100 vs A100": {
+     "n": 200,
+     "tasks": 40,
+     "new": 86.0,
+     "ref": 86.5,
+     "won": 13,
+     "lost": 14,
+     "diff": -0.5,
+     "lo": -5.0,
+     "hi": 4.0,
+     "p_task": 1.0,
+     "p_mcnemar": 1.0,
+     "holm": 1.0,
+     "tost": {
+      "lo90": -4.5,
+      "hi90": 3.0,
+      "equivalent": true,
+      "n": 200
+     }
+    },
+    "depth+xgt: V100 vs A100": {
+     "n": 200,
+     "tasks": 40,
+     "new": 95.5,
+     "ref": 96.5,
+     "won": 5,
+     "lost": 7,
+     "diff": -1.0,
+     "lo": -4.5,
+     "hi": 2.0,
+     "p_task": 0.777022297770223,
+     "p_mcnemar": 0.7744140625,
+     "holm": 1.0,
+     "tost": {
+      "lo90": -4.0,
+      "hi90": 2.0,
+      "equivalent": true,
+      "n": 200
+     }
+    }
+   },
+   "all_within_margin": false,
+   "verdict": "Not every difference lies within ±5 points (base, depth, depth+dn1, depth+rwo): round 12 F, C and S for pi0.5 are recomputed against the V100 reference cells below, and both versions are to be reported.",
+   "round12_recomputed": {
+    "cells": {
+     "yaw+45|exact": {
+      "none": [
+       74.0,
+       200
+      ],
+      "forward": [
+       78.0,
+       200
+      ],
+      "inpaint": [
+       91.0,
+       200
+      ],
+      "backfill": [
+       88.0,
+       200
+      ],
+      "backward": [
+       90.0,
+       200
+      ]
+     },
+     "yaw+45|dn1": {
+      "none": [
+       74.0,
+       200
+      ],
+      "forward": [
+       58.5,
+       200
+      ],
+      "inpaint": [
+       88.5,
+       200
+      ],
+      "backfill": [
+       84.5,
+       200
+      ],
+      "backward": [
+       86.0,
+       200
+      ]
+     },
+     "yaw+45|sn1": {
+      "none": [
+       74.0,
+       200
+      ],
+      "forward": [
+       69.5,
+       200
+      ],
+      "inpaint": [
+       null,
+       0
+      ],
+      "backfill": [
+       null,
+       0
+      ],
+      "backward": [
+       90.0,
+       200
+      ]
+     },
+     "yaw+45|sn2": {
+      "none": [
+       74.0,
+       200
+      ],
+      "forward": [
+       61.5,
+       200
+      ],
+      "inpaint": [
+       89.5,
+       200
+      ],
+      "backfill": [
+       89.0,
+       200
+      ],
+      "backward": [
+       88.0,
+       200
+      ]
+     },
+     "pitch+20|exact": {
+      "none": [
+       73.0,
+       200
+      ],
+      "forward": [
+       89.5,
+       200
+      ],
+      "inpaint": [
+       94.0,
+       200
+      ],
+      "backfill": [
+       null,
+       0
+      ],
+      "backward": [
+       94.5,
+       200
+      ]
+     },
+     "pitch+20|dn1": {
+      "none": [
+       73.0,
+       200
+      ],
+      "forward": [
+       87.0,
+       200
+      ],
+      "inpaint": [
+       92.0,
+       200
+      ],
+      "backfill": [
+       null,
+       0
+      ],
+      "backward": [
+       94.0,
+       200
+      ]
+     },
+     "pitch+20|sn1": {
+      "none": [
+       73.0,
+       200
+      ],
+      "forward": [
+       88.0,
+       200
+      ],
+      "inpaint": [
+       null,
+       0
+      ],
+      "backfill": [
+       null,
+       0
+      ],
+      "backward": [
+       91.5,
+       200
+      ]
+     },
+     "pitch+20|sn2": {
+      "none": [
+       73.0,
+       200
+      ],
+      "forward": [
+       91.0,
+       200
+      ],
+      "inpaint": [
+       94.0,
+       200
+      ],
+      "backfill": [
+       null,
+       0
+      ],
+      "backward": [
+       92.0,
+       200
+      ]
+     }
+    },
+    "F|yaw+45": {
+     "F1 forward+inpaint vs forward, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.5,
+      "ref": 58.5,
+      "won": 65,
+      "lost": 5,
+      "diff": 30.0,
+      "lo": 19.0,
+      "hi": 41.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 2.215352840138473e-14,
+      "holm": 0.0006999300069993001,
+      "tost": null
+     },
+     "F2 backward vs forward+inpaint, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 86.0,
+      "ref": 88.5,
+      "won": 10,
+      "lost": 15,
+      "diff": -2.5,
+      "lo": -8.0,
+      "hi": 3.0,
+      "p_task": 0.47955204479552044,
+      "p_mcnemar": 0.42435622215270996,
+      "holm": 1.0,
+      "tost": {
+       "lo90": -7.0,
+       "hi90": 2.0,
+       "equivalent": false,
+       "n": 200
+      }
+     },
+     "F3 backward vs forward+backward fill, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 86.0,
+      "ref": 84.5,
+      "won": 15,
+      "lost": 12,
+      "diff": 1.5,
+      "lo": -4.0,
+      "hi": 7.000000000000001,
+      "p_task": 0.7235276472352765,
+      "p_mcnemar": 0.7011080384254456,
+      "holm": 1.0,
+      "tost": {
+       "lo90": -3.0,
+       "hi90": 6.0,
+       "equivalent": false,
+       "n": 200
+      }
+     },
+     "F4 1% noise vs exact, forward+inpaint": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.5,
+      "ref": 91.0,
+      "won": 11,
+      "lost": 16,
+      "diff": -2.5,
+      "lo": -8.5,
+      "hi": 3.0,
+      "p_task": 0.5074492550744926,
+      "p_mcnemar": 0.44206833839416504,
+      "holm": 1.0,
+      "tost": null
+     },
+     "F5 forward+inpaint vs forward, sensor k=2": {
+      "n": 200,
+      "tasks": 40,
+      "new": 89.5,
+      "ref": 61.5,
+      "won": 60,
+      "lost": 4,
+      "diff": 28.0,
+      "lo": 18.5,
+      "hi": 38.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 7.363044635805283e-14,
+      "holm": 0.0006999300069993001,
+      "tost": null
+     },
+     "F6 backward vs forward+inpaint, sensor k=2": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.0,
+      "ref": 89.5,
+      "won": 8,
+      "lost": 11,
+      "diff": -1.5,
+      "lo": -6.5,
+      "hi": 3.0,
+      "p_task": 0.6956304369563043,
+      "p_mcnemar": 0.6476058959960938,
+      "holm": 1.0,
+      "tost": {
+       "lo90": -5.5,
+       "hi90": 2.5,
+       "equivalent": false,
+       "n": 200
+      }
+     },
+     "F7 backward vs forward+backward fill, sensor k=2": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.0,
+      "ref": 89.0,
+      "won": 11,
+      "lost": 13,
+      "diff": -1.0,
+      "lo": -6.5,
+      "hi": 4.0,
+      "p_task": 0.8594140585941406,
+      "p_mcnemar": 0.8388197422027588,
+      "holm": 1.0,
+      "tost": {
+       "lo90": -5.5,
+       "hi90": 3.5,
+       "equivalent": false,
+       "n": 200
+      }
+     }
+    },
+    "F_desc|yaw+45": {
+     "forward+inpaint vs forward, exact depth": {
+      "n": 200,
+      "tasks": 40,
+      "new": 91.0,
+      "ref": 78.0,
+      "won": 36,
+      "lost": 10,
+      "diff": 13.0,
+      "lo": 6.0,
+      "hi": 21.0,
+      "p_task": 0.0014998500149985001,
+      "p_mcnemar": 0.00015641720852954677,
+      "holm": 0.007499250074992501,
+      "tost": null
+     },
+     "backward vs forward+inpaint, exact depth": {
+      "n": 200,
+      "tasks": 40,
+      "new": 90.0,
+      "ref": 91.0,
+      "won": 13,
+      "lost": 15,
+      "diff": -1.0,
+      "lo": -8.5,
+      "hi": 5.5,
+      "p_task": 0.904009599040096,
+      "p_mcnemar": 0.8505540192127228,
+      "holm": 1.0,
+      "tost": null
+     },
+     "backward vs forward+backward fill, exact depth": {
+      "n": 200,
+      "tasks": 40,
+      "new": 90.0,
+      "ref": 88.0,
+      "won": 16,
+      "lost": 12,
+      "diff": 2.0,
+      "lo": -5.0,
+      "hi": 8.0,
+      "p_task": 0.6804319568043196,
+      "p_mcnemar": 0.5715881884098053,
+      "holm": 1.0,
+      "tost": null
+     },
+     "forward+inpaint vs none, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.5,
+      "ref": 74.0,
+      "won": 39,
+      "lost": 10,
+      "diff": 14.5,
+      "lo": 3.0,
+      "hi": 26.5,
+      "p_task": 0.022897710228977103,
+      "p_mcnemar": 3.845911694355664e-05,
+      "holm": 0.06869313068693131,
+      "tost": null
+     },
+     "forward+inpaint vs none, sensor k=2": {
+      "n": 200,
+      "tasks": 40,
+      "new": 89.5,
+      "ref": 74.0,
+      "won": 41,
+      "lost": 10,
+      "diff": 15.5,
+      "lo": 5.5,
+      "hi": 27.0,
+      "p_task": 0.009499050094990502,
+      "p_mcnemar": 1.4737715885004832e-05,
+      "holm": 0.03799620037996201,
+      "tost": null
+     }
+    },
+    "F_desc|pitch+20": {
+     "forward+inpaint vs forward, exact": {
+      "n": 200,
+      "tasks": 40,
+      "new": 94.0,
+      "ref": 89.5,
+      "won": 13,
+      "lost": 4,
+      "diff": 4.5,
+      "lo": 0.5,
+      "hi": 8.5,
+      "p_task": 0.06509349065093491,
+      "p_mcnemar": 0.049041748046875,
+      "holm": 0.39056094390560947,
+      "tost": null
+     },
+     "forward+inpaint vs forward, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 92.0,
+      "ref": 87.0,
+      "won": 18,
+      "lost": 8,
+      "diff": 5.0,
+      "lo": 0.0,
+      "hi": 10.0,
+      "p_task": 0.0993900609939006,
+      "p_mcnemar": 0.07551869750022888,
+      "holm": 0.496950304969503,
+      "tost": null
+     },
+     "forward+inpaint vs forward, sensor k=2": {
+      "n": 200,
+      "tasks": 40,
+      "new": 94.0,
+      "ref": 91.0,
+      "won": 10,
+      "lost": 4,
+      "diff": 3.0,
+      "lo": -1.0,
+      "hi": 7.000000000000001,
+      "p_task": 0.24347565243475652,
+      "p_mcnemar": 0.1795654296875,
+      "holm": 0.9739026097390261,
+      "tost": null
+     },
+     "backward vs forward+inpaint, exact": {
+      "n": 200,
+      "tasks": 40,
+      "new": 94.5,
+      "ref": 94.0,
+      "won": 4,
+      "lost": 3,
+      "diff": 0.5,
+      "lo": -2.5,
+      "hi": 3.5000000000000004,
+      "p_task": 1.0,
+      "p_mcnemar": 1.0,
+      "holm": 1.0,
+      "tost": null
+     },
+     "backward vs forward+inpaint, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 94.0,
+      "ref": 92.0,
+      "won": 13,
+      "lost": 9,
+      "diff": 2.0,
+      "lo": -4.0,
+      "hi": 8.5,
+      "p_task": 0.657034296570343,
+      "p_mcnemar": 0.5234670639038086,
+      "holm": 1.0,
+      "tost": null
+     },
+     "backward vs forward+inpaint, sensor k=2": {
+      "n": 200,
+      "tasks": 40,
+      "new": 92.0,
+      "ref": 94.0,
+      "won": 5,
+      "lost": 9,
+      "diff": -2.0,
+      "lo": -6.0,
+      "hi": 1.5,
+      "p_task": 0.46565343465653436,
+      "p_mcnemar": 0.4239501953125,
+      "holm": 1.0,
+      "tost": null
+     }
+    },
+    "C|yaw+45": {
+     "C1 area-matched true colour vs forward, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 76.0,
+      "ref": 58.5,
+      "won": 48,
+      "lost": 13,
+      "diff": 17.5,
+      "lo": 9.5,
+      "hi": 26.0,
+      "p_task": 0.0005999400059994001,
+      "p_mcnemar": 7.665168380445453e-06,
+      "holm": 0.0005999400059994001,
+      "tost": null
+     },
+     "C2 oracle fill of the holes vs area-matched, 1% noise": {
+      "n": 200,
+      "tasks": 40,
+      "new": 95.0,
+      "ref": 76.0,
+      "won": 44,
+      "lost": 6,
+      "diff": 19.0,
+      "lo": 10.5,
+      "hi": 28.000000000000004,
+      "p_task": 0.00019998000199980003,
+      "p_mcnemar": 3.243740565039843e-08,
+      "holm": 0.00039996000399960006,
+      "tost": null
+     }
+    },
+    "K|yaw+45": {
+     "K1 scattered 50% vs true view": {
+      "n": 200,
+      "tasks": 40,
+      "new": 58.5,
+      "ref": 95.5,
+      "won": 5,
+      "lost": 79,
+      "diff": -37.0,
+      "lo": -48.0,
+      "hi": -26.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 3.40181873302281e-18,
+      "holm": 0.0004999500049995,
+      "tost": null
+     },
+     "K1 band 50% vs true view": {
+      "n": 200,
+      "tasks": 40,
+      "new": 72.5,
+      "ref": 95.5,
+      "won": 5,
+      "lost": 51,
+      "diff": -23.0,
+      "lo": -31.0,
+      "hi": -15.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 1.170292474039769e-10,
+      "holm": 0.0004999500049995,
+      "tost": null
+     },
+     "K2 scattered 50% vs scattered 40%": {
+      "n": 200,
+      "tasks": 40,
+      "new": 58.5,
+      "ref": 72.5,
+      "won": 15,
+      "lost": 43,
+      "diff": -14.0,
+      "lo": -23.0,
+      "hi": -5.0,
+      "p_task": 0.004999500049995001,
+      "p_mcnemar": 0.0003069470155465659,
+      "holm": 0.014998500149985002,
+      "tost": null
+     },
+     "band 50% vs band 40%": {
+      "n": 200,
+      "tasks": 40,
+      "new": 72.5,
+      "ref": 79.0,
+      "won": 19,
+      "lost": 32,
+      "diff": -6.5,
+      "lo": -13.0,
+      "hi": -0.5,
+      "p_task": 0.0700929907009299,
+      "p_mcnemar": 0.09191454981585423,
+      "holm": 0.0700929907009299,
+      "tost": null
+     },
+     "scattered vs band, 50%": {
+      "n": 200,
+      "tasks": 40,
+      "new": 58.5,
+      "ref": 72.5,
+      "won": 20,
+      "lost": 48,
+      "diff": -14.0,
+      "lo": -24.5,
+      "hi": -3.5000000000000004,
+      "p_task": 0.018598140185981403,
+      "p_mcnemar": 0.0009143907212875583,
+      "holm": 0.037196280371962806,
+      "tost": null
+     }
+    },
+    "K|pitch+20": {
+     "K1 scattered 50% vs true view": {
+      "n": 200,
+      "tasks": 40,
+      "new": 91.5,
+      "ref": 96.0,
+      "won": 5,
+      "lost": 14,
+      "diff": -4.5,
+      "lo": -10.0,
+      "hi": 0.0,
+      "p_task": 0.1441855814418558,
+      "p_mcnemar": 0.063568115234375,
+      "holm": 0.43255674432556745,
+      "tost": null
+     },
+     "K1 band 50% vs true view": {
+      "n": 200,
+      "tasks": 40,
+      "new": 79.5,
+      "ref": 96.0,
+      "won": 6,
+      "lost": 39,
+      "diff": -16.5,
+      "lo": -25.0,
+      "hi": -9.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 5.417768988991156e-07,
+      "holm": 0.0004999500049995,
+      "tost": null
+     },
+     "K2 scattered 50% vs scattered 40%": {
+      "n": 200,
+      "tasks": 40,
+      "new": 91.5,
+      "ref": 93.0,
+      "won": 7,
+      "lost": 10,
+      "diff": -1.5,
+      "lo": -6.5,
+      "hi": 2.5,
+      "p_task": 0.6915308469153084,
+      "p_mcnemar": 0.629058837890625,
+      "holm": 1.0,
+      "tost": null
+     },
+     "band 50% vs band 40%": {
+      "n": 200,
+      "tasks": 40,
+      "new": 79.5,
+      "ref": 78.5,
+      "won": 19,
+      "lost": 17,
+      "diff": 1.0,
+      "lo": -5.5,
+      "hi": 7.000000000000001,
+      "p_task": 0.8802119788021198,
+      "p_mcnemar": 0.8679394004284404,
+      "holm": 1.0,
+      "tost": null
+     },
+     "scattered vs band, 50%": {
+      "n": 200,
+      "tasks": 40,
+      "new": 91.5,
+      "ref": 79.5,
+      "won": 31,
+      "lost": 7,
+      "diff": 12.0,
+      "lo": 4.5,
+      "hi": 20.0,
+      "p_task": 0.006099390060993901,
+      "p_mcnemar": 0.00011616700794547796,
+      "holm": 0.024397560243975602,
+      "tost": null
+     }
+    },
+    "S": {
+     "S1 backward vs forward, sensor k=1 (both cameras)": {
+      "n": 400,
+      "tasks": 40,
+      "new": 90.75,
+      "ref": 78.75,
+      "won": 66,
+      "lost": 18,
+      "diff": 12.0,
+      "lo": 6.25,
+      "hi": 18.25,
+      "p_task": 0.0005999400059994001,
+      "p_mcnemar": 1.3328736909323258e-07,
+      "holm": 0.0029997000299970002,
+      "tost": {
+       "lo90": 7.0,
+       "hi90": 17.0,
+       "equivalent": false,
+       "n": 400
+      }
+     },
+     "S2 backward vs none, sensor k=1 (both cameras)": {
+      "n": 400,
+      "tasks": 40,
+      "new": 90.75,
+      "ref": 73.5,
+      "won": 89,
+      "lost": 20,
+      "diff": 17.25,
+      "lo": 9.5,
+      "hi": 26.0,
+      "p_task": 0.00039996000399960006,
+      "p_mcnemar": 1.4176630345560646e-11,
+      "holm": 0.0023997600239976003,
+      "tost": null
+     },
+     "S3 forward k=1 vs forward exact, yaw+45": {
+      "n": 200,
+      "tasks": 40,
+      "new": 69.5,
+      "ref": 78.0,
+      "won": 17,
+      "lost": 34,
+      "diff": -8.5,
+      "lo": -17.0,
+      "hi": -0.5,
+      "p_task": 0.067993200679932,
+      "p_mcnemar": 0.024092907698449295,
+      "holm": 0.271972802719728,
+      "tost": null
+     },
+     "S3 forward k=1 vs forward exact, pitch+20": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.0,
+      "ref": 89.5,
+      "won": 11,
+      "lost": 14,
+      "diff": -1.5,
+      "lo": -6.5,
+      "hi": 3.5000000000000004,
+      "p_task": 0.7072292770722928,
+      "p_mcnemar": 0.6900379657745361,
+      "holm": 1.0,
+      "tost": null
+     },
+     "backward k=1 vs backward exact, yaw+45": {
+      "n": 200,
+      "tasks": 40,
+      "new": 90.0,
+      "ref": 90.0,
+      "won": 15,
+      "lost": 15,
+      "diff": 0.0,
+      "lo": -6.5,
+      "hi": 6.0,
+      "p_task": 1.0,
+      "p_mcnemar": 1.0,
+      "holm": 1.0,
+      "tost": null
+     },
+     "backward k=1 vs backward exact, pitch+20": {
+      "n": 200,
+      "tasks": 40,
+      "new": 91.5,
+      "ref": 94.5,
+      "won": 4,
+      "lost": 10,
+      "diff": -3.0,
+      "lo": -7.5,
+      "hi": 1.0,
+      "p_task": 0.2842715728427157,
+      "p_mcnemar": 0.1795654296875,
+      "holm": 0.8528147185281472,
+      "tost": null
+     }
+    },
+    "errors_round12_modes": {}
+   }
+  },
+  "Z": {
+   "depth+dn1": {
+    "cells": {
+     "empty": [
+      58.5,
+      200
+     ],
+     "r": [
+      89.5,
+      200
+     ],
+     "o": [
+      64.5,
+      200
+     ],
+     "b": [
+      86.5,
+      200
+     ],
+     "ro": [
+      89.0,
+      200
+     ],
+     "rb": [
+      96.0,
+      200
+     ],
+     "ob": [
+      90.5,
+      200
+     ],
+     "rob": [
+      95.5,
+      200
+     ]
+    },
+    "zone_area": {
+     "r": 0.10347584166666667,
+     "o": 0.06365945833333332,
+     "b": 0.8328645833333334
+    },
+    "zone_wrong_share": {
+     "r": 0.7073233,
+     "o": 0.5502315249999999,
+     "b": 0.4203918083333334
+    },
+    "Z1-3": {
+     "Z1 v(r) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 89.5,
+      "ref": 58.5,
+      "won": 67,
+      "lost": 5,
+      "diff": 31.0,
+      "lo": 20.5,
+      "hi": 42.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 6.387730835678276e-15,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     },
+     "Z2 v(o) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 64.5,
+      "ref": 58.5,
+      "won": 39,
+      "lost": 27,
+      "diff": 6.0,
+      "lo": -3.0,
+      "hi": 15.5,
+      "p_task": 0.2515748425157484,
+      "p_mcnemar": 0.1752857944430353,
+      "holm": 0.2515748425157484,
+      "tost": null
+     },
+     "Z3 v(b) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 86.5,
+      "ref": 58.5,
+      "won": 64,
+      "lost": 8,
+      "diff": 28.0,
+      "lo": 17.5,
+      "hi": 38.5,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 5.765519304519332e-12,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     }
+    },
+    "joint_episodes": 200,
+    "Z4": {
+     "r|o": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -6.5,
+      "lo": -16.5,
+      "hi": 3.5,
+      "p_task": 0.24387561243875613
+     },
+     "r|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -21.5,
+      "lo": -31.5,
+      "hi": -12.0,
+      "p_task": 0.00019998000199980003
+     },
+     "o|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -2.0,
+      "lo": -13.0,
+      "hi": 8.5,
+      "p_task": 0.793920607939206
+     }
+    },
+    "shapley": {
+     "zones": {
+      "r": {
+       "phi": 17.666666666666668,
+       "lo": 11.083333333333334,
+       "hi": 24.833333333333332,
+       "share": 0.4774774774774775,
+       "share_lo": 0.36440154844109646,
+       "share_hi": 0.5952468487394956,
+       "area": 0.10347584166666667,
+       "per_area_pct": 1.7073228284122037
+      },
+      "o": {
+       "phi": 2.4166666666666665,
+       "lo": -1.0,
+       "hi": 6.0,
+       "share": 0.06531531531531531,
+       "share_lo": -0.03233830845771144,
+       "share_hi": 0.14716369623284517,
+       "area": 0.06365945833333332,
+       "per_area_pct": 0.3796241328370294
+      },
+      "b": {
+       "phi": 16.916666666666668,
+       "lo": 11.164583333333335,
+       "hi": 23.0,
+       "share": 0.45720720720720726,
+       "share_lo": 0.35833333333333334,
+       "share_hi": 0.5698951612903226,
+       "area": 0.8328645833333334,
+       "per_area_pct": 0.20311425176661874
+      }
+     },
+     "total": 37.0,
+     "total_lo": 25.48750000000001,
+     "total_hi": 49.0,
+     "bootstrap_valid": 1.0
+    },
+    "reading": "Carries the loss (share interval above one third): robot, rest."
+   }
+  }
+ },
+ "openvla_oft": {
+  "Z": {
+   "depth+dn1": {
+    "cells": {
+     "empty": [
+      51.0,
+      200
+     ],
+     "r": [
+      85.5,
+      200
+     ],
+     "o": [
+      56.0,
+      200
+     ],
+     "b": [
+      87.0,
+      200
+     ],
+     "ro": [
+      86.5,
+      200
+     ],
+     "rb": [
+      95.5,
+      200
+     ],
+     "ob": [
+      90.0,
+      200
+     ],
+     "rob": [
+      98.5,
+      200
+     ]
+    },
+    "zone_area": {
+     "r": 0.10419834166666667,
+     "o": 0.06374336666666668,
+     "b": 0.8320580666666667
+    },
+    "zone_wrong_share": {
+     "r": 0.7094191166666667,
+     "o": 0.5513129,
+     "b": 0.4203760916666667
+    },
+    "Z1-3": {
+     "Z1 v(r) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 85.5,
+      "ref": 51.0,
+      "won": 72,
+      "lost": 3,
+      "diff": 34.5,
+      "lo": 25.5,
+      "hi": 44.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 3.72567441849804e-18,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     },
+     "Z2 v(o) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 56.0,
+      "ref": 51.0,
+      "won": 24,
+      "lost": 14,
+      "diff": 5.0,
+      "lo": -2.5,
+      "hi": 12.5,
+      "p_task": 0.2535746425357464,
+      "p_mcnemar": 0.14330665429588407,
+      "holm": 0.2535746425357464,
+      "tost": null
+     },
+     "Z3 v(b) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 87.0,
+      "ref": 51.0,
+      "won": 75,
+      "lost": 3,
+      "diff": 36.0,
+      "lo": 26.0,
+      "hi": 46.5,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 5.238237034277805e-19,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     }
+    },
+    "joint_episodes": 200,
+    "Z4": {
+     "r|o": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -4.0,
+      "lo": -13.5,
+      "hi": 6.0,
+      "p_task": 0.49845015498450157
+     },
+     "r|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -26.0,
+      "lo": -35.0,
+      "hi": -17.5,
+      "p_task": 9.999000099990002e-05
+     },
+     "o|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -2.0,
+      "lo": -11.0,
+      "hi": 7.0,
+      "p_task": 0.7536246375362464
+     }
+    },
+    "shapley": {
+     "zones": {
+      "r": {
+       "phi": 20.833333333333332,
+       "lo": 15.583333333333334,
+       "hi": 26.75,
+       "share": 0.43859649122807015,
+       "share_lo": 0.3531330955676213,
+       "share_hi": 0.5381536562918339,
+       "area": 0.10419834166666667,
+       "per_area_pct": 1.9993920248730765
+      },
+      "o": {
+       "phi": 3.3333333333333357,
+       "lo": 0.25,
+       "hi": 6.333333333333333,
+       "share": 0.07017543859649128,
+       "share_lo": 0.005206990979381444,
+       "share_hi": 0.12444636015325669,
+       "area": 0.06374336666666668,
+       "per_area_pct": 0.5229302290800458
+      },
+      "b": {
+       "phi": 23.333333333333332,
+       "lo": 16.5,
+       "hi": 30.75,
+       "share": 0.49122807017543857,
+       "share_lo": 0.4057971014492754,
+       "share_hi": 0.569582230067667,
+       "area": 0.8320580666666667,
+       "per_area_pct": 0.2804291463312135
+      }
+     },
+     "total": 47.5,
+     "total_lo": 36.5,
+     "total_hi": 59.0,
+     "bootstrap_valid": 1.0
+    },
+    "reading": "Carries the loss (share interval above one third): robot, rest."
+   },
+   "depth+dn1+xinp": {
+    "cells": {
+     "empty": [
+      55.0,
+      200
+     ],
+     "r": [
+      88.5,
+      200
+     ],
+     "o": [
+      57.5,
+      200
+     ],
+     "b": [
+      94.0,
+      200
+     ],
+     "ro": [
+      92.0,
+      200
+     ],
+     "rb": [
+      97.5,
+      200
+     ],
+     "ob": [
+      96.0,
+      200
+     ],
+     "rob": [
+      98.5,
+      200
+     ]
+    },
+    "zone_area": {
+     "r": 0.10356005000000001,
+     "o": 0.06360821666666666,
+     "b": 0.8328315666666667
+    },
+    "zone_wrong_share": {
+     "r": 0.6397399666666667,
+     "o": 0.5125575916666666,
+     "b": 0.31194931666666664
+    },
+    "Z1-3": {
+     "Z1 v(r) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 88.5,
+      "ref": 55.0,
+      "won": 71,
+      "lost": 4,
+      "diff": 33.5,
+      "lo": 21.5,
+      "hi": 46.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 6.8071061652263e-17,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     },
+     "Z2 v(o) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 57.5,
+      "ref": 55.0,
+      "won": 19,
+      "lost": 14,
+      "diff": 2.5,
+      "lo": -4.0,
+      "hi": 9.5,
+      "p_task": 0.5662433756624338,
+      "p_mcnemar": 0.48685024166479707,
+      "holm": 0.5662433756624338,
+      "tost": null
+     },
+     "Z3 v(b) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 94.0,
+      "ref": 55.0,
+      "won": 81,
+      "lost": 3,
+      "diff": 39.0,
+      "lo": 28.000000000000004,
+      "hi": 50.0,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 1.0221367431741194e-20,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     }
+    },
+    "joint_episodes": 200,
+    "Z4": {
+     "r|o": {
+      "n": 200,
+      "tasks": 40,
+      "diff": 1.0,
+      "lo": -7.0,
+      "hi": 9.0,
+      "p_task": 0.9004099590040996
+     },
+     "r|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -30.0,
+      "lo": -41.5,
+      "hi": -18.5,
+      "p_task": 9.999000099990002e-05
+     },
+     "o|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -0.5,
+      "lo": -7.5,
+      "hi": 6.5,
+      "p_task": 1.0
+     }
+    },
+    "shapley": {
+     "zones": {
+      "r": {
+       "phi": 18.333333333333332,
+       "lo": 12.666666666666666,
+       "hi": 24.333333333333332,
+       "share": 0.42145593869731807,
+       "share_lo": 0.3486835803589433,
+       "share_hi": 0.489010989010989,
+       "area": 0.10356005000000001,
+       "per_area_pct": 1.7703094323856863
+      },
+      "o": {
+       "phi": 2.0833333333333286,
+       "lo": -0.9166666666666666,
+       "hi": 5.166666666666667,
+       "share": 0.04789272030651331,
+       "share_lo": -0.022988505747126436,
+       "share_hi": 0.11512027491408934,
+       "area": 0.06360821666666666,
+       "per_area_pct": 0.3275258201705066
+      },
+      "b": {
+       "phi": 23.083333333333332,
+       "lo": 16.583333333333332,
+       "hi": 29.833333333333332,
+       "share": 0.5306513409961686,
+       "share_lo": 0.46138211382113825,
+       "share_hi": 0.6111111111111112,
+       "area": 0.8328315666666667,
+       "per_area_pct": 0.2771668877264378
+      }
+     },
+     "total": 43.49999999999999,
+     "total_lo": 31.5,
+     "total_hi": 55.5,
+     "bootstrap_valid": 1.0
+    },
+    "reading": "Carries the loss (share interval above one third): robot, rest."
+   },
+   "depth+dn1+rwo": {
+    "cells": {
+     "empty": [
+      48.5,
+      200
+     ],
+     "r": [
+      89.0,
+      200
+     ],
+     "o": [
+      55.0,
+      200
+     ],
+     "b": [
+      82.0,
+      200
+     ],
+     "ro": [
+      97.0,
+      200
+     ],
+     "rb": [
+      96.5,
+      200
+     ],
+     "ob": [
+      90.0,
+      200
+     ],
+     "rob": [
+      98.5,
+      200
+     ]
+    },
+    "zone_area": {
+     "r": 0.10512051666666666,
+     "o": 0.06299768333333335,
+     "b": 0.8318818583333333
+    },
+    "zone_wrong_share": {
+     "r": 0.6271533083333334,
+     "o": 0.4643809833333334,
+     "b": 0.3594776333333333
+    },
+    "Z1-3": {
+     "Z1 v(r) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 89.0,
+      "ref": 48.5,
+      "won": 85,
+      "lost": 4,
+      "diff": 40.5,
+      "lo": 28.499999999999996,
+      "hi": 52.5,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 8.269208261418977e-21,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     },
+     "Z2 v(o) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 55.0,
+      "ref": 48.5,
+      "won": 23,
+      "lost": 10,
+      "diff": 6.5,
+      "lo": 1.5,
+      "hi": 12.0,
+      "p_task": 0.0331966803319668,
+      "p_mcnemar": 0.03508203336969018,
+      "holm": 0.0331966803319668,
+      "tost": null
+     },
+     "Z3 v(b) - v(none)": {
+      "n": 200,
+      "tasks": 40,
+      "new": 82.0,
+      "ref": 48.5,
+      "won": 75,
+      "lost": 8,
+      "diff": 33.5,
+      "lo": 23.0,
+      "hi": 44.5,
+      "p_task": 9.999000099990002e-05,
+      "p_mcnemar": 9.099722954884666e-15,
+      "holm": 0.00029997000299970003,
+      "tost": null
+     }
+    },
+    "joint_episodes": 200,
+    "Z4": {
+     "r|o": {
+      "n": 200,
+      "tasks": 40,
+      "diff": 1.5,
+      "lo": -3.5,
+      "hi": 6.5,
+      "p_task": 0.7010298970102989
+     },
+     "r|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": -26.0,
+      "lo": -38.5,
+      "hi": -14.0,
+      "p_task": 0.00039996000399960006
+     },
+     "o|b": {
+      "n": 200,
+      "tasks": 40,
+      "diff": 1.5,
+      "lo": -4.5,
+      "hi": 7.5,
+      "p_task": 0.7566243375662434
+     }
+    },
+    "shapley": {
+     "zones": {
+      "r": {
+       "phi": 25.75,
+       "lo": 18.666666666666668,
+       "hi": 33.0,
+       "share": 0.515,
+       "share_lo": 0.43600904304029303,
+       "share_hi": 0.5888888888888889,
+       "area": 0.10512051666666666,
+       "per_area_pct": 2.449569391068759
+      },
+      "o": {
+       "phi": 5.500000000000003,
+       "lo": 2.3333333333333335,
+       "hi": 9.166666666666666,
+       "share": 0.11000000000000006,
+       "share_lo": 0.04943372044360744,
+       "share_hi": 0.1849327613026243,
+       "area": 0.06299768333333335,
+       "per_area_pct": 0.8730479771610652
+      },
+      "b": {
+       "phi": 18.75,
+       "lo": 13.083333333333334,
+       "hi": 24.666666666666668,
+       "share": 0.375,
+       "share_lo": 0.30709456362302895,
+       "share_hi": 0.44074247144340595,
+       "area": 0.8318818583333333,
+       "per_area_pct": 0.2253925820376157
+      }
+     },
+     "total": 50.0,
+     "total_lo": 38.5,
+     "total_hi": 62.0,
+     "bootstrap_valid": 1.0
+    },
+    "reading": "Carries the loss (share interval above one third): robot."
+   }
+  },
+  "K": {
+   "cells": {
+    "depth+dn1+xinp": {
+     "single": [
+      55.0,
+      200
+     ],
+     "xk3d": [
+      64.0,
+      200
+     ],
+     "xk3a": [
+      50.5,
+      200
+     ]
+    },
+    "depth+dn1+rwo": {
+     "single": [
+      48.5,
+      200
+     ],
+     "xk3d": [
+      49.5,
+      200
+     ],
+     "xk3a": [
+      51.0,
+      200
+     ]
+    },
+    "depth+sn2+xinp": {
+     "single": [
+      47.5,
+      200
+     ],
+     "xk3d": [
+      49.0,
+      200
+     ],
+     "xk3a": [
+      45.5,
+      200
+     ]
+    },
+    "depth+sn2+rwo": {
+     "single": [
+      58.0,
+      200
+     ],
+     "xk3d": [
+      61.0,
+      200
+     ],
+     "xk3a": [
+      54.5,
+      200
+     ]
+    }
+   },
+   "pooled": {
+    "K1 action median vs single, pooled over 4 bases": {
+     "n": 800,
+     "tasks": 40,
+     "new": 50.375,
+     "ref": 52.25,
+     "won": 43,
+     "lost": 58,
+     "diff": -1.875,
+     "lo": -4.375,
+     "hi": 0.625,
+     "p_task": 0.1740825917408259,
+     "p_mcnemar": 0.16327926185142788,
+     "holm": 0.1740825917408259,
+     "tost": null
+    },
+    "K2 action median vs depth fusion, pooled over 4 bases": {
+     "n": 800,
+     "tasks": 40,
+     "new": 50.375,
+     "ref": 55.875,
+     "won": 36,
+     "lost": 80,
+     "diff": -5.5,
+     "lo": -8.5,
+     "hi": -2.625,
+     "p_task": 0.0012998700129987,
+     "p_mcnemar": 5.4004505269050944e-05,
+     "holm": 0.0038996100389961,
+     "tost": null
+    },
+    "K3 depth fusion vs single, pooled over 4 bases": {
+     "n": 800,
+     "tasks": 40,
+     "new": 55.875,
+     "ref": 52.25,
+     "won": 73,
+     "lost": 44,
+     "diff": 3.625,
+     "lo": 1.0,
+     "hi": 6.375,
+     "p_task": 0.018998100189981004,
+     "p_mcnemar": 0.009340760589436515,
+     "holm": 0.03799620037996201,
+     "tost": null
+    }
+   },
+   "each": {
+    "K1 depth+dn1+xinp": {
+     "n": 200,
+     "tasks": 40,
+     "new": 50.5,
+     "ref": 55.0,
+     "won": 13,
+     "lost": 22,
+     "diff": -4.5,
+     "lo": -10.0,
+     "hi": 1.0,
+     "p_task": 0.1735826417358264,
+     "p_mcnemar": 0.17546524899080396,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K1 depth+dn1+rwo": {
+     "n": 200,
+     "tasks": 40,
+     "new": 51.0,
+     "ref": 48.5,
+     "won": 13,
+     "lost": 8,
+     "diff": 2.5,
+     "lo": -0.5,
+     "hi": 5.5,
+     "p_task": 0.2293770622937706,
+     "p_mcnemar": 0.38331031799316406,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K1 depth+sn2+xinp": {
+     "n": 200,
+     "tasks": 40,
+     "new": 45.5,
+     "ref": 47.5,
+     "won": 9,
+     "lost": 13,
+     "diff": -2.0,
+     "lo": -6.0,
+     "hi": 2.5,
+     "p_task": 0.5043495650434956,
+     "p_mcnemar": 0.5234670639038086,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K1 depth+sn2+rwo": {
+     "n": 200,
+     "tasks": 40,
+     "new": 54.5,
+     "ref": 58.0,
+     "won": 8,
+     "lost": 15,
+     "diff": -3.5,
+     "lo": -8.0,
+     "hi": 1.0,
+     "p_task": 0.18708129187081293,
+     "p_mcnemar": 0.21003961563110352,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K2 depth+dn1+xinp": {
+     "n": 200,
+     "tasks": 40,
+     "new": 50.5,
+     "ref": 64.0,
+     "won": 7,
+     "lost": 34,
+     "diff": -13.5,
+     "lo": -20.5,
+     "hi": -7.000000000000001,
+     "p_task": 0.0005999400059994001,
+     "p_mcnemar": 2.532080361561384e-05,
+     "holm": 0.007199280071992801,
+     "tost": null
+    },
+    "K2 depth+dn1+rwo": {
+     "n": 200,
+     "tasks": 40,
+     "new": 51.0,
+     "ref": 49.5,
+     "won": 15,
+     "lost": 12,
+     "diff": 1.5,
+     "lo": -4.0,
+     "hi": 7.000000000000001,
+     "p_task": 0.7201279872012799,
+     "p_mcnemar": 0.7011080384254456,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K2 depth+sn2+xinp": {
+     "n": 200,
+     "tasks": 40,
+     "new": 45.5,
+     "ref": 49.0,
+     "won": 6,
+     "lost": 13,
+     "diff": -3.5,
+     "lo": -7.000000000000001,
+     "hi": 0.5,
+     "p_task": 0.14488551144885511,
+     "p_mcnemar": 0.1670684814453125,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K2 depth+sn2+rwo": {
+     "n": 200,
+     "tasks": 40,
+     "new": 54.5,
+     "ref": 61.0,
+     "won": 8,
+     "lost": 21,
+     "diff": -6.5,
+     "lo": -13.0,
+     "hi": -1.0,
+     "p_task": 0.055194480551944806,
+     "p_mcnemar": 0.0241195447742939,
+     "holm": 0.551944805519448,
+     "tost": null
+    },
+    "K3 depth+dn1+xinp": {
+     "n": 200,
+     "tasks": 40,
+     "new": 64.0,
+     "ref": 55.0,
+     "won": 26,
+     "lost": 8,
+     "diff": 9.0,
+     "lo": 2.0,
+     "hi": 16.5,
+     "p_task": 0.0225977402259774,
+     "p_mcnemar": 0.0029350556433200836,
+     "holm": 0.2485751424857514,
+     "tost": null
+    },
+    "K3 depth+dn1+rwo": {
+     "n": 200,
+     "tasks": 40,
+     "new": 49.5,
+     "ref": 48.5,
+     "won": 16,
+     "lost": 14,
+     "diff": 1.0,
+     "lo": -4.0,
+     "hi": 6.0,
+     "p_task": 0.8453154684531546,
+     "p_mcnemar": 0.855535551905632,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K3 depth+sn2+xinp": {
+     "n": 200,
+     "tasks": 40,
+     "new": 49.0,
+     "ref": 47.5,
+     "won": 13,
+     "lost": 10,
+     "diff": 1.5,
+     "lo": -2.5,
+     "hi": 5.5,
+     "p_task": 0.6331366863313669,
+     "p_mcnemar": 0.6776394844055176,
+     "holm": 1.0,
+     "tost": null
+    },
+    "K3 depth+sn2+rwo": {
+     "n": 200,
+     "tasks": 40,
+     "new": 61.0,
+     "ref": 58.0,
+     "won": 18,
+     "lost": 12,
+     "diff": 3.0,
+     "lo": -2.0,
+     "hi": 8.5,
+     "p_task": 0.3555644435556444,
+     "p_mcnemar": 0.361594608053565,
+     "holm": 1.0,
+     "tost": null
+    }
+   },
+   "reading": "K3 is positive and K2 is not: the gain comes from the extra depth data; plain depth fusion is the recommendation.",
+   "k_dis": {
+    "depth+dn1+xinp": {
+     "n_fail": 99,
+     "n_success": 101,
+     "auroc": 0.8618861886188619,
+     "grip_split": 0.10939419999999998
+    },
+    "depth+dn1+rwo": {
+     "n_fail": 98,
+     "n_success": 102,
+     "auroc": 0.9001600640256102,
+     "grip_split": 0.10622885
+    },
+    "depth+sn2+xinp": {
+     "n_fail": 109,
+     "n_success": 91,
+     "auroc": 0.9166246597439258,
+     "grip_split": 0.11343879999999999
+    },
+    "depth+sn2+rwo": {
+     "n_fail": 91,
+     "n_success": 109,
+     "auroc": 0.9430386127633834,
+     "grip_split": 0.10948995
+    },
+    "all": {
+     "n_fail": 397,
+     "n_success": 403,
+     "auroc": 0.8952909851179128,
+     "grip_split": null
+    }
+   },
+   "fusion": {
+    "depth+dn1+xinp": {
+     "unmeasured": 0.0,
+     "zrel_median": 0.004499649999999999
+    },
+    "depth+dn1+rwo": {
+     "unmeasured": 0.0,
+     "zrel_median": 0.004499699999999999
+    },
+    "depth+sn2+xinp": {
+     "unmeasured": 0.05155190000000001,
+     "zrel_median": 0.0025526499999999996
+    },
+    "depth+sn2+rwo": {
+     "unmeasured": 0.051758099999999994,
+     "zrel_median": 0.0025514500000000002
+    }
+   }
+  }
+ },
+ "errors_round13_source": {}
+}

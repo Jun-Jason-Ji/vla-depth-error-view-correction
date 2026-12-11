@@ -1,0 +1,36 @@
+{
+ "pi05_libero": {
+  "cells": 17,
+  "cameras": 13,
+  "episodes": 6400,
+  "slope_logit_per_10pt": -0.687,
+  "pearson_r": -0.808,
+  "loco_mae_pt": 5.0,
+  "loco_mae_constant_pt": 9.5,
+  "plane_frac_range": [
+   0.13,
+   0.561
+  ],
+  "success_range": [
+   0.455,
+   0.983
+  ]
+ },
+ "openvla_oft": {
+  "cells": 21,
+  "cameras": 13,
+  "episodes": 5200,
+  "slope_logit_per_10pt": -0.853,
+  "pearson_r": -0.865,
+  "loco_mae_pt": 6.0,
+  "loco_mae_constant_pt": 16.3,
+  "plane_frac_range": [
+   0.131,
+   0.563
+  ],
+  "success_range": [
+   0.375,
+   0.965
+  ]
+ }
+}

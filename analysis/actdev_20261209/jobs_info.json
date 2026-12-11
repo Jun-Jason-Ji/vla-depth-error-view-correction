@@ -1,0 +1,22 @@
+{
+ "oft": {
+  "cells": 123,
+  "old": 105,
+  "new": 18,
+  "cameras": 18,
+  "cameras_without_raw": [
+   "nominal"
+  ],
+  "uncorrected_cells": 18
+ },
+ "pi05": {
+  "cells": 202,
+  "old": 184,
+  "new": 18,
+  "cameras": 18,
+  "cameras_without_raw": [
+   "nominal"
+  ],
+  "uncorrected_cells": 18
+ }
+}

@@ -19,13 +19,18 @@ AN = ROOT / "vla_analysis"
 OUT = Path(sys.argv[1]).resolve()
 RECORD_ARCHIVES = {                                               # newest cumulative archive per server
     "a100_pi05": AN / "raw_results/ur5_vla_results_20261207_163707.tar.gz",
-    "v100_oft": AN / "raw_results/ur5_vla_results_v100_20261207_103103.tar.gz",
+    "v100_oft": AN / "raw_results/ur5_vla_results_v100_20261209_070412.tar.gz",
+    "v100_pi05": AN / "raw_results/ur5_vla_results_v100pi05_20261209_213104.tar.gz",   # pi0.5 round 12, run on the V100
+    "r13": AN / "raw_results/ur5_vla_results_r13_20261211_150848.tar.gz",              # work_pi05/ and work_oft/
+    "actdev": AN / "raw_results/ur5_vla_results_actdev_20261210_100618.tar.gz",        # work_oft/ and work_pi05/
 }
 A100_R6, A100_R9 = "ur5_vla_results_20261130_190811.tar.gz", "ur5_vla_results_20261202_182640.tar.gz"
 V100_R7, V100_R9 = "ur5_vla_results_v100_20261203_100304.tar.gz", "ur5_vla_results_v100_20261204_050544.tar.gz"
 A100_R10, V100_R8 = "ur5_vla_results_20261204_155050.tar.gz", "ur5_vla_results_v100_20261205_093231.tar.gz"
 V100_R10 = "ur5_vla_results_v100_20261205_211419.tar.gz"
 A100_R11, V100_R11 = "ur5_vla_results_20261207_163707.tar.gz", "ur5_vla_results_v100_20261207_103103.tar.gz"
+V100_R12, V100PI05_R12 = "ur5_vla_results_v100_20261209_070412.tar.gz", "ur5_vla_results_v100pi05_20261209_213104.tar.gz"
+R13, ACTDEV = "ur5_vla_results_r13_20261211_150848.tar.gz", "ur5_vla_results_actdev_20261210_100618.tar.gz"
 SNAPSHOTS = {                                                     # the archive(s) each shipped report was computed from
     "round6": {"a100_pi05": A100_R6},
     "round7": {"a100_pi05": A100_R9, "v100_oft": V100_R7},
@@ -33,10 +38,16 @@ SNAPSHOTS = {                                                     # the archive(
     "round9": {"a100_pi05": A100_R9, "v100_oft": V100_R9},
     "round10": {"a100_pi05": A100_R10, "v100_oft": V100_R10},
     "round11": {"a100_pi05": A100_R11, "v100_oft": V100_R11},
+    "round12": {"a100_pi05": A100_R11, "v100_oft": V100_R12, "v100_pi05": V100PI05_R12},
+    "round13": {"r13": R13, "a100_pi05": A100_R11, "v100_oft": V100_R12, "v100_pi05": V100PI05_R12},   # r13 first, the others are --ref
+    "actdev": {"actdev": ACTDEV, "v100_oft": V100_R12, "v100_pi05": V100PI05_R12},
 }
 CODE = {
     "code/a100": ROOT / "UR5真机实验包/code/a100_openpi/ur5_vla_bundle_20261127/a100",
     "code/v100": ROOT / "UR5真机实验包/code/v100_r7/ur5_vla_v100_r7/v100",
+    "code/v100_pi05": ROOT / "UR5真机实验包/code/v100_pi05/ur5_vla_v100_pi05/v100",
+    "code/r13": ROOT / "UR5真机实验包/code/r13/ur5_vla_r13",
+    "code/actdev": ROOT / "UR5真机实验包/code/actdev/ur5_vla_actdev",
 }
 ANALYSIS = ["round3.py", "round4.py", "round5.py", "round6.py", "round7.py", "round8.py", "round9.py", "round10.py", "round10_levels.py", "round10_levels.md",
             "make_round10.py", "libero_plus_camera_variants.json", "p4_capture.py", "p4_scene.py", "warp_timing.py", "warp_timing.json",
@@ -44,10 +55,15 @@ ANALYSIS = ["round3.py", "round4.py", "round5.py", "round6.py", "round7.py", "ro
             "round11_SEAL.sha256", "make_round11.py", "round8_deviations.md",
             "paper_tables.py", "audit_2026-12-01_load.py", "audit_2026-12-01_stats.py",
             "oft_yaw60_diag_20261203.py", "oft_yaw60_diag_summary.py", "fzr_diag_20261203.py", "make_release.py",
-            "release_verify.py"]
+            "release_verify.py",
+            "round12.py", "round12_plan.json", "round12_SEAL.sha256", "make_round12.py", "round12_selftest.py",
+            "round12_report.md", "round12_summary.json", "round12_report_OFTonly_20261209.md", "round12_summary_OFTonly_20261209.json",
+            "round13.py", "round13_plan.json", "round13_SEAL.sha256", "make_round13.py", "round13_report.md", "round13_summary.json",
+            "review_reanalysis_20261207.py", "review_reanalysis_20261207.md", "review_reanalysis_20261207.json"]
 ANALYSIS += [f"round{i}_report.md" for i in range(3, 12)] + [f"round{i}_summary.json" for i in range(3, 12)]
 DIRS = ["image_diag_20261130", "oft_yaw60_diag_20261203", "oft_yaw60_diag_late", "oft_yaw60_closedloop",
-        "fzr_diag_20261203"]
+        "fzr_diag_20261203", "actdev_20261209", "model_20261208"]
+WRONGPIX = ["wrongpix.py", "frozen_test.py", "frozen_test.json", "jobs.py", "jobs.txt", "run.sh"]   # + out/*.jsonl (frames not shipped)
 PRIVATE = re.compile(r"(?:/mnt/c/|C:[\\/])Users[\\/][^\\/]+[\\/]Documents[\\/]xwechat_files[\\/][^\\/]+[\\/]msg[\\/]file[\\/]\d{4}-\d\d[\\/]"
                      r"|(?:/mnt/[a-z]/|[A-Za-z]:[\\/])research[\\/]the_world[\\/]world_model_pilot_2026-11-22[\\/]")
 SCRATCH = re.compile(r"(?:/mnt/c/|C:[\\/])Users[\\/][^\\/]+[\\/]AppData[\\/]Local[\\/]Temp[\\/]claude[\\/][^\\/]+[\\/][^\\/]+[\\/]scratchpad[\\/]")
@@ -60,6 +76,12 @@ def sha(p):
         for b in iter(lambda: f.read(1 << 20), b""):
             h.update(b)
     return h.hexdigest()
+
+
+def rel(member):
+    """Record path inside its folder: the file name, under work_<part>/ for archives that hold two parts."""
+    parts = Path(member).parts
+    return (parts[0] + "/" if parts[0].startswith("work_") else "") + parts[-1]
 
 
 def copytree(src, dst):
@@ -80,7 +102,13 @@ def main():
         shutil.copy2(AN / n, OUT / "analysis" / n)
     for d in DIRS:
         copytree(AN / d, OUT / "analysis" / d)
-    copytree(ROOT / "p4_capture/out", OUT / "analysis/p4_capture_out")       # real-LiDAR check: outputs only, recordings not shipped
+    copytree(ROOT / "p4_capture/out_scale0996", OUT / "analysis/p4_capture_out")   # real-LiDAR check at the measured board size (54.8 mm squares): outputs only
+    wp = OUT / "analysis/wrongpix_20261209"
+    (wp / "out").mkdir(parents=True)
+    for n in WRONGPIX:
+        shutil.copy2(AN / "wrongpix_20261209" / n, wp / n)
+    for p in sorted((AN / "wrongpix_20261209/out").glob("*.jsonl")):
+        shutil.copy2(p, wp / "out" / p.name)
     for p in (OUT / "analysis").rglob("*"):                        # local paths in reports and logs -> file names
         if p.is_file() and p.suffix in (".md", ".sh", ".log", ".txt", ".json", ".jsonl"):
             s = p.read_text(encoding="utf-8", errors="strict")
@@ -95,7 +123,7 @@ def main():
         with tarfile.open(arc) as t:
             for m in t.getmembers():
                 if m.isfile() and m.name.endswith(".jsonl") and "results/eval/" in m.name and ".." not in m.name:
-                    q = dst / Path(m.name).name
+                    q = dst / rel(m.name)
                     q.parent.mkdir(parents=True, exist_ok=True)
                     q.write_bytes(t.extractfile(m).read())
                     n += 1
@@ -108,7 +136,7 @@ def main():
         snaps[rnd] = {}
         for name, arc in srcs.items():
             with tarfile.open(AN / "raw_results" / arc) as t:
-                snaps[rnd][name] = {"archive": arc, "files": {Path(m.name).name: m.size for m in t.getmembers()
+                snaps[rnd][name] = {"archive": arc, "files": {rel(m.name): m.size for m in t.getmembers()
                                     if m.isfile() and m.name.endswith(".jsonl") and "results/eval/" in m.name}}
             for f, n in snaps[rnd][name]["files"].items():
                 full = (OUT / "records" / name / f).read_bytes()
@@ -116,7 +144,7 @@ def main():
     (OUT / "records" / "snapshots.json").write_text(json.dumps(snaps, indent=0, sort_keys=True), encoding="utf-8")
     paper = ROOT / "paper_vla_eaai"
     (OUT / "paper" / "figures").mkdir(parents=True)
-    for n in ("main.tex", "references.bib", "elsarticle.cls", "elsarticle-num.bst", "main.pdf"):
+    for n in ("main.tex", "references.bib", "elsarticle.cls", "elsarticle-harv.bst", "main.pdf"):
         shutil.copy2(paper / n, OUT / "paper" / n)
     for n in ("fig_mechanism.pdf", "fig_real_lidar.pdf", "fig_warps.pdf", "make_fig_warps.py"):
         shutil.copy2(paper / "figures" / n, OUT / "paper/figures" / n)

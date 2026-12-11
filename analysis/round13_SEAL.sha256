@@ -1,0 +1,12 @@
+45664aa2b1e537884d2c0b1376a430e13c0ed3dcb345569cd5d5bc5fdc7bfda4 *vla_analysis/round13_plan.json
+bedaa99e85d87e67fd3f09445e7e708b5cda53ee0c755a32305396805c582995 *vla_analysis/make_round13.py
+16ceef21b0ede218a415d617847a746258bd6c7a65ac0db1c703ac63bf70d429 *UR5真机实验包/code/r13/ur5_vla_r13/libero_eval_z.py
+535e605f215008c7deb8a62b2394c2129d6c8077591de563467679a6dc9aa718 *UR5真机实验包/code/r13/ur5_vla_r13/pool_z.py
+00afba4995ccc403727d4ed58829ceccd277278af5727cd3921c992ba2e84167 *UR5真机实验包/code/r13/ur5_vla_r13/run_part.sh
+db65d466543b0eeae480d67bf1f6c59b6483e51e03c8451b8bb10debcb2f165d *UR5真机实验包/code/r13/ur5_vla_r13/go.sh
+3ad3d86e383a5966029a1431ad0b6a8da13f13337ef3c59e0164d3a6fcb3e9ca *UR5真机实验包/code/r13/ur5_vla_r13/plan_pi05.txt
+4f022d4732adab79491d75c802c9118085a21ca823524209d4d16737f55fced0 *UR5真机实验包/code/r13/ur5_vla_r13/plan_oft.txt
+e398ea3ddfaf3691888115fd92f92a8e036bbd34744d90eaabc228537a585ba9 *UR5真机实验包/ur5_vla_r13_20261210.tar
+# recorded 2026-12-09T14:57:16Z before any round-13 episode ran on a real model; round13.py not yet written
+eba6520ed4cbd95aa06d0d738282269da0153e0fd22672418842d7c2c2cfa176 *vla_analysis/round13.py
+# round13.py added 2026-12-10T02:26:10Z, dry-run on synthetic records only; no round-13 result archive opened yet (V100 run in progress)
